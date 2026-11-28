@@ -49,6 +49,10 @@
   "L": {
    "nome": "Clonar apps",
    "desc": "Do mapeamento ao deploy."
+  },
+  "M": {
+   "nome": "Pesquisa e segurança",
+   "desc": "Pesquisar na internet e checar skills antes de instalar."
   }
  },
  "ferramentas": [
@@ -2390,6 +2394,235 @@
     "alternativa ao Escritório dos Agentes",
     "visualização de agentes"
    ]
+  },
+  {
+   "id": "freellmapi",
+   "nome": "FreeLLMAPI",
+   "categoria": "J",
+   "tipo": "Gateway / proxy",
+   "descricao": "Junta 87 provedores e 1.313 modelos grátis atrás de um único endereço /v1, com roteamento inteligente, troca automática quando um cai e chaves criptografadas. O autor indica uso pessoal e experimental. Alternativa ao OmniRoute.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT; só para uso pessoal/experimental",
+   "onde_roda": "Local",
+   "status": "Avaliar",
+   "confianca": "Verificado (repositório aparece no vídeo)",
+   "fontes": [
+    "R15"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "tashfeenahmed/freellmapi",
+    "url": "https://github.com/tashfeenahmed/freellmapi",
+    "stars": 59670,
+    "forks": 8631,
+    "license": "MIT",
+    "updated": "2026-11-28",
+    "created": "2026-04-21",
+    "owner": "tashfeenahmed",
+    "owner_url": "https://github.com/tashfeenahmed",
+    "owner_type": "User",
+    "homepage": "https://freellmapi.co",
+    "checked": "2026-11-28"
+   },
+   "site": "https://freellmapi.co",
+   "criador": {
+    "nome": "tashfeenahmed",
+    "url": "https://github.com/tashfeenahmed"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/freellmapi-1.jpg",
+    "assets/img/freellmapi-2.jpg"
+   ],
+   "tags": [
+    "modelos grátis"
+   ]
+  },
+  {
+   "id": "agent-reach",
+   "nome": "Agent Reach",
+   "categoria": "M",
+   "tipo": "Aplicativo",
+   "descricao": "Dá ao agente acesso à internet: lê e pesquisa Reddit, YouTube, X (Twitter), GitHub e outros com uma única linha de comando, sem pagar API. Bom para pesquisar o que está em alta no nicho antes de roteirizar.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT; sem taxa de API",
+   "onde_roda": "Claude Code (CLI)",
+   "status": "Novo",
+   "confianca": "Verificado (repositório aparece no vídeo)",
+   "fontes": [
+    "R15"
+   ],
+   "workflows": [
+    "W5"
+   ],
+   "github": {
+    "repo": "Panniantong/Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "stars": 115606,
+    "forks": 10400,
+    "license": "MIT",
+    "updated": "2026-11-24",
+    "created": "2026-02-24",
+    "owner": "Panniantong",
+    "owner_url": "https://github.com/Panniantong",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Panniantong",
+    "url": "https://github.com/Panniantong"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r15-cinco-plugins.jpg"
+   ],
+   "tags": [
+    "pesquisa",
+    "tendências"
+   ]
+  },
+  {
+   "id": "skillspector",
+   "nome": "SkillSpector (NVIDIA)",
+   "categoria": "M",
+   "tipo": "Aplicativo",
+   "descricao": "Scanner de segurança da NVIDIA para skills de agentes: encontra vulnerabilidades, código malicioso, prompt injection, vazamento de dados e riscos de dependência em skills do Claude Code, Codex e MCP antes de você instalar.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "PC / Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (repositório aparece no vídeo)",
+   "fontes": [
+    "R15"
+   ],
+   "workflows": [
+    "W1",
+    "W2",
+    "W3",
+    "W5",
+    "W6"
+   ],
+   "github": {
+    "repo": "NVIDIA/SkillSpector",
+    "url": "https://github.com/NVIDIA/SkillSpector",
+    "stars": 28042,
+    "forks": 2518,
+    "license": "Apache-2.0",
+    "updated": "2026-11-28",
+    "created": "2026-03-21",
+    "owner": "NVIDIA",
+    "owner_url": "https://github.com/NVIDIA",
+    "owner_type": "Organization",
+    "homepage": "https://docs.nvidia.com/skills/scanning-agent-skills",
+    "checked": "2026-11-28"
+   },
+   "site": "https://docs.nvidia.com/skills/scanning-agent-skills",
+   "criador": {
+    "nome": "NVIDIA",
+    "url": "https://github.com/NVIDIA"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r15-cinco-plugins.jpg"
+   ],
+   "tags": [
+    "segurança",
+    "antes de instalar"
+   ]
+  },
+  {
+   "id": "lemo-opuscar",
+   "nome": "Lemo Opuscar",
+   "categoria": "B",
+   "tipo": "Pacote de skills",
+   "descricao": "Caixa de estilos de filme feitos em código para o Claude Code: 99 estilos prontos (aquarela, cinema, colagem…) e a opção de criar o seu. Cada estilo é um prompt de estilo + um filme demo feito só com código, sem modelo de vídeo.",
+   "custo": "Grátis",
+   "custo_detalhe": "Licença própria",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (repositório aparece no vídeo)",
+   "fontes": [
+    "R15"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "lemomo-ai/lemo-opuscar",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "stars": 22374,
+    "forks": 2925,
+    "license": "Licença própria",
+    "updated": "2026-11-26",
+    "created": "2026-09-26",
+    "owner": "lemomo-ai",
+    "owner_url": "https://github.com/lemomo-ai",
+    "owner_type": "User",
+    "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+    "checked": "2026-11-28"
+   },
+   "site": "https://lemomo-ai.github.io/lemo-opuscar/",
+   "criador": {
+    "nome": "lemomo-ai",
+    "url": "https://github.com/lemomo-ai"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/lemo-opuscar-1.jpg",
+    "assets/img/lemo-opuscar-2.jpg"
+   ],
+   "tags": [
+    "estilos de vídeo"
+   ]
+  },
+  {
+   "id": "ponytail",
+   "nome": "Ponytail",
+   "categoria": "J",
+   "tipo": "Plugin",
+   "descricao": "Faz o agente pensar como o \"sênior mais preguiçoso da sala\": escreve só o código necessário e evita complicar. No vídeo, o gasto de tokens caiu cerca de 52% numa sequência de tarefas.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Avaliar",
+   "confianca": "Verificado (repositório aparece no vídeo)",
+   "fontes": [
+    "R15"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "stars": 200671,
+    "forks": 11411,
+    "license": "MIT",
+    "updated": "2026-11-22",
+    "created": "2026-06-12",
+    "owner": "DietrichGebert",
+    "owner_url": "https://github.com/DietrichGebert",
+    "owner_type": "User",
+    "homepage": "https://ponytail.dev",
+    "checked": "2026-11-28"
+   },
+   "site": "https://ponytail.dev",
+   "criador": {
+    "nome": "DietrichGebert",
+    "url": "https://github.com/DietrichGebert"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/ponytail-1.jpg",
+    "assets/img/ponytail-2.jpg"
+   ],
+   "tags": [
+    "economia de tokens"
+   ]
   }
  ],
  "fontes": [
@@ -2548,6 +2781,18 @@
    "engajamento": "2.540 curtidas · 10 mil comentários",
    "resumo": "LongCat Avatar: avatar falante grátis.",
    "imagem": null
+  },
+  {
+   "id": "R15",
+   "data": "2026-11-28",
+   "publicado": "2026-11-07",
+   "autor": "@99hud",
+   "perfil": "https://www.instagram.com/99hud/",
+   "url": "https://www.instagram.com/reel/DfcdDO9iVjJ/",
+   "plataforma": "Instagram",
+   "engajamento": "17 mil curtidas · 16 mil comentários",
+   "resumo": "5 plugins grátis: FreeLLMAPI, Agent Reach, SkillSpector (NVIDIA), Lemo Opuscar e Ponytail.",
+   "imagem": "assets/refs/r15-cinco-plugins.jpg"
   }
  ],
  "workflows": [
@@ -2564,9 +2809,11 @@
     "yt-dlp",
     "remotion",
     "hyperframes",
-    "herk-edit-kit"
+    "herk-edit-kit",
+    "skillspector"
    ],
    "passos": [
+    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
     "Crie a pasta do projeto com BRUTO, REFERENCIAS e IMAGENS.",
     "Instale FFmpeg, Whisper e yt-dlp (guia de instalação).",
     "Coloque de 3 a 5 vídeos de referência e peça a análise de cortes, legendas, animações e ritmo.",
@@ -2591,16 +2838,19 @@
     "hyperframes",
     "remotion",
     "bang-motion",
+    "lemo-opuscar",
     "motion-graphics-skills",
     "claude-drawing-skill",
     "impeccable",
     "taste-skill",
     "whisper",
-    "voicestudio"
+    "voicestudio",
+    "skillspector"
    ],
    "passos": [
+    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
     "Escreva o roteiro (ou peça ao Claude a partir de um tema do canal).",
-    "Escolha o estilo: tipografia cinética (bang-motion), desenho à mão (claude-drawing-skill) ou colagem documental (vox-director).",
+    "Escolha o estilo: tipografia cinética (bang-motion), desenho à mão (claude-drawing-skill), colagem documental (vox-director) ou um dos 99 estilos de filme do Lemo Opuscar.",
     "Defina a identidade uma vez (dourado sobre preto, fonte, logo TR) e salve como marca.md.",
     "Gere cena a cena no HyperFrames ou no Remotion e revise o preview.",
     "Narração opcional: VoiceStudio (grátis, local) ou ElevenLabs (com aprovação).",
@@ -2610,7 +2860,8 @@
    "fontes": [
     "R2",
     "R6",
-    "R8"
+    "R8",
+    "R15"
    ]
   },
   {
@@ -2625,9 +2876,11 @@
     "ltx",
     "voicestudio",
     "elevenlabs",
-    "ffmpeg"
+    "ffmpeg",
+    "skillspector"
    ],
    "passos": [
+    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
     "Meça o custo de processamento antes: teste o LongCat Avatar no site com uma foto e 20 s de áudio.",
     "Se o PC aguentar, teste o LTX 2.5 local; se não, fique no LongCat pelo navegador.",
     "Clone a sua voz no VoiceStudio (local) para a narração.",
@@ -2676,12 +2929,15 @@
    "setup": "1 tarde",
    "ferramentas": [
     "instagram-agent-skill",
+    "agent-reach",
     "metricool",
     "gravity-blueprint",
-    "hyperframes"
+    "hyperframes",
+    "skillspector"
    ],
    "passos": [
-    "Análise do perfil e dos 20 posts com melhor desempenho.",
+    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
+    "Análise do perfil e dos 20 posts com melhor desempenho, mais pesquisa do que está em alta no nicho (Reddit, YouTube, X) com o Agent Reach.",
     "Plano da semana: 7 ideias com gancho, ritmo, legenda e CTA.",
     "Produção dos vídeos pelo W2.",
     "Você aprova; o Claude agenda no Metricool, um por dia.",
@@ -2689,7 +2945,8 @@
    ],
    "prompt": "Analise as métricas dos últimos 30 dias no Metricool, monte 7 roteiros para a próxima semana no estilo dos 3 melhores e deixe tudo pronto para eu aprovar. Não agende nada sem minha confirmação.",
    "fontes": [
-    "R5"
+    "R5",
+    "R15"
    ]
   },
   {
@@ -2710,20 +2967,25 @@
     "omniroute",
     "headroom",
     "claude-mem",
-    "product-launch-motion"
+    "product-launch-motion",
+    "ponytail",
+    "freellmapi",
+    "skillspector"
    ],
    "passos": [
+    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
     "Recon do app de referência → arquitetura → design → build → backend → testes → marca → lançamento → deploy (replica-skill).",
     "Design com Impeccable ou Taste Skill para fugir da cara de IA.",
     "Serviços open source onde precisaria de SaaS: agenda (Cal.diy), atendimento (Chatwoot), gestão (OpenProject).",
-    "Se o consumo de tokens pesar: Headroom, Claude-Mem e OmniRoute.",
+    "Se o consumo de tokens pesar: Ponytail (menos código e menos tokens), Headroom e Claude-Mem; para modelos grátis de reserva, OmniRoute (ou FreeLLMAPI).",
     "Vídeo de lançamento com Product Launch Motion."
    ],
    "prompt": "Novo projeto: app do Tempo de Reprogramar. Monte o portfólio de ferramentas a partir do manual e comece pelo replica-recon.",
    "fontes": [
     "R6",
     "R7",
-    "R9"
+    "R9",
+    "R15"
    ]
   }
  ],

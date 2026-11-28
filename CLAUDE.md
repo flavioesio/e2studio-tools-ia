@@ -11,7 +11,8 @@ Responda sempre em português.
 ## Regras de escolha
 1. Grátis e local primeiro; pago só com o custo escrito.
 2. O que já está instalado vem antes de instalar algo novo.
-3. Nunca instale, conecte ou gaste créditos (ElevenLabs, Higgsfield etc.) sem aprovação.
+3. Antes de instalar skill ou plugin de terceiros, rode o SkillSpector (NVIDIA) nele e leia o repositório.
+3b. Nunca instale, conecte ou gaste créditos (ElevenLabs, Higgsfield etc.) sem aprovação.
 4. Nunca invente descrição, estrelas ou repositório.
 5. **Só entra no catálogo o que foi compartilhado de verdade**: repositório, site, link ou ferramenta identificável que se possa usar. Se o vídeo só cita um nome (ou manda por DM) e não dá para achar a ferramenta, ela vai para `descartados` (id, nome, motivo, data), não para `ferramentas`. Uma fonte sem nenhuma ferramenta aproveitável também vai para `descartados`.
 6. **Antes de descartar, procure de verdade**: (a) volte aos quadros do vídeo e leia a URL ou o nome do repositório que aparece na tela; (b) busque no GitHub (`/search/repositories`) com variações do nome; (c) faça uma busca na web (marketplaces de skills e plugins, inclusive o oficial da Anthropic). Só descarte se nada bater, e registre no motivo o que foi buscado.

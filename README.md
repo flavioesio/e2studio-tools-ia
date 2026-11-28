@@ -1,6 +1,6 @@
 # Manual de Ferramentas & Workflows — Tempo de Reprogramar
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **61 ferramentas · 6 workflows · 13 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **66 ferramentas · 6 workflows · 14 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -10,12 +10,12 @@ Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal.
 
 | ID | Workflow | Para quê | Custo | Ferramentas |
 | --- | --- | --- | --- | --- |
-| W1 | Edição automática de vídeo gravado | Reels e Shorts a partir de uma gravação bruta | Grátis | human-edit, FFmpeg, Whisper (OpenAI), yt-dlp, Remotion, HyperFrames (HeyGen), Herk Edit Kit (Nate Herk) |
-| W2 | Vídeo animado sem aparecer | Explicativos, listas, frases e motion graphics para o canal | Grátis | HyperFrames (HeyGen), Remotion, bang-motion, Motion Graphics Skills, claude-drawing-skill, Impeccable, Taste Skill, Whisper (OpenAI), VoiceStudio |
-| W3 | Vídeo completo com avatar e voz | Aulas e vídeos longos sem câmera | Grátis local (exige GPU) | OpenMontage, LongCat Video Avatar, LTX 2.5 (Lightricks), VoiceStudio, ElevenLabs (conector), FFmpeg |
+| W1 | Edição automática de vídeo gravado | Reels e Shorts a partir de uma gravação bruta | Grátis | human-edit, FFmpeg, Whisper (OpenAI), yt-dlp, Remotion, HyperFrames (HeyGen), Herk Edit Kit (Nate Herk), SkillSpector (NVIDIA) |
+| W2 | Vídeo animado sem aparecer | Explicativos, listas, frases e motion graphics para o canal | Grátis | HyperFrames (HeyGen), Remotion, bang-motion, Lemo Opuscar, Motion Graphics Skills, claude-drawing-skill, Impeccable, Taste Skill, Whisper (OpenAI), VoiceStudio, SkillSpector (NVIDIA) |
+| W3 | Vídeo completo com avatar e voz | Aulas e vídeos longos sem câmera | Grátis local (exige GPU) | OpenMontage, LongCat Video Avatar, LTX 2.5 (Lightricks), VoiceStudio, ElevenLabs (conector), FFmpeg, SkillSpector (NVIDIA) |
 | W4 | Cena cinematográfica com IA | Aberturas, trailers e trechos com cara de filme | Pago (gerador de vídeo) ou local com LTX | storyboard-cinematografico, da-historia-aos-clipes, diretor-de-cinema, diretor-de-animacao, Skills de personagem e cena (instaladas), LTX 2.5 (Lightricks), Open-Higgsfield-AI, FFmpeg |
-| W5 | Instagram no piloto automático com aprovação | Planejar, produzir, agendar e aprender com as métricas | Grátis + conta Metricool | instagram-agent-skill, Metricool (conector), gravity-blueprint, HyperFrames (HeyGen) |
-| W6 | Produto digital (app, site, SaaS) | App do canal, consultoria e clones | Grátis até o deploy | replica-skill (pacote), Claude Code Setup (plugin oficial), Impeccable, Taste Skill, Cal.diy, Chatwoot, OpenProject, AppFlowy, OmniRoute, Headroom, Claude-Mem, Product Launch Motion |
+| W5 | Instagram no piloto automático com aprovação | Planejar, produzir, agendar e aprender com as métricas | Grátis + conta Metricool | instagram-agent-skill, Agent Reach, Metricool (conector), gravity-blueprint, HyperFrames (HeyGen), SkillSpector (NVIDIA) |
+| W6 | Produto digital (app, site, SaaS) | App do canal, consultoria e clones | Grátis até o deploy | replica-skill (pacote), Claude Code Setup (plugin oficial), Impeccable, Taste Skill, Cal.diy, Chatwoot, OpenProject, AppFlowy, OmniRoute, Headroom, Claude-Mem, Product Launch Motion, Ponytail, FreeLLMAPI, SkillSpector (NVIDIA) |
 
 ## A. Motores de vídeo por código
 
@@ -35,6 +35,7 @@ Ensinam o Claude a animar bem em cima dos motores.
 
 | Ferramenta | Tipo | Custo | ★ | Atualizado | Status | Descrição |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Pacote de skills | Grátis | 22.4k | 2026-11-26 | Novo | Caixa de estilos de filme feitos em código para o Claude Code: 99 estilos prontos (aquarela, cinema, colagem…) e a opção de criar o seu. Cada estilo é um prompt de estilo + um filme demo feito só com código, sem modelo de vídeo. |
 | [Remotion Skills (oficial)](https://github.com/remotion-dev/skills) | Pacote de skills | Grátis | 8.2k | 2026-11-24 | Instalado (parcial) | Skills oficiais de agente do Remotion. O plugin remotion instalado aqui já cobre a maior parte. |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Skill | Grátis | 7.9k | 2026-11-28 | Novo | Anima obras de arte com código: 35 estilos artísticos e 9 formatos de narração (repositório em chinês). |
 | [Lottie Motion Design Skill (LottieFiles)](https://github.com/LottieFiles/motion-design-skill) | Skill | Grátis | 3.8k | 2026-11-23 | Novo | Princípios universais de motion design para agentes: tempo, easing, coreografia e os princípios de animação da Disney adaptados para interface. Feita pela LottieFiles. |
@@ -134,9 +135,11 @@ Memória, tokens, custo e skills.
 
 | Ferramenta | Tipo | Custo | ★ | Atualizado | Status | Descrição |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Plugin | Grátis | 200.7k | 2026-11-22 | Avaliar | Faz o agente pensar como o "sênior mais preguiçoso da sala": escreve só o código necessário e evita complicar. No vídeo, o gasto de tokens caiu cerca de 52% numa sequência de tarefas. |
 | [Claude-Mem](https://github.com/thedotmack/claude-mem) | Plugin | Grátis | 120.3k | 2026-11-28 | Avaliar | Memória entre sessões: registra o que o agente fez, comprime com IA e devolve o contexto certo na próxima sessão. |
 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Gateway / proxy | Grátis | 90.9k | 2026-11-28 | Avaliar | Gateway de IA: um endpoint para 375 provedores (mais de 150 grátis) e 1.400+ modelos. Quando a cota acaba, passa para outro modelo sozinho, e a compressão economiza de 15% a 95% dos tokens. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Gateway / proxy | Grátis | 81.1k | 2026-11-28 | Avaliar | Comprime saídas de ferramentas, logs, arquivos e trechos de RAG antes de chegarem ao modelo: cerca de 20% menos tokens em código e de 60% a 95% em JSON, com as mesmas respostas. |
+| [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | Gateway / proxy | Grátis | 59.7k | 2026-11-28 | Avaliar | Junta 87 provedores e 1.313 modelos grátis atrás de um único endereço /v1, com roteamento inteligente, troca automática quando um cai e chaves criptografadas. O autor indica uso pessoal e experimental. Alternativa ao OmniRoute. |
 | [Claude Code Setup (plugin oficial)](https://github.com/anthropics/claude-plugins-official) | Plugin | Grátis | 48.5k | 2026-11-28 | Avaliar | Plugin oficial da Anthropic que analisa o projeto e recomenda as automações certas para o Claude Code: hooks, skills, servidores MCP, subagentes e comandos. Só recomenda; não altera arquivos. |
 | [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) | Aplicativo | Grátis | 10.4k | 2026-11-20 | Avaliar | Escritório virtual em pixel art: cada terminal do Claude Code vira um personagem que anda, senta à mesa e mostra o que está fazendo (digitando, lendo, esperando você). Sub-agentes e times aparecem como personagens separados. Roda no VS Code ou no navegador. Alternativa pública ao "Escritório dos Agentes" do R1. |
 | [Task Observer](https://github.com/rebelytics/one-skill-to-rule-them-all) | Skill | Grátis | 4.1k | 2026-11-27 | Avaliar | Meta-skill que observa as sessões e transforma correções e fluxos repetidos em propostas de skill, cada uma com evidência. Nada muda sem a sua aprovação. |
@@ -162,10 +165,20 @@ Do mapeamento ao deploy.
 | --- | --- | --- | --- | --- | --- | --- |
 | replica-skill (pacote) | Skill instalada | Grátis | — | — | Instalado | Onze skills, do mapeamento do app original ao deploy do clone com marca própria: recon, architect, design, build, backend, test, diff, entrepreneur, brand, launch e deploy. |
 
+## M. Pesquisa e segurança
+
+Pesquisar na internet e checar skills antes de instalar.
+
+| Ferramenta | Tipo | Custo | ★ | Atualizado | Status | Descrição |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | Aplicativo | Grátis | 115.6k | 2026-11-24 | Novo | Dá ao agente acesso à internet: lê e pesquisa Reddit, YouTube, X (Twitter), GitHub e outros com uma única linha de comando, sem pagar API. Bom para pesquisar o que está em alta no nicho antes de roteirizar. |
+| [SkillSpector (NVIDIA)](https://github.com/NVIDIA/SkillSpector) | Aplicativo | Grátis | 28k | 2026-11-28 | Novo | Scanner de segurança da NVIDIA para skills de agentes: encontra vulnerabilidades, código malicioso, prompt injection, vazamento de dados e riscos de dependência em skills do Claude Code, Codex e MCP antes de você instalar. |
+
 ## Fontes analisadas
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R15 | 2026-11-28 | @99hud | [Instagram](https://www.instagram.com/reel/DfcdDO9iVjJ/) | 5 plugins grátis: FreeLLMAPI, Agent Reach, SkillSpector (NVIDIA), Lemo Opuscar e Ponytail. |
 | R14 | 2026-11-28 | @ohenriquedaia | [Instagram](https://www.instagram.com/reel/DfmU6Q-k4q3/) | LongCat Avatar: avatar falante grátis. |
 | R13 | 2026-11-28 | @larissagomes.ia | [Instagram](https://www.instagram.com/reel/DgFOtpOhgLT/) | Edição com Claude Code em 8 passos, terminando numa skill. |
 | R11 | 2026-11-28 | @rodcoppi.ai | [Instagram](https://www.instagram.com/reel/Dd37_HKld7v/) | LTX 2.5: vídeo 4K com som, local. |

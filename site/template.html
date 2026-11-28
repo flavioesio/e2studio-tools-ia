@@ -262,7 +262,7 @@ function open(id){
    ${t.imagens.length?`<div class="dsec"><h4>Imagens de referência</h4><div class="gallery">${t.imagens.map(i=>`<img src="${esc(i)}" alt="${esc(t.nome)}" loading="lazy" onerror="this.remove()">`).join('')}</div></div>`:''}
    <div class="dsec"><h4>Confiabilidade e detalhes</h4><div class="kv">${kv.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div></div>
    ${links.length?`<div class="dsec"><h4>Links originais</h4>${links.map(l=>`<div style="margin:4px 0">${l}</div>`).join('')}</div>`:''}
-   ${t.instalar?`<div class="dsec"><h4>Instalar</h4><pre class="cmd">${esc(t.instalar)}${copyBtn(t.instalar)}</pre><p class="muted" style="font-size:12.5px;margin:8px 0 0">Antes de instalar, peça ao Claude para ler o repositório e confirmar o que ele instala.</p></div>`:''}
+   ${t.instalar?`<div class="dsec"><h4>Instalar</h4><pre class="cmd">${esc(t.instalar)}${copyBtn(t.instalar)}</pre><p class="muted" style="font-size:12.5px;margin:8px 0 0">Antes de instalar, passe o SkillSpector (NVIDIA) e peça ao Claude para ler o repositório e confirmar o que ele instala.</p></div>`:''}
    ${t.workflows.length?`<div class="dsec"><h4>Workflows sugeridos</h4>${t.workflows.map(w=>`<div style="margin:6px 0"><span class="b gold">${w}</span> <b>${esc(WF[w].nome)}</b> <span class="muted">— ${esc(WF[w].para)}</span><br><a href="#" data-wf="${w}">ver passo a passo →</a></div>`).join('')}</div>`:''}
    <div class="dsec"><h4>De onde veio (quem divulgou)</h4>${t.fontes.map(f=>{const s=FT[f]; if(!s) return `<div class="src"><span class="id">—</span><div>${esc(f)} (skill/conector que você já tinha)</div></div>`;
       return `<div class="src"><span class="id">${s.id}</span><div><a href="${s.url}" target="_blank" rel="noopener">${esc(s.autor)} · ${esc(s.plataforma)}</a>${s.perfil?` · <a href="${s.perfil}" target="_blank" rel="noopener">perfil</a>`:''}<br><span class="muted">${esc(s.resumo)} ${s.engajamento&&s.engajamento!=='—'?'· '+esc(s.engajamento):''}</span></div></div>`}).join('')}</div>`;
@@ -313,7 +313,7 @@ function renderComo(){
   <h3>Começar um projeto</h3>
   <p>Escreva <b>"novo projeto: &lt;objetivo&gt;"</b>. O Claude lê o catálogo e devolve o portfólio: workflow base, ferramentas por etapa (com estrelas e custo), o que precisa instalar ou aprovar, custo estimado e um primeiro passo com prompt pronto.</p>
   <h3>Regras de escolha</h3>
-  <ol><li>Grátis e local primeiro; pago só com o custo escrito e com a sua aprovação.</li><li>O que já está instalado vem antes de instalar algo novo.</li><li>Nada é instalado, conectado ou gasta crédito sem você aprovar.</li></ol>
+  <ol><li>Grátis e local primeiro; pago só com o custo escrito e com a sua aprovação.</li><li>Toda skill ou plugin de terceiros passa pelo SkillSpector antes de ser instalado.</li><li>O que já está instalado vem antes de instalar algo novo.</li><li>Nada é instalado, conectado ou gasta crédito sem você aprovar.</li></ol>
   <h3>Como ler a confiabilidade</h3>
   <ul><li><b>Estrelas e forks</b>: popularidade no GitHub, conferida na data mostrada.</li>
   <li><b>Última atualização</b>: um repositório parado há mais de 6 meses pede cuidado.</li>

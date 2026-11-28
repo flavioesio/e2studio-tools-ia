@@ -1,6 +1,6 @@
 # Manual de Ferramentas & Workflows — Tempo de Reprogramar
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **66 ferramentas · 7 workflows · 14 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **72 ferramentas · 7 workflows · 14 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -55,7 +55,7 @@ Clipes de até 15 s gerados por IA e montados num vídeo curto.
 | --- | --- | --- |
 | Storyboard | storyboard-cinematografico | — |
 | Prompts de cena | diretor-de-cinema | diretor-de-animacao, da-historia-aos-clipes |
-| Personagem fixo | Skills de personagem e cena (instaladas) | — |
+| Personagem fixo | Character Sheet Studio | Personagens com cara de filme, GTA Scene Director, Wan Scene Director |
 | Geração de vídeo | LTX 2.5 (Lightricks) | Open-Higgsfield-AI |
 | Montagem | FFmpeg | Remotion |
 
@@ -88,7 +88,8 @@ Imagens PNG prontas (carrossel 1080×1350, story 1080×1920, thumbnail 1280×720
 | Layout e render | Remotion | HyperFrames (HeyGen) |
 | Qualidade visual | Impeccable | Taste Skill |
 | Ilustração em código (opcional) | opcional | claude-drawing-skill, huashu-art-motion |
-| Fotos e personagens com IA (opcional) | opcional | Skills de personagem e cena (instaladas) |
+| Fotos, personagens e produtos com IA (opcional) | opcional | Photoshooting, Character Sheet Studio, Personagens com cara de filme, Trapper Aesthetic (ideias visuais) |
+| Conferir produto na arte (opcional) | opcional | Revisor de Produto (ficha de produto) |
 
 Começar: `python scripts/novo_projeto.py --workflow W7`
 
@@ -158,7 +159,6 @@ Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a
 | video-making | Skills de motion e animação | Grátis | — | — | Instalado | Skill instalada para criar um vídeo novo do zero. |
 | humanblender-camera | Skills de motion e animação | Grátis | — | — | Instalado | Movimento de câmera e blocagem no Blender, depois prompt para Seedance. |
 | human-edit | Edição e pós-produção | Grátis | — | — | Instalado | Edita vídeo falado em 9:16: decupagem, gancho, cortes de pausa, zoom, inserts, legendas, CTA e áudio. |
-| Skills de personagem e cena (instaladas) | Vídeo e avatar com IA | Grátis | — | — | Instalado | gta-scene-director, wan-scene-director, character-sheet-studio, photoshooting e personagens-com-cara-de-filme: personagens, referências e cenas consistentes para vídeo com IA. |
 | diretor-de-cinema | Prompts de vídeo e cinema | Grátis | — | — | Instalado | Transforma uma ideia em prompt Seedance com cara de filmado: câmera na mão, luz prática, continuidade. |
 | diretor-de-animacao | Prompts de vídeo e cinema | Grátis | — | — | Instalado | Prompts de animação para Seedance 2.0/2.5, com catálogo de falhas para corrigir. |
 | da-historia-aos-clipes | Prompts de vídeo e cinema | Grátis | — | — | Instalado | Transforma roteiro ou história em clipes de até 15 s com prompts prontos. |
@@ -167,6 +167,13 @@ Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a
 | frontend-design | Design e qualidade visual | Grátis | — | — | Instalado | Direção estética e tipografia para interfaces. |
 | skill-creator | Produtividade do Claude Code | Grátis | — | — | Instalado | Cria, testa e melhora skills. |
 | replica-skill (pacote) | Clonar apps | Grátis | — | — | Instalado | Onze skills, do mapeamento do app original ao deploy do clone com marca própria: recon, architect, design, build, backend, test, diff, entrepreneur, brand, launch e deploy. |
+| Character Sheet Studio | Imagens e personagens com IA | Grátis | — | — | Instalado | Cria character sheets (fichas de personagem) a partir de fotos reais, mantendo o rosto intocado: pede as fotos, escolhe modelo e conexão, gera os corpos e monta o board. Base para manter o mesmo personagem em todas as cenas. |
+| Revisor de Produto (ficha de produto) | Imagens e personagens com IA | Grátis | — | — | Instalado | Monta sozinho a ficha do produto a partir das fotos oficiais e confere, parte por parte (cor, forma, contagem, textos, logo, acabamento), se o produto da arte feita com IA bate com o original. Entrega relatório, comparativo e prompts de correção. |
+| Personagens com cara de filme | Imagens e personagens com IA | Grátis | — | — | Instalado | Escreve prompts de imagem prontos num visual fotográfico de cinema: character sheets, key art, close-ups, locações, objetos, mascotes e pôsteres. Também cria variações a partir de uma referência. |
+| Photoshooting | Imagens e personagens com IA | Grátis | — | — | Instalado | Ensaio fotográfico com IA: três linhas criativas, aprova um visual e desdobra numa série coerente, preservando rosto, figurino, produto e embalagem. |
+| GTA Scene Director | Imagens e personagens com IA | Grátis | — | — | Instalado | Leva fotos reais a cenas estilo GTA V: personagem ou objeto em 3D de referência e prompt de vídeo com identidade, câmera e áudio consistentes. |
+| Wan Scene Director | Imagens e personagens com IA | Grátis | — | — | Instalado | Recria um vídeo com novos personagens no Wan 3.0: organiza fotos de rosto e figurinos, prepara referências e entrega prompts para uso manual. |
+| Trapper Aesthetic (ideias visuais) | Imagens e personagens com IA | Grátis | — | — | Instalado | Gera conceitos visuais detalhados na estética "trapper" (granulado, flash, luxo de rua, imagens surreais) para imagens e vídeos. |
 
 ## Plugin
 

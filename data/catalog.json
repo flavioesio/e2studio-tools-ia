@@ -87,6 +87,10 @@
   "M": {
    "nome": "Pesquisa e segurança",
    "desc": "Pesquisar na internet e checar skills antes de instalar."
+  },
+  "N": {
+   "nome": "Imagens e personagens com IA",
+   "desc": "Personagens consistentes, ensaios, produtos e cenas para imagem e vídeo."
   }
  },
  "grupos": {
@@ -1712,39 +1716,6 @@
    }
   },
   {
-   "id": "skills-personagem",
-   "nome": "Skills de personagem e cena (instaladas)",
-   "categoria": "skill",
-   "area": "E",
-   "descricao": "gta-scene-director, wan-scene-director, character-sheet-studio, photoshooting e personagens-com-cara-de-filme: personagens, referências e cenas consistentes para vídeo com IA.",
-   "custo": "Grátis",
-   "custo_detalhe": "Skills grátis; geradores à parte",
-   "onde_roda": "Claude",
-   "status": "Instalado",
-   "confianca": "Verificado",
-   "fontes": [
-    "Já tinha"
-   ],
-   "workflows": [
-    "W4",
-    "W7"
-   ],
-   "github": null,
-   "site": null,
-   "criador": null,
-   "instalar": null,
-   "imagens": [],
-   "tags": [],
-   "instalacao": {
-    "modo": "app",
-    "requer": [],
-    "cmd": {},
-    "verificar": null,
-    "scan": null,
-    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
-  },
-  {
    "id": "voicestudio",
    "nome": "VoiceStudio",
    "categoria": "aplicativo",
@@ -3328,6 +3299,246 @@
     "scan": "https://github.com/DietrichGebert/ponytail",
     "nota": "Dentro do Claude Code também funciona: /plugin marketplace add DietrichGebert/ponytail e /plugin install ponytail@ponytail"
    }
+  },
+  {
+   "id": "character-sheet-studio",
+   "nome": "Character Sheet Studio",
+   "categoria": "skill",
+   "area": "N",
+   "descricao": "Cria character sheets (fichas de personagem) a partir de fotos reais, mantendo o rosto intocado: pede as fotos, escolhe modelo e conexão, gera os corpos e monta o board. Base para manter o mesmo personagem em todas as cenas.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de imagem/vídeo é à parte",
+   "onde_roda": "Claude (app)",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4",
+    "W7"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "instalada"
+   ],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
+  },
+  {
+   "id": "revisor-de-produto",
+   "nome": "Revisor de Produto (ficha de produto)",
+   "categoria": "skill",
+   "area": "N",
+   "descricao": "Monta sozinho a ficha do produto a partir das fotos oficiais e confere, parte por parte (cor, forma, contagem, textos, logo, acabamento), se o produto da arte feita com IA bate com o original. Entrega relatório, comparativo e prompts de correção.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de imagem/vídeo é à parte",
+   "onde_roda": "Claude (app)",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W7"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "instalada"
+   ],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
+  },
+  {
+   "id": "personagens-com-cara-de-filme",
+   "nome": "Personagens com cara de filme",
+   "categoria": "skill",
+   "area": "N",
+   "descricao": "Escreve prompts de imagem prontos num visual fotográfico de cinema: character sheets, key art, close-ups, locações, objetos, mascotes e pôsteres. Também cria variações a partir de uma referência.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de imagem/vídeo é à parte",
+   "onde_roda": "Claude (app)",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4",
+    "W7"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "instalada"
+   ],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
+  },
+  {
+   "id": "photoshooting",
+   "nome": "Photoshooting",
+   "categoria": "skill",
+   "area": "N",
+   "descricao": "Ensaio fotográfico com IA: três linhas criativas, aprova um visual e desdobra numa série coerente, preservando rosto, figurino, produto e embalagem.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de imagem/vídeo é à parte",
+   "onde_roda": "Claude (app)",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W7"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "instalada"
+   ],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
+  },
+  {
+   "id": "gta-scene-director",
+   "nome": "GTA Scene Director",
+   "categoria": "skill",
+   "area": "N",
+   "descricao": "Leva fotos reais a cenas estilo GTA V: personagem ou objeto em 3D de referência e prompt de vídeo com identidade, câmera e áudio consistentes.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de imagem/vídeo é à parte",
+   "onde_roda": "Claude (app)",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "instalada"
+   ],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
+  },
+  {
+   "id": "wan-scene-director",
+   "nome": "Wan Scene Director",
+   "categoria": "skill",
+   "area": "N",
+   "descricao": "Recria um vídeo com novos personagens no Wan 3.0: organiza fotos de rosto e figurinos, prepara referências e entrega prompts para uso manual.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de imagem/vídeo é à parte",
+   "onde_roda": "Claude (app)",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "instalada"
+   ],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
+  },
+  {
+   "id": "trapper-aesthetic",
+   "nome": "Trapper Aesthetic (ideias visuais)",
+   "categoria": "skill",
+   "area": "N",
+   "descricao": "Gera conceitos visuais detalhados na estética \"trapper\" (granulado, flash, luxo de rua, imagens surreais) para imagens e vídeos.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de imagem/vídeo é à parte",
+   "onde_roda": "Claude (app)",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W7"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "instalada"
+   ],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   }
  ],
  "fontes": [
@@ -3987,9 +4198,13 @@
     {
      "id": "personagem",
      "etapa": "Personagem fixo",
-     "principal": "skills-personagem",
-     "alternativas": [],
-     "nota": "Character sheet para manter o mesmo rosto."
+     "principal": "character-sheet-studio",
+     "alternativas": [
+      "personagens-com-cara-de-filme",
+      "gta-scene-director",
+      "wan-scene-director"
+     ],
+     "nota": "Ficha do personagem para manter o mesmo rosto em todas as cenas (no app Claude)."
     },
     {
      "id": "gerador",
@@ -4093,7 +4308,10 @@
     "diretor-de-cinema",
     "diretor-de-animacao",
     "da-historia-aos-clipes",
-    "skills-personagem",
+    "character-sheet-studio",
+    "personagens-com-cara-de-filme",
+    "gta-scene-director",
+    "wan-scene-director",
     "ltx",
     "open-higgsfield",
     "ffmpeg",
@@ -4329,12 +4547,24 @@
     },
     {
      "id": "foto",
-     "etapa": "Fotos e personagens com IA (opcional)",
+     "etapa": "Fotos, personagens e produtos com IA (opcional)",
      "principal": null,
      "alternativas": [
-      "skills-personagem"
+      "photoshooting",
+      "character-sheet-studio",
+      "personagens-com-cara-de-filme",
+      "trapper-aesthetic"
      ],
-     "nota": "Gera prompts para um gerador de imagem externo."
+     "nota": "Skills do app Claude: geram prompts para um gerador de imagem externo."
+    },
+    {
+     "id": "produto",
+     "etapa": "Conferir produto na arte (opcional)",
+     "principal": null,
+     "alternativas": [
+      "revisor-de-produto"
+     ],
+     "nota": "Compara a arte com as fotos oficiais do produto."
     }
    ],
    "perguntas": [
@@ -4438,7 +4668,11 @@
     "taste-skill",
     "claude-drawing-skill",
     "huashu-art-motion",
-    "skills-personagem"
+    "photoshooting",
+    "character-sheet-studio",
+    "personagens-com-cara-de-filme",
+    "trapper-aesthetic",
+    "revisor-de-produto"
    ],
    "comando": "python scripts/novo_projeto.py --workflow W7"
   },

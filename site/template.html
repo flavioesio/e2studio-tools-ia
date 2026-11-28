@@ -604,6 +604,22 @@ footer{color:var(--muted)!important}
 /* responsivo */
 @media(max-width:900px){.st-sec{grid-template-columns:1fr;gap:16px;padding:28px 0}.st-l{position:static}.st-list{grid-template-columns:1fr}}
 @media(max-width:600px){.st-hero{padding:32px 0 24px}.st-p{font-size:17px}.row{grid-template-columns:40px 1fr;padding:14px 10px;gap:12px}.row-ic{width:40px;height:40px}.row-t b{font-size:20px}.row-t small{font-size:14px}.row-n{grid-column:2;font-size:13px}.pl{padding:11px 16px;font-size:15px}}
+
+/* workflows enxutos */
+.wf2.slim{padding:22px 24px}
+.wf2.slim .wf2t h3{font-size:21px!important}
+.sline{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;counter-reset:sn}
+.sn{display:flex;align-items:center;gap:8px;counter-increment:sn}
+.sn:not(:last-child):after{content:"";width:14px;height:1.5px;background:#C9CCD2}
+.sn-b{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:9px;padding:6px 12px 6px 6px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);transition:border-color .15s}
+.sn-b:hover,.sn-b:focus-visible{border-color:#000;outline:0}
+.sn-th{position:relative;flex:none;width:34px;height:34px;border-radius:8px;overflow:hidden;background:#E7E9ED}.sn-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.sn-th .thp .ic{width:15px;height:15px}
+.sn-t{display:flex;flex-direction:column;line-height:1.2}.sn-t small{font-size:11.5px}.sn-t b{font-size:14px;font-weight:600;max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wf-open{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:9px 14px;border-radius:10px;font-weight:600;font-size:14.5px;color:#000;border:1.5px solid #000}
+.wf-open:hover,.wf-open.on{background:#000;color:#fff}
+.wf-more{margin-top:14px}
+.wf-more .tabs{margin-top:0;padding-top:0;border-top:0!important}
+@media(max-width:600px){.sn:not(:last-child):after{display:none}.sline{gap:6px}.sn-b{padding:5px 10px 5px 5px}.sn-t b{max-width:120px}}
 </style>
 </head>
 <body>
@@ -669,7 +685,7 @@ footer{color:var(--muted)!important}
   </section>
   <section id="v-workflows" hidden>
     <h2 class="wfh">Qual é o seu objetivo?</h2>
-    <p class="lead">Cada workflow é uma esteira: a melhor ferramenta por etapa, as alternativas e um comando que monta o projeto.</p>
+    <p class="lead">Escolha um objetivo. Cada workflow mostra as ferramentas em ordem; clique numa para ver os detalhes.</p>
     <div class="goals" id="goals"></div>
     <div id="wfs"></div>
   </section>
@@ -829,14 +845,9 @@ function renderGoals(){
 }
 function toolChip(id,big){const t=byId[id];return `<span class="tool" data-tool="${id}">${esc(t.nome)}${t.github?.stars!=null?` <span class="muted">★${fmtN(t.github.stars)}</span>`:''}</span>`}
 function node(e,i){
-  const alts=e.alternativas.filter(x=>x!==e.principal);
   const t=e.principal?byId[e.principal]:null;
-  const altH=alts.length?`<div class="nalt"><span>ou</span>${alts.slice(0,2).map(x=>`<button class="mini" data-tool="${x}">${esc(byId[x].nome)}</button>`).join('')}${alts.length>2?`<span class="more" title="${esc(alts.slice(2).map(x=>byId[x].nome).join(', '))}">+${alts.length-2}</span>`:''}</div>`:'';
-  return `<li class="node ${t?'':'opt'}" ${e.nota?`title="${esc(e.nota)}"`:''}>
-    <div class="nh"><span class="nn">${String(i+1).padStart(2,'0')}</span>${ic(etapaIc(e.etapa),16)}<span class="ne">${esc(e.etapa)}</span></div>
-    ${t?`<button class="ntool" data-tool="${t.id}">${thumb(t,'nth')}<span class="ntn"><b>${esc(t.nome)}</b><small class="${custoCls(t.custo)}">${esc(t.custo)}${t.github?.stars!=null?` · ★${fmtN(t.github.stars)}`:''}</small></span></button>`
-       :`<div class="nopt">${esc(e.nota||'Opcional')}</div>`}
-    ${altH}</li>`;
+  if(!t) return '';
+  return `<li class="sn"><button class="sn-b" data-tool="${t.id}" title="${esc(e.etapa)}${e.nota?': '+esc(e.nota):''}">${thumb(t,'sn-th')}<span class="sn-t"><small>${esc(e.etapa)}</small><b>${esc(t.nome)}</b></span></button></li>`;
 }
 function renderWfs(){
   let html='';
@@ -847,28 +858,28 @@ function renderWfs(){
     html+=ws.map(w=>{
       const cmdT=`python scripts/novo_projeto.py --workflow ${w.id}`, cmdC=`/novo-projeto ${w.id}`;
       const qs=w.perguntas.map(q=>`<li><b>${esc(q.pergunta)}</b>${q.opcoes?`<div class="opts">${q.opcoes.map(o=>`<span class="qopt">${esc(o.rotulo)}</span>`).join('')}</div>`:''}</li>`).join('');
-      return `<article class="wf2" id="wf-${w.id}">
-        <div class="wf2h"><span class="wid">${w.id}</span><div class="wf2t"><h3>${esc(w.nome)}${w.recomendado?` <span class="rec">${ic('star',13)} recomendado</span>`:''}</h3><p>${esc(w.para)}</p></div>
-          <div class="wf2m"><span class="b ${/^Grátis/.test(w.custo)?'free':'mix'}">${esc(w.custo)}</span><span class="b">${ic('settings',12)} ${esc(w.setup)}</span></div></div>
-        <ol class="pipe">${w.etapas.map(node).join('')}</ol>
-        <div class="res">${ic('target',18)}<div><span class="muted">Resultado</span><br>${esc(w.resultado)}</div></div>
-        ${w.lacuna?`<div class="lac">${ic('info',15)} ${esc(w.lacuna)}</div>`:''}
+      return `<article class="wf2 slim" id="wf-${w.id}">
+        <div class="wf2h"><span class="wid">${w.id}</span><div class="wf2t"><h3>${esc(w.nome)}</h3><p>${esc(w.para)}</p></div>
+          <div class="wf2m">${w.recomendado?'<span class="b gold">Recomendado</span>':''}<span class="b ${/^Grátis/.test(w.custo)?'free':'mix'}">${/^Grátis/.test(w.custo)?'Grátis':'Misto'}</span></div></div>
+        <ol class="sline">${w.etapas.map(node).join('')}</ol>
+        <button class="wf-open" aria-expanded="false">${ic('terminal',16)} Como começar</button>
+        <div class="wf-more" hidden>
         <div class="tabs" role="tablist">
-          <button class="on" data-t="go">${ic('terminal',15)} Começar</button>
-          <button data-t="q">${ic('message-circle-question',15)} Perguntas <span class="cnt">${w.perguntas.length}</span></button>
-          <button data-t="p">${ic('list-checks',15)} Passo a passo <span class="cnt">${w.passos.length}</span></button>
-          <button data-t="pr">${ic('message-square-text',15)} Primeiro prompt</button>
-          <span class="srcs">${w.fontes.map(f=>`<span class="b">${f}</span>`).join('')}</span>
+          <button class="on" data-t="go">Comando</button>
+          <button data-t="q">Perguntas</button>
+          <button data-t="p">Passo a passo</button>
+          <button data-t="pr">Primeiro prompt</button>
         </div>
-        <div class="tp" data-p="go"><div class="cmds"><div><small>No terminal, na pasta do manual</small><pre class="cmd">${esc(cmdT)}${copyBtn(cmdT)}</pre></div><div><small>Ou no Claude Code</small><pre class="cmd">${esc(cmdC)}${copyBtn(cmdC)}</pre></div></div>
-          <p class="muted hint">Faz as perguntas, confere o computador, passa o SkillSpector e instala com a sua confirmação. No fim, cria a pasta com CLAUDE.md e PASSO-A-PASSO.md.</p></div>
+        <div class="tp" data-p="go"><div class="cmds"><div><small>No Claude Code</small><pre class="cmd">${esc(cmdC)}${copyBtn(cmdC)}</pre></div><div><small>Ou no terminal</small><pre class="cmd">${esc(cmdT)}${copyBtn(cmdT)}</pre></div></div></div>
         <div class="tp" data-p="q" hidden><ol class="qs2">${qs}</ol></div>
         <div class="tp" data-p="p" hidden><ol class="steps">${w.passos.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>
         <div class="tp" data-p="pr" hidden><div class="prompt">${esc(w.prompt)}${copyBtn(w.prompt)}</div></div>
+        </div>
       </article>`}).join('');
   }
   $('#wfs').innerHTML=html;
   bindCommon($('#wfs'));
+  $('#wfs').querySelectorAll('.wf-open').forEach(b=>b.onclick=()=>{const m=b.nextElementSibling;m.hidden=!m.hidden;b.setAttribute('aria-expanded',!m.hidden);b.classList.toggle('on',!m.hidden)});
   $('#wfs').querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{const a=b.closest('.wf2');a.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));a.querySelectorAll('.tp').forEach(x=>x.hidden=x.dataset.p!==b.dataset.t)});
 }
 function renderFontes(){

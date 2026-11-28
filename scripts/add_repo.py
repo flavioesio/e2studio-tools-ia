@@ -24,7 +24,7 @@ SKIP = ("shields.io", "badge", "star-history", "contrib.rocks", "visitor", "koma
 
 
 def fetch(url, binary=False):
-    req = urllib.request.Request(url, headers={"User-Agent": "manual-ferramentas"})
+    req = urllib.request.Request(url, headers={"User-Agent": "e2studio-ia"})
     tok = os.environ.get("GITHUB_TOKEN")
     if tok and "api.github.com" in url:
         req.add_header("Authorization", f"Bearer {tok}")

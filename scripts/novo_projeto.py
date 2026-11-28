@@ -303,7 +303,7 @@ def criar_projeto(w, respostas, sel, passos, base):
     (pasta / ".manual" / "plano.json").write_text(json.dumps(passos, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # CLAUDE.md do projeto
-    L = [f"# {nome}", "", f"Projeto criado em {hoje} a partir do workflow **{w['id']} — {w['nome']}** do Manual de Ferramentas.",
+    L = [f"# {nome}", "", f"Projeto criado em {hoje} a partir do workflow **{w['id']} — {w['nome']}** do manual da E2Studio IA.",
          "Responda sempre em português.", "", "## Objetivo", w["para"], "", f"**Resultado esperado:** {w['resultado']}", "",
          "## Escolhas feitas na instalação"] + [f"- {k}: {v}" for k, v in rot.items()] + ["",
          "## Ferramentas deste projeto", "| Etapa | Ferramenta | Custo | Link |", "| --- | --- | --- | --- |"]
@@ -367,7 +367,7 @@ def main():
         listar()
         return
     auto = a.sim
-    print(c("\n  TR  Manual de Ferramentas — novo projeto", GOLD))
+    print(c("\n  E2  E2Studio IA — novo projeto", GOLD))
     print(c(f"  sistema: {SO} · {len(TOOLS)} ferramentas · {len(WFS)} workflows", DIM))
 
     wid = a.workflow.upper() if a.workflow else escolher_workflow(auto)

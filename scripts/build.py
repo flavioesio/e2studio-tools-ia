@@ -52,7 +52,7 @@ def fmt_stars(n):
 
 def readme(d):
     L = []
-    L.append("# Manual de Ferramentas & Workflows — Tempo de Reprogramar\n")
+    L.append("# E2Studio IA — Ferramentas & Workflows\n")
     L.append(f"Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. "
              f"**{len(d['ferramentas'])} ferramentas · {len(d['workflows'])} workflows · "
              f"{len(d['fontes'])} URLs analisadas** · atualizado em {d['atualizado']}.\n")

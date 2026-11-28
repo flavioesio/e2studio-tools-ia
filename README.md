@@ -1,4 +1,4 @@
-# Manual de Ferramentas & Workflows — Tempo de Reprogramar
+# E2Studio IA — Ferramentas & Workflows
 
 Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **86 ferramentas · 9 workflows · 18 URLs analisadas** · atualizado em 2026-11-28.
 

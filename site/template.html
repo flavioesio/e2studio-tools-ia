@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<title>Manual de Ferramentas — Tempo de Reprogramar</title>
+<title>E2Studio IA — Ferramentas &amp; Workflows</title>
 <style>
 :root{
   --bg:#0b0b0c; --panel:#141416; --panel2:#1b1b1e; --line:#2a2a2e;
@@ -273,8 +273,8 @@ pre.cmd{background:rgba(5,5,7,.8);border-color:rgba(110,231,255,.18);box-shadow:
 <body>
 <canvas id="fx"></canvas><div class="bg-grid"></div><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="progress" id="prog"></div><div class="toast" id="toast"></div>
 <header><div class="top">
-  <div class="logo">TR</div>
-  <div class="brand"><h1>Manual de Ferramentas &amp; Workflows</h1><p id="sub"></p></div>
+  <div class="logo" aria-label="E2Studio IA"><svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 9H7v22h10M7 20h8"/><path d="M22 13.5a5.5 5.5 0 0 1 11 0c0 5-11 9.5-11 17.5h11"/></svg></div>
+  <div class="brand"><h1>E2Studio IA</h1><p id="sub"></p></div>
   <nav>
     <button data-v="catalogo" class="on">Catálogo</button>
     <button data-v="workflows">Workflows</button>
@@ -284,8 +284,8 @@ pre.cmd{background:rgba(5,5,7,.8);border-color:rgba(110,231,255,.18);box-shadow:
 </div></header>
 <main>
   <section id="v-catalogo">
-    <div class="hero"><div class="eyebrow">Tempo de Reprogramar · Sistema de ferramentas</div>
-      <h2>O arsenal de IA<br>para criar sem aparecer.</h2>
+    <div class="hero"><div class="eyebrow">E2Studio IA · Estúdio e consultoria</div>
+      <h2>Ferramentas e workflows de IA<br>para cada projeto do estúdio.</h2>
       <p>Catálogo vivo com estrelas, criadores e workflows prontos para <span class="typed" id="typed"></span></p></div>
     <div class="stats" id="stats"></div>
     <div class="layout">
@@ -342,7 +342,7 @@ const custoGrp = c=> /^Grátis/.test(c)?'Grátis': c==='Pago'?'Pago':'Misto / de
 const statusGrp = s=> /^Instalado/.test(s)||s==='Conectado'?'Já tenho': s;
 const state = {q:'',custo:new Set(),status:new Set(),wf:new Set(),area:new Set(),cat:new Set(),sort:'cat'};
 
-$('#sub').textContent = `Tempo de Reprogramar · ${T.length} ferramentas · ${D.workflows.length} workflows · atualizado em ${fmtD(D.atualizado)}`;
+$('#sub').textContent = `Ferramentas & Workflows · ${T.length} ferramentas · ${D.workflows.length} workflows · atualizado em ${fmtD(D.atualizado)}`;
 $('#foot').innerHTML = `Dados em <code>data/catalog.json</code> · estrelas conferidas em ${fmtD(D.atualizado)} · gerado por <code>scripts/build.py</code>`;
 
 function stats(){
@@ -404,6 +404,7 @@ function render(){
   $('#list').innerHTML=html;
   document.querySelectorAll('.card').forEach(c=>c.onclick=()=>open(c.dataset.id));
 }
+function dlHref(d){const local=location.protocol==='file:'||/github\.io$|^localhost$|^127\./.test(location.hostname);return (!local&&d.blob)?d.blob:d.arquivo}
 function copyBtn(text){return `<button class="copy" data-copy="${esc(text)}">copiar</button>`}
 function open(id){
   const t=byId[id]; if(!t) return; const g=t.github;
@@ -420,7 +421,7 @@ function open(id){
      <h2>${esc(t.nome)}</h2><div class="muted" style="font-size:14px">${esc(t.descricao)}</div></div>
    ${t.imagens.length?`<div class="dsec"><h4>Imagens de referência</h4><div class="gallery">${t.imagens.map(i=>`<img src="${esc(i)}" alt="${esc(t.nome)}" loading="lazy" onerror="this.remove()">`).join('')}</div></div>`:''}
    <div class="dsec"><h4>Confiabilidade e detalhes</h4><div class="kv">${kv.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div></div>
-   ${t.download?`<div class="dsec dlsec"><h4>Baixar arquivo</h4><a class="dlbtn" href="${esc(t.download.arquivo)}" download="${esc(t.id)}.zip"><span class="ic">⬇</span><span><b>${esc(t.download.pasta)}.zip</b><small>${t.download.tipo==='plugin'?'Plugin':'Skill'} · ${t.download.arquivos} ${t.download.arquivos>1?'arquivos':'arquivo'} · ${esc(t.download.tamanho)}</small></span></a><p class="muted" style="font-size:12.8px;margin:10px 0 0">${esc(t.download.como)}</p><p class="muted" style="font-size:12px;margin:6px 0 0">Este item não tem página pública. O arquivo é a cópia que está instalada na sua conta.</p></div>`:''}
+   ${t.download?`<div class="dsec dlsec"><h4>Baixar arquivo</h4><a class="dlbtn" href="${esc(dlHref(t.download))}" download="${esc(t.download.pasta)}.zip" data-blob="${esc(t.download.blob||'')}" data-name="${esc(t.download.pasta)}.zip"><span class="ic">⬇</span><span><b>${esc(t.download.pasta)}.zip</b><small>${t.download.tipo==='plugin'?'Plugin':'Skill'} · ${t.download.arquivos} ${t.download.arquivos>1?'arquivos':'arquivo'} · ${esc(t.download.tamanho)}</small></span></a><p class="muted" style="font-size:12.8px;margin:10px 0 0">${esc(t.download.como)}</p><p class="muted" style="font-size:12px;margin:6px 0 0">Este item não tem página pública. O arquivo é a cópia que está instalada na sua conta.</p></div>`:''}
    ${links.length?`<div class="dsec"><h4>Links originais</h4>${links.map(l=>`<div style="margin:4px 0">${l}</div>`).join('')}</div>`:''}
    ${(t.skills_destaque||[]).length?`<div class="dsec"><h4>Skills em destaque (${t.skills_destaque.length}) — como usar</h4>${t.skills_destaque.map(k=>`<div class="sk"><div class="skh"><b>${esc(k.nome)}</b> <code>${esc(k.comando)}</code></div><div class="muted" style="font-size:13px;margin:3px 0 6px">${esc(k.faz)}</div>${k.dica?`<div class="skd">Dica: ${esc(k.dica)}</div>`:''}<div class="prompt" style="font-size:12.8px">${esc(k.prompt)}${copyBtn(k.prompt)}</div></div>`).join('')}</div>`:''}
    ${t.instalar?`<div class="dsec"><h4>Instalar</h4><pre class="cmd">${esc(t.instalar)}${copyBtn(t.instalar)}</pre><p class="muted" style="font-size:12.5px;margin:8px 0 0">Antes de instalar, passe o SkillSpector (NVIDIA) e peça ao Claude para ler o repositório e confirmar o que ele instala.</p></div>`:''}
@@ -593,6 +594,20 @@ addEventListener('scroll', () => { const h = document.documentElement; prog.styl
 const toast = document.getElementById('toast');
 document.addEventListener('click', e => { if (e.target.closest('[data-copy]')) { toast.textContent = 'Copiado ✓'; toast.classList.add('on'); clearTimeout(toast._t); toast._t = setTimeout(() => toast.classList.remove('on'), 1400); } });
 }
+
+// Download: no site local/GitHub o link baixa direto; dentro do Claude usa o recurso de downloads do artifact
+document.addEventListener('click',async e=>{
+  const a=e.target.closest('.dlbtn'); if(!a) return;
+  const local=location.protocol==='file:'||/github\.io$|^localhost$|^127\./.test(location.hostname);
+  if(local||!a.dataset.blob||!window.claude?.use) return;
+  e.preventDefault();
+  const tst=m=>{const t=document.getElementById('toast'); if(t){t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)}};
+  try{
+    const dl=await window.claude.use('downloads'); if(!dl){tst('Download indisponível nesta visualização');return}
+    const r=await fetch(a.dataset.blob); if(!r.ok) throw {code:'unavailable'};
+    await dl.save({filename:a.dataset.name,data:await r.blob()}); tst('Baixado ✓');
+  }catch(err){ if(err?.code!=='declined') tst('Não foi possível baixar aqui. Use o .zip do repositório.'); }
+});
 </script>
 </body>
 </html>

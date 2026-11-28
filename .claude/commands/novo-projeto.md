@@ -3,7 +3,7 @@ description: Monta um projeto novo a partir de um workflow do manual (perguntas,
 argument-hint: "[W1-W7 ou o objetivo em palavras]"
 ---
 
-Você vai montar um projeto novo para o usuário a partir do Manual de Ferramentas. Responda em português, em frases curtas.
+Você vai montar um projeto novo para o usuário a partir do manual da E2Studio IA. Responda em português, em frases curtas.
 
 Argumento recebido: $ARGUMENTS
 

@@ -1,6 +1,6 @@
-# Manual de Ferramentas & Workflows — instruções para o Claude
+# E2Studio IA — Ferramentas & Workflows: instruções para o Claude
 
-Este repositório é o catálogo vivo de ferramentas, skills e modelos de IA do canal Tempo de Reprogramar.
+Este repositório é o catálogo vivo de ferramentas, skills e modelos de IA da E2Studio IA, estúdio de IA e consultoria.
 Responda sempre em português.
 
 - **Fonte única:** `data/catalog.json`. Nunca edite `docs/index.html` nem `README.md` à mão: eles são gerados.

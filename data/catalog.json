@@ -1249,7 +1249,8 @@
         "pasta": "video-making",
         "arquivos": 2,
         "tamanho": "2 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/video-making/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/video-making/SKILL.md).",
+        "blob": "/_blob/4bfe71ef2234700d9b6b0a16e25a31cd"
       }
     },
     {
@@ -1288,7 +1289,8 @@
         "pasta": "humanblender-camera",
         "arquivos": 5,
         "tamanho": "10 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/humanblender-camera/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/humanblender-camera/SKILL.md).",
+        "blob": "/_blob/08df8f6816c4992eeacc1ca42415af5d"
       }
     },
     {
@@ -1329,7 +1331,8 @@
         "pasta": "human-edit",
         "arquivos": 31,
         "tamanho": "113 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/human-edit/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/human-edit/SKILL.md).",
+        "blob": "/_blob/29b2176895254148f36ce5befd52f789"
       }
     },
     {
@@ -1967,7 +1970,8 @@
         "pasta": "diretor-de-cinema",
         "arquivos": 10,
         "tamanho": "588 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/diretor-de-cinema/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/diretor-de-cinema/SKILL.md).",
+        "blob": "/_blob/d6767ba0aa816dca359106dcbb4e596e"
       }
     },
     {
@@ -2008,7 +2012,8 @@
         "pasta": "diretor-de-animacao",
         "arquivos": 7,
         "tamanho": "674 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/diretor-de-animacao/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/diretor-de-animacao/SKILL.md).",
+        "blob": "/_blob/488f126028df7bd3f56a79860dda0bb1"
       }
     },
     {
@@ -2049,7 +2054,8 @@
         "pasta": "da-historia-aos-clipes",
         "arquivos": 8,
         "tamanho": "592 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/da-historia-aos-clipes/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/da-historia-aos-clipes/SKILL.md).",
+        "blob": "/_blob/4322227cfc40078a6448645761cfbc1d"
       }
     },
     {
@@ -2090,7 +2096,8 @@
         "pasta": "storyboard-cinematografico",
         "arquivos": 6,
         "tamanho": "12 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/storyboard-cinematografico/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/storyboard-cinematografico/SKILL.md).",
+        "blob": "/_blob/cca4b4bc27134529c7af33a5d097ba23"
       }
     },
     {
@@ -2224,7 +2231,8 @@
         "pasta": "gravity-blueprint",
         "arquivos": 17,
         "tamanho": "28 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/gravity-blueprint/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/gravity-blueprint/SKILL.md).",
+        "blob": "/_blob/3cf54739f60543de90a78c22a012a2c2"
       }
     },
     {
@@ -2398,7 +2406,8 @@
         "pasta": "frontend-design",
         "arquivos": 2,
         "tamanho": "8 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/frontend-design/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/frontend-design/SKILL.md).",
+        "blob": "/_blob/682ce3ab200b3a850a052f391dba950b"
       }
     },
     {
@@ -2654,7 +2663,8 @@
         "pasta": "skill-creator",
         "arquivos": 18,
         "tamanho": "80 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/skill-creator/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/skill-creator/SKILL.md).",
+        "blob": "/_blob/8427f88be65e74b891607f581445aefa"
       }
     },
     {
@@ -2935,7 +2945,8 @@
         "pasta": "replica-skill",
         "arquivos": 39,
         "tamanho": "69 KB",
-        "como": "Claude Code: descompacte em ~/.claude/plugins/ e ative com /plugin. No app Claude: Configurações → Capacidades → enviar o plugin."
+        "como": "Claude Code: descompacte em ~/.claude/plugins/ e ative com /plugin. No app Claude: Configurações → Capacidades → enviar o plugin.",
+        "blob": "/_blob/67eee7e154ec91089eea561b2f0973c3"
       }
     },
     {
@@ -3524,7 +3535,8 @@
         "pasta": "character-sheet-studio",
         "arquivos": 16,
         "tamanho": "27 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/character-sheet-studio/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/character-sheet-studio/SKILL.md).",
+        "blob": "/_blob/6aa2f06d2a2f25e7289d0860c033762b"
       }
     },
     {
@@ -3567,7 +3579,8 @@
         "pasta": "revisor-de-produto",
         "arquivos": 5,
         "tamanho": "446 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/revisor-de-produto/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/revisor-de-produto/SKILL.md).",
+        "blob": "/_blob/62bb59f9f89bf503b8caaee515f9da7b"
       }
     },
     {
@@ -3611,7 +3624,8 @@
         "pasta": "personagens-com-cara-de-filme",
         "arquivos": 8,
         "tamanho": "595 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/personagens-com-cara-de-filme/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/personagens-com-cara-de-filme/SKILL.md).",
+        "blob": "/_blob/b415372d080dae06111e639d723ea237"
       }
     },
     {
@@ -3654,7 +3668,8 @@
         "pasta": "photoshooting",
         "arquivos": 6,
         "tamanho": "12 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/photoshooting/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/photoshooting/SKILL.md).",
+        "blob": "/_blob/36886e05316aaa122f20e32bed8ba819"
       }
     },
     {
@@ -3697,7 +3712,8 @@
         "pasta": "gta-scene-director",
         "arquivos": 1,
         "tamanho": "10 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/gta-scene-director/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/gta-scene-director/SKILL.md).",
+        "blob": "/_blob/c2ed53b360e245c1f0f19c6e1ee1915f"
       }
     },
     {
@@ -3740,7 +3756,8 @@
         "pasta": "wan-scene-director",
         "arquivos": 4,
         "tamanho": "9 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/wan-scene-director/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/wan-scene-director/SKILL.md).",
+        "blob": "/_blob/e9cb6d175ccaf1acee2b2fbd5070363d"
       }
     },
     {
@@ -3783,7 +3800,8 @@
         "pasta": "trapper-aesthetic-idea-generator",
         "arquivos": 1,
         "tamanho": "5 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/trapper-aesthetic-idea-generator/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/trapper-aesthetic-idea-generator/SKILL.md).",
+        "blob": "/_blob/db21d22fe341db2e45e1badb39595201"
       }
     },
     {
@@ -5454,9 +5472,9 @@
         },
         {
           "id": "marca",
-          "pergunta": "Cores e fonte da marca (ex.: dourado #D4AE5C sobre preto, fonte Inter)",
+          "pergunta": "Cores, fonte e logo da marca do projeto (ex.: azul #1E6BFF sobre branco, fonte Inter)",
           "tipo": "texto",
-          "padrao": "dourado #D4AE5C sobre preto, logo TR"
+          "padrao": ""
         },
         {
           "id": "pago",
@@ -5489,7 +5507,7 @@
         "Peça ajustes por texto (ritmo, cor, frase, transição).",
         "Renderize: 9:16 para Reels/Shorts, 16:9 para YouTube. Os arquivos ficam em saida/."
       ],
-      "prompt": "Leia o CLAUDE.md e o marca/marca.md. Faça um vídeo de 40 s sobre \"3 hábitos para reprogramar a mente\": primeiro me mostre o roteiro, depois gere as cenas e uma prévia antes de renderizar.",
+      "prompt": "Leia o CLAUDE.md e o marca/marca.md. Faça um vídeo de 40 s sobre \"[tema do vídeo]\": primeiro me mostre o roteiro, depois gere as cenas e uma prévia antes de renderizar.",
       "fontes": [
         "R2",
         "R6",
@@ -6169,9 +6187,9 @@
         },
         {
           "id": "marca",
-          "pergunta": "Cores e fonte da marca (ex.: dourado #D4AE5C sobre preto, fonte Inter)",
+          "pergunta": "Cores, fonte e logo da marca do projeto (ex.: azul #1E6BFF sobre branco, fonte Inter)",
           "tipo": "texto",
-          "padrao": "dourado #D4AE5C sobre preto, logo TR"
+          "padrao": ""
         },
         {
           "id": "pago",
@@ -6424,9 +6442,9 @@
         },
         {
           "id": "marca",
-          "pergunta": "Cores e fonte da marca (ex.: dourado #D4AE5C sobre preto, fonte Inter)",
+          "pergunta": "Cores, fonte e logo da marca do projeto (ex.: azul #1E6BFF sobre branco, fonte Inter)",
           "tipo": "texto",
-          "padrao": "dourado #D4AE5C sobre preto, logo TR"
+          "padrao": ""
         },
         {
           "id": "pago",
@@ -6643,7 +6661,7 @@
         "Aprove; o Claude agenda no Metricool.",
         "Toda semana: ler métricas e repetir o que funcionou."
       ],
-      "prompt": "Leia o CLAUDE.md. Pesquise o que está em alta sobre autodesenvolvimento (Reddit, YouTube, X), analise as métricas dos últimos 30 dias no Metricool e monte 7 roteiros para a próxima semana. Não agende nada sem minha confirmação.",
+      "prompt": "Leia o CLAUDE.md. Pesquise o que está em alta sobre [nicho do cliente] (Reddit, YouTube, X), analise as métricas dos últimos 30 dias no Metricool e monte 7 roteiros para a próxima semana. Não agende nada sem minha confirmação.",
       "fontes": [
         "R5",
         "R15",

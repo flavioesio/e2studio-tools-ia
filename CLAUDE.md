@@ -32,11 +32,11 @@ Responda sempre em português.
 5. **Reestruture o cenário:** releia os workflows. Se a ferramenta nova for melhor numa etapa (mais grátis, mais estrelas,
    mais ativa, já instalada), troque-a no workflow e mencione a antiga nos passos como alternativa. Crie área de uso ou workflow
    novo se nenhum servir. Atualize `status` de ferramentas que mudaram.
-6. Rode `scripts/build.py`, confira o site, faça o commit (`Adiciona RNN: <resumo>`) e o push.
+6. Rode `scripts/build.py`, confira o site e rode o `/e2-publicar` (commit `Adiciona RNN: <resumo>`, push e novo `.plugin`).
 7. Responda em poucas linhas: o que entrou, o que mudou nos workflows, o que ficou "Só no vídeo".
 
 ## Quando o usuário disser "novo projeto: <objetivo>"
-Use o comando `/novo-projeto` (arquivo `.claude/commands/novo-projeto.md`) ou `python scripts/novo_projeto.py`. Ao mudar workflows, mantenha em cada um: `grupo`, `etapas` (principal + alternativas), `perguntas` (com `escolhe`), `pastas`, `passos` e `prompt`. Toda ferramenta nova precisa do campo `instalacao` com o comando oficial do README.
+Use o comando `/e2-novo-projeto` do plugin ou `python scripts/novo_projeto.py`. Ao mudar workflows, mantenha em cada um: `grupo`, `etapas` (principal + alternativas), `perguntas` (com `escolhe`), `pastas`, `passos` e `prompt`. Toda ferramenta nova precisa do campo `instalacao` com o comando oficial do README.
 
 Leia o catálogo e devolva o portfólio: objetivo, entregável, workflow base (W1–W6) e adaptações, ferramentas por etapa
 (com estrelas, custo e status), alternativas descartadas, o que instalar/aprovar, custo estimado e o primeiro passo com prompt pronto.
@@ -73,3 +73,9 @@ Se um item não tem repositório nem site, mas temos o arquivo (skill ou plugin 
 - Ao adicionar uma ferramenta nova, veja em quais empregos ela entra e escreva o `papel` dela ali (uma linha).
 - Se uma URL nova cobre uma `lacuna`, atualize ou remova a lacuna.
 - O campo `empregos` de cada ferramenta é recalculado pelo script; não edite à mão.
+
+## Plugin e2studio-ia
+O repositório é a fonte do plugin. As skills ficam em `plugin/skills/` e o manifesto em `plugin/.claude-plugin/plugin.json`.
+- `python scripts/empacotar_plugin.py --versao X.Y.Z` monta `dist/e2studio-ia-X.Y.Z.plugin` (skills + o manual inteiro em `manual/`).
+- A versão fica em `e2studio.json` → `versao_plugin`. Patch para dados e URLs novas; minor para workflows, profissões, comandos ou layout.
+- `dist/` não vai para o Git.

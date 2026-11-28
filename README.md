@@ -12,7 +12,7 @@ Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúd
 python scripts/novo_projeto.py            # pergunta o objetivo
 python scripts/novo_projeto.py --workflow W2
 ```
-No Claude Code, aberto nesta pasta: `/novo-projeto` (ou `/novo-projeto W2`).
+Com o plugin **e2studio-ia** instalado: `/e2-novo-projeto` (ou `/e2-novo-projeto W2`). Todos os comandos: `/e2-guia`.
 
 ## Ferramentas por emprego
 

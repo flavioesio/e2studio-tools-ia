@@ -693,7 +693,7 @@ img.fit{object-fit:contain!important;object-position:center!important;padding:10
       <div class="st-l"><h3>Tipos de ferramenta</h3><p>Navegue pelo catálogo</p><a href="#" class="st-more" data-go="catalogo">Abrir o catálogo</a></div>
       <div class="st-list" id="h-cat"></div>
     </div>
-    <div class="st-foot"><span class="dot"></span><p>Escolheu? No Claude Code, rode <code>/novo-projeto</code> e siga as perguntas.</p></div>
+    <div class="st-foot"><span class="dot"></span><p>Escolheu? No Claude Code, rode <code>/e2-novo-projeto</code> e siga as perguntas.</p></div>
   </section>
 
   <section id="v-catalogo" hidden>
@@ -894,7 +894,7 @@ function renderWfs(){
     const ws=D.workflows.filter(w=>w.grupo===gk); if(!ws.length) continue;
     html+=`<div class="gtitle">${ic(GRP_IC[gk],20)}<h3>${esc(g.nome)}</h3><span class="muted">${esc(g.desc)}</span></div>`;
     html+=ws.map(w=>{
-      const cmdT=`python scripts/novo_projeto.py --workflow ${w.id}`, cmdC=`/novo-projeto ${w.id}`;
+      const cmdT=`python scripts/novo_projeto.py --workflow ${w.id}`, cmdC=`/e2-novo-projeto ${w.id}`;
       const qs=w.perguntas.map(q=>`<li><b>${esc(q.pergunta)}</b>${q.opcoes?`<div class="opts">${q.opcoes.map(o=>`<span class="qopt">${esc(o.rotulo)}</span>`).join('')}</div>`:''}</li>`).join('');
       return `<article class="wf2 slim" id="wf-${w.id}">
         <div class="wf2h"><span class="wid">${w.id}</span><div class="wf2t"><h3>${esc(w.nome)}</h3><p>${esc(w.para)}</p></div>
@@ -946,7 +946,7 @@ function renderComo(){
   <li>reavalia os workflows: se a ferramenta nova for melhor numa etapa, ela entra no lugar da atual (a antiga fica como alternativa);</li>
   <li>roda <code>python scripts/build.py</code>, que regera este site e o README, e faz o commit no repositório.</li></ol>
   <h3>Começar um projeto com um comando</h3>
-  <p>No terminal, dentro da pasta do manual: <code>python scripts/novo_projeto.py</code> (ou <code>--workflow W2</code> para pular a escolha). No Claude Code, aberto na pasta do manual: <code>/novo-projeto</code>. No app Claude, escreva <b>"novo projeto: &lt;objetivo&gt;"</b>.</p>
+  <p>No terminal, dentro da pasta do manual: <code>python scripts/novo_projeto.py</code> (ou <code>--workflow W2</code> para pular a escolha). Com o plugin <b>e2studio-ia</b> instalado: <code>/e2-novo-projeto</code>. Para ver todos os comandos do plugin: <code>/e2-guia</code>.</p>
   <ol><li>Pergunta o objetivo e as escolhas do workflow (Enter aceita a sugestão).</li><li>Confere o que já existe no computador: Python, Node, Git, uv, Claude Code e FFmpeg.</li>
   <li>Mostra a combinação e o plano, passa o SkillSpector em cada skill de terceiros e instala um passo por vez, pedindo confirmação.</li>
   <li>Cria a pasta do projeto com <code>CLAUDE.md</code> (instruções para o Claude), <code>PASSO-A-PASSO.md</code> (checklist com os comandos), <code>marca.md</code> e o primeiro prompt.</li></ol>

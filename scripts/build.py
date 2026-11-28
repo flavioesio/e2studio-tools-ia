@@ -65,7 +65,7 @@ def readme(d):
     L.append("**Atualizar:** cole uma URL no Claude e escreva \"adiciona ao manual\". Veja `CLAUDE.md`.\n")
     L.append("## Começar um projeto (um comando)\n")
     L.append("```bash\npython scripts/novo_projeto.py            # pergunta o objetivo\npython scripts/novo_projeto.py --workflow W2\n```")
-    L.append("No Claude Code, aberto nesta pasta: `/novo-projeto` (ou `/novo-projeto W2`).\n")
+    L.append("Com o plugin **e2studio-ia** instalado: `/e2-novo-projeto` (ou `/e2-novo-projeto W2`). Todos os comandos: `/e2-guia`.\n")
     byid = {t["id"]: t for t in d["ferramentas"]}
     if d.get("empregos"):
         L.append("## Ferramentas por emprego\n")

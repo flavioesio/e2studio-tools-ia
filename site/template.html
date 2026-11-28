@@ -98,6 +98,9 @@ pre.cmd{background:var(--panel);border:1px solid var(--line);border-radius:10px;
 .tool{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12.5px;cursor:pointer;background:var(--panel2)}
 .tool:hover{border-color:var(--gold);color:var(--gold2)}
 .prompt{background:var(--bg);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:10px 12px;font-size:13.3px;color:#e6e1d6;position:relative;padding-right:64px}
+.sk{padding:10px 0;border-top:1px dashed var(--line)}.sk:first-of-type{border-top:none;padding-top:0}
+.skh code{color:var(--gold2);font-size:12px;margin-left:4px}
+.skd{font-size:12px;color:var(--warn);margin-bottom:6px}
 /* objetivos */
 .wfh{font-size:20px;margin:6px 0 0}
 .goals{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-bottom:18px}
@@ -256,7 +259,7 @@ function card(t){
   const img=t.imagens[0], st=t.github?.stars;
   return `<div class="card" data-id="${t.id}">
     <div class="thumb"><span class="ph">${esc(t.nome[0])}</span>${img?`<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()" style="position:relative">`:''}${st!=null?`<span class="stars">★ ${fmtN(st)}</span>`:''}</div>
-    <div class="cbody"><h3>${esc(t.nome)}</h3><p>${esc(t.descricao)}</p>
+    <div class="cbody"><h3>${esc(t.nome)}</h3>${(t.skills_destaque||[]).length?`<span class="muted" style="font-size:12px">${t.skills_destaque.length} skills em destaque</span>`:''}<p>${esc(t.descricao)}</p>
     <div class="badges"><span class="b ${custoCls(t.custo)}">${esc(t.custo)}</span>${statusGrp(t.status)==='Já tenho'?'<span class="b inst">Já tenho</span>':`<span class="b">${esc(t.status)}</span>`}<span class="b">${esc(D.areas[t.area].nome)}</span>${t.workflows.map(w=>`<span class="b wfb">${w}</span>`).join('')}${/Só no vídeo/.test(t.confianca)?'<span class="b mix">Só no vídeo</span>':''}</div></div></div>`;
 }
 function render(){
@@ -295,10 +298,11 @@ function open(id){
    ${t.imagens.length?`<div class="dsec"><h4>Imagens de referência</h4><div class="gallery">${t.imagens.map(i=>`<img src="${esc(i)}" alt="${esc(t.nome)}" loading="lazy" onerror="this.remove()">`).join('')}</div></div>`:''}
    <div class="dsec"><h4>Confiabilidade e detalhes</h4><div class="kv">${kv.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div></div>
    ${links.length?`<div class="dsec"><h4>Links originais</h4>${links.map(l=>`<div style="margin:4px 0">${l}</div>`).join('')}</div>`:''}
+   ${(t.skills_destaque||[]).length?`<div class="dsec"><h4>Skills em destaque (${t.skills_destaque.length}) — como usar</h4>${t.skills_destaque.map(k=>`<div class="sk"><div class="skh"><b>${esc(k.nome)}</b> <code>${esc(k.comando)}</code></div><div class="muted" style="font-size:13px;margin:3px 0 6px">${esc(k.faz)}</div>${k.dica?`<div class="skd">Dica: ${esc(k.dica)}</div>`:''}<div class="prompt" style="font-size:12.8px">${esc(k.prompt)}${copyBtn(k.prompt)}</div></div>`).join('')}</div>`:''}
    ${t.instalar?`<div class="dsec"><h4>Instalar</h4><pre class="cmd">${esc(t.instalar)}${copyBtn(t.instalar)}</pre><p class="muted" style="font-size:12.5px;margin:8px 0 0">Antes de instalar, passe o SkillSpector (NVIDIA) e peça ao Claude para ler o repositório e confirmar o que ele instala.</p></div>`:''}
    ${t.workflows.length?`<div class="dsec"><h4>Workflows sugeridos</h4>${t.workflows.map(w=>`<div style="margin:6px 0"><span class="b gold">${w}</span> <b>${esc(WF[w].nome)}</b> <span class="muted">— ${esc(WF[w].para)}</span><br><a href="#" data-wf="${w}">ver passo a passo →</a></div>`).join('')}</div>`:''}
    <div class="dsec"><h4>De onde veio (quem divulgou)</h4>${t.fontes.map(f=>{const s=FT[f]; if(!s) return `<div class="src"><span class="id">—</span><div>${esc(f)} (skill/conector que você já tinha)</div></div>`;
-      return `<div class="src"><span class="id">${s.id}</span><div><a href="${s.url}" target="_blank" rel="noopener">${esc(s.autor)} · ${esc(s.plataforma)}</a>${s.perfil?` · <a href="${s.perfil}" target="_blank" rel="noopener">perfil</a>`:''}<br><span class="muted">${esc(s.resumo)} ${s.engajamento&&s.engajamento!=='—'?'· '+esc(s.engajamento):''}</span></div></div>`}).join('')}</div>`;
+      return `<div class="src"><span class="id">${s.id}</span><div><a href="${s.url}" target="_blank" rel="noopener">${esc(s.autor)} · ${esc(s.plataforma)}</a>${s.perfil?` · <a href="${s.perfil}" target="_blank" rel="noopener">perfil</a>`:''}${s.url_entrega?` · <a href="${s.url_entrega}" target="_blank" rel="noopener">página de entrega</a>`:''}<br><span class="muted">${esc(s.resumo)} ${s.engajamento&&s.engajamento!=='—'?'· '+esc(s.engajamento):''}</span></div></div>`}).join('')}</div>`;
   $('#drawer').classList.add('on'); $('#ov').classList.add('on'); $('#drawer').scrollTop=0;
   $('#x').onclick=close;
   bindCommon($('#drawer'));

@@ -308,6 +308,15 @@ def criar_projeto(w, respostas, sel, passos, base):
          "## Escolhas feitas na instalação"] + [f"- {k}: {v}" for k, v in rot.items()] + ["",
          "## Ferramentas deste projeto", "| Etapa | Ferramenta | Custo | Link |", "| --- | --- | --- | --- |"]
     L += [f"| {e['etapa']} | {t['nome']} | {t['custo']} | {link(t)} |" for e, t in usados]
+    dest = [(t, k) for e, t in usados for k in (t.get("skills_destaque") or [])]
+    if dest:
+        L += ["", "## Skills em destaque (comandos)"]
+        vistos = set()
+        for t, k in dest:
+            if (t["id"], k["nome"]) in vistos:
+                continue
+            vistos.add((t["id"], k["nome"]))
+            L.append(f"- **{k['nome']}** (`{k['comando']}`, {t['nome']}): {k['faz']}")
     L += ["", "## Regras", "1. Grátis e local primeiro. Nada pago, nenhum conector que gaste créditos (ElevenLabs etc.) sem pedir antes.",
           "2. Antes de instalar qualquer skill ou plugin de terceiros, rode `skillspector scan <url> --no-llm` e mostre o resultado.",
           "3. Mostre roteiro, layout ou prévia para aprovação antes de renderizar ou publicar.",

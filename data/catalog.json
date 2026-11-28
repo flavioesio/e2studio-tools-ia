@@ -81,8 +81,8 @@
    "desc": "Trocas grátis para ferramentas pagas."
   },
   "L": {
-   "nome": "Clonar apps",
-   "desc": "Do mapeamento ao deploy."
+   "nome": "Apps e sites",
+   "desc": "Planejar, construir, clonar, testar e documentar apps e sites."
   },
   "M": {
    "nome": "Pesquisa e segurança",
@@ -91,6 +91,14 @@
   "N": {
    "nome": "Imagens e personagens com IA",
    "desc": "Personagens consistentes, ensaios, produtos e cenas para imagem e vídeo."
+  },
+  "O": {
+   "nome": "Automação e rotina",
+   "desc": "Processos escritos, rotinas, conexões com seus apps e manutenção semanal."
+  },
+  "P": {
+   "nome": "Marketing, vendas e atendimento",
+   "desc": "Posicionamento, oferta, preço, prospecção, venda e retenção."
   }
  },
  "grupos": {
@@ -109,6 +117,14 @@
   "sites": {
    "nome": "Sites e apps",
    "desc": "Landing pages, sites, apps e clones."
+  },
+  "negocios": {
+   "nome": "Negócios e vendas",
+   "desc": "Posicionar, precificar, achar clientes, vender e reter."
+  },
+  "automacao": {
+   "nome": "Automação e rotina",
+   "desc": "Escrever processos, ligar seus apps e manter tudo rodando."
   },
   "gestao": {
    "nome": "Gestão de redes sociais",
@@ -177,7 +193,8 @@
     "verificar": null,
     "scan": "https://github.com/remotion-dev/skills",
     "nota": "Para criar o projeto de vídeo: npx create-video@latest --skills (na pasta do projeto)."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "hyperframes",
@@ -240,7 +257,8 @@
     "verificar": null,
     "scan": "https://github.com/heygen-com/hyperframes",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "gsap",
@@ -281,7 +299,8 @@
     "https://gsap.com/GSAP-share-image.png"
    ],
    "tags": [],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "lottie-web",
@@ -323,7 +342,8 @@
     "assets/img/lottie-web-2.jpg"
    ],
    "tags": [],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "motion",
@@ -368,7 +388,8 @@
     "assets/img/motion-graphics-skills-2.jpg"
    ],
    "tags": [],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "bang-motion",
@@ -426,7 +447,8 @@
     "verificar": null,
     "scan": "https://github.com/bangtutorial/bang-motion",
     "nota": "Dentro do Claude Code também funciona: /plugin marketplace add bangtutorial/bang-motion e /plugin install bang-motion@bang-motion"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "vox-director",
@@ -481,7 +503,8 @@
     "verificar": null,
     "scan": "https://github.com/Alisa0808/vox-director",
     "nota": "A geração usa Atlas Cloud, que é pago."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "huashu-art-motion",
@@ -538,7 +561,8 @@
     "verificar": null,
     "scan": "https://github.com/alchaincyf/huashu-art-motion",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "claude-drawing-skill",
@@ -598,7 +622,8 @@
     "verificar": null,
     "scan": "https://github.com/cloveric/claude-drawing-skill",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "claude-motion-design",
@@ -639,7 +664,8 @@
     "assets/img/claude-motion-design-1.jpg"
    ],
    "tags": [],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "motion-graphics-skills",
@@ -698,7 +724,8 @@
     "verificar": null,
     "scan": "https://github.com/charlie947/motion-graphics-skills",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "claude-remotion-skill",
@@ -755,7 +782,8 @@
     "verificar": null,
     "scan": "https://github.com/haidrrrry/claude-remotion-skill",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "klik-anim",
@@ -796,7 +824,8 @@
    "tags": [
     "pacote"
    ],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "hyperframes-motion-reel",
@@ -835,7 +864,8 @@
    "instalar": null,
    "imagens": [],
    "tags": [],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "product-launch-motion",
@@ -892,7 +922,8 @@
     "verificar": null,
     "scan": "https://github.com/AbubakrChan/product-launch-motion",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "motion-design-skills",
@@ -935,7 +966,8 @@
    "tags": [
     "pacote"
    ],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "herk-edit-kit",
@@ -992,7 +1024,8 @@
     "verificar": null,
     "scan": "https://github.com/nateherkai/herk-edit-kit",
     "nota": "Abra a pasta herk-edit-kit no Claude Code e siga o README. Prévia: npx hyperframes preview"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "remotion-skills",
@@ -1046,7 +1079,8 @@
     "verificar": null,
     "scan": "https://github.com/remotion-dev/skills",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "motion-graphics-bb",
@@ -1092,7 +1126,8 @@
    "tags": [
     "pacote"
    ],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "motion-dev-animations",
@@ -1131,7 +1166,8 @@
    "instalar": null,
    "imagens": [],
    "tags": [],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "awesome-motion-design",
@@ -1174,7 +1210,8 @@
    "tags": [
     "catálogo"
    ],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "video-making",
@@ -1204,7 +1241,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "humanblender-camera",
@@ -1234,7 +1272,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "human-edit",
@@ -1266,7 +1305,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "ffmpeg",
@@ -1330,7 +1370,8 @@
     "verificar": "ffmpeg -version",
     "scan": null,
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "whisper",
@@ -1392,7 +1433,8 @@
     "verificar": "whisper --help",
     "scan": null,
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "yt-dlp",
@@ -1451,7 +1493,8 @@
     "verificar": "yt-dlp --version",
     "scan": null,
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "cap",
@@ -1494,7 +1537,8 @@
    "tags": [
     "substitui Loom"
    ],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "openmontage",
@@ -1555,7 +1599,8 @@
     "verificar": null,
     "scan": "https://github.com/OpenMontageInc/OpenMontage",
     "nota": "Abra a pasta OpenMontage no Claude Code e descreva o vídeo."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "ltx",
@@ -1612,7 +1657,8 @@
     "verificar": null,
     "scan": "https://github.com/Lightricks/LTX-Video",
     "nota": "Precisa de placa de vídeo (ou Mac com Apple Silicon). Teste 5 s em 1080p antes de 4K."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "longcat-avatar",
@@ -1663,7 +1709,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Usa no navegador, sem instalar: https://github.com/MeiGen-AI/LongCat-Video-Avatar"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "open-higgsfield",
@@ -1713,7 +1760,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Usa no navegador, sem instalar: https://muapi.ai/open-higgsfield-ai"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "voicestudio",
@@ -1778,7 +1826,8 @@
     "verificar": null,
     "scan": "https://github.com/debpalash/VoiceStudio",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "elevenlabs",
@@ -1811,7 +1860,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Conector já ligado na sua conta. Gasta créditos/plano: o Claude pede permissão antes de usar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "openwhispr",
@@ -1852,7 +1902,8 @@
    "tags": [
     "substitui Wispr Flow"
    ],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "diretor-de-cinema",
@@ -1884,7 +1935,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "diretor-de-animacao",
@@ -1916,7 +1968,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "da-historia-aos-clipes",
@@ -1948,7 +2001,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "storyboard-cinematografico",
@@ -1980,7 +2034,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "instagram-agent-skill",
@@ -2039,7 +2094,8 @@
     "verificar": null,
     "scan": "https://github.com/Jakeschincariol/instagram-agent-skill",
     "nota": "Dentro do Claude Code também funciona: /plugin marketplace add Jakeschincariol/instagram-agent-skill e /plugin install instagram-agent"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "metricool",
@@ -2071,7 +2127,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Conector já ligado na sua conta. Gasta créditos/plano: o Claude pede permissão antes de usar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "gravity-blueprint",
@@ -2103,7 +2160,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "impeccable",
@@ -2162,7 +2220,8 @@
     "verificar": null,
     "scan": "https://github.com/pbakaus/impeccable",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "taste-skill",
@@ -2176,7 +2235,8 @@
    "status": "Novo",
    "confianca": "Verificado",
    "fontes": [
-    "R6"
+    "R6",
+    "R17"
    ],
    "workflows": [
     "W2",
@@ -2202,7 +2262,7 @@
     "nome": "Leonxlnx",
     "url": "https://github.com/Leonxlnx"
    },
-   "instalar": "npx -y skills add leonxlnx/taste-skill --skill design-taste-frontend-v1 --agent claude-code",
+   "instalar": "claude plugin marketplace add Leonxlnx/taste-skill\nclaude plugin install taste-skill@taste-skill",
    "imagens": [
     "assets/img/taste-skill-1.jpg",
     "assets/img/taste-skill-2.jpg"
@@ -2211,19 +2271,29 @@
     "pacote"
    ],
    "instalacao": {
-    "modo": "terminal",
+    "modo": "plugin",
     "requer": [
-     "node"
+     "claude"
     ],
     "cmd": {
      "all": [
-      "npx -y skills add leonxlnx/taste-skill --skill design-taste-frontend-v1 --agent claude-code"
+      "claude plugin marketplace add Leonxlnx/taste-skill",
+      "claude plugin install taste-skill@taste-skill"
      ]
     },
     "verificar": null,
-    "scan": "https://github.com/leonxlnx/taste-skill",
-    "nota": null
-   }
+    "scan": "https://github.com/Leonxlnx/taste-skill",
+    "nota": "Alternativa: npx -y skills add leonxlnx/taste-skill --skill design-taste-frontend-v1 --agent claude-code"
+   },
+   "skills_destaque": [
+    {
+     "nome": "Kit de marca",
+     "comando": "brandkit",
+     "faz": "Quadro de identidade com logo, aplicação em interface, textura e paleta.",
+     "prompt": "Rode a brandkit para [marca], que [faz x]. Metáfora: [y]. Direção visual: [z] e o que NÃO quero. Grade 3x3, 16:10.",
+     "dica": "O padrão é escuro e cinematográfico: diga se quiser o oposto."
+    }
+   ]
   },
   {
    "id": "frontend-design",
@@ -2237,7 +2307,8 @@
    "status": "Instalado",
    "confianca": "Verificado",
    "fontes": [
-    "Já tinha"
+    "Já tinha",
+    "R18"
    ],
    "workflows": [
     "W6"
@@ -2255,7 +2326,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "omniroute",
@@ -2271,9 +2343,7 @@
    "fontes": [
     "R9"
    ],
-   "workflows": [
-    "W6"
-   ],
+   "workflows": [],
    "github": {
     "repo": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
@@ -2312,7 +2382,8 @@
     "verificar": null,
     "scan": "https://github.com/cheaper-inference/OmniRoute",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "claude-mem",
@@ -2370,7 +2441,8 @@
     "verificar": null,
     "scan": "https://github.com/thedotmack/claude-mem",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "headroom",
@@ -2427,7 +2499,8 @@
     "verificar": null,
     "scan": "https://github.com/headroomlabs-ai/headroom",
     "nota": "Para usar: headroom wrap claude"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "task-observer",
@@ -2466,7 +2539,8 @@
    "instalar": "npx skills add rebelytics/one-skill-to-rule-them-all --skill task-observer",
    "imagens": [],
    "tags": [],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "skill-creator",
@@ -2480,9 +2554,13 @@
    "status": "Instalado",
    "confianca": "Verificado",
    "fontes": [
-    "Já tinha"
+    "Já tinha",
+    "R18",
+    "R16"
    ],
-   "workflows": [],
+   "workflows": [
+    "W9"
+   ],
    "github": null,
    "site": null,
    "criador": null,
@@ -2496,7 +2574,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "openseo",
@@ -2523,7 +2602,8 @@
    "tags": [
     "substitui Semrush"
    ],
-   "instalacao": null
+   "instalacao": null,
+   "skills_destaque": []
   },
   {
    "id": "appflowy",
@@ -2575,7 +2655,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Usa no navegador, sem instalar: https://appflowy.com"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "openproject",
@@ -2627,7 +2708,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Usa no navegador, sem instalar: https://www.openproject.org"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "cal-diy",
@@ -2679,7 +2761,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Usa no navegador, sem instalar: https://cal.diy (self-hosted: ver README)"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "chatwoot",
@@ -2731,7 +2814,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Usa no navegador, sem instalar: https://www.chatwoot.com (self-hosted: ver README)"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "replica-skill",
@@ -2763,7 +2847,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "lottie-motion-design-skill",
@@ -2819,7 +2904,8 @@
     "verificar": null,
     "scan": "https://github.com/LottieFiles/motion-design-skill",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "animate-cth9191",
@@ -2879,7 +2965,8 @@
     "verificar": null,
     "scan": "https://github.com/cth9191/animate",
     "nota": "Dentro do Claude Code também funciona: /plugin marketplace add cth9191/animate e /plugin install animate@animate"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "claude-code-setup",
@@ -2935,7 +3022,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Plugin oficial da Anthropic. Depois peça: \"recomende automações para este projeto\"."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "pixel-agents",
@@ -2993,7 +3081,8 @@
     "verificar": null,
     "scan": "https://github.com/pixel-agents-hq/pixel-agents",
     "nota": null
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "freellmapi",
@@ -3009,9 +3098,7 @@
    "fontes": [
     "R15"
    ],
-   "workflows": [
-    "W6"
-   ],
+   "workflows": [],
    "github": {
     "repo": "tashfeenahmed/freellmapi",
     "url": "https://github.com/tashfeenahmed/freellmapi",
@@ -3053,7 +3140,8 @@
     "verificar": null,
     "scan": "https://github.com/tashfeenahmed/freellmapi",
     "nota": "Só para uso pessoal/experimental (aviso do autor)."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "agent-reach",
@@ -3070,7 +3158,8 @@
     "R15"
    ],
    "workflows": [
-    "W5"
+    "W5",
+    "W8"
    ],
    "github": {
     "repo": "Panniantong/Agent-Reach",
@@ -3113,7 +3202,8 @@
     "verificar": "agent-reach version",
     "scan": "https://github.com/Panniantong/Agent-Reach",
     "nota": "Não instale o pacote 'agent-reach' do PyPI: não é este projeto."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "skillspector",
@@ -3135,7 +3225,9 @@
     "W3",
     "W7",
     "W6",
-    "W5"
+    "W5",
+    "W8",
+    "W9"
    ],
    "github": {
     "repo": "NVIDIA/SkillSpector",
@@ -3177,7 +3269,8 @@
     "verificar": "skillspector --version",
     "scan": null,
     "nota": "Uso: skillspector scan <url-do-repositório> --no-llm"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "lemo-opuscar",
@@ -3238,7 +3331,8 @@
     "verificar": null,
     "scan": "https://github.com/lemomo-ai/lemo-opuscar",
     "nota": "Dentro do Claude Code também funciona: /plugin marketplace add lemomo-ai/lemo-opuscar e /plugin install lemo-opuscar@lemolab"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "ponytail",
@@ -3298,7 +3392,8 @@
     "verificar": null,
     "scan": "https://github.com/DietrichGebert/ponytail",
     "nota": "Dentro do Claude Code também funciona: /plugin marketplace add DietrichGebert/ponytail e /plugin install ponytail@ponytail"
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "character-sheet-studio",
@@ -3333,7 +3428,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "revisor-de-produto",
@@ -3367,7 +3463,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "personagens-com-cara-de-filme",
@@ -3402,7 +3499,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "photoshooting",
@@ -3436,7 +3534,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "gta-scene-director",
@@ -3470,7 +3569,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "wan-scene-director",
@@ -3504,7 +3604,8 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
   },
   {
    "id": "trapper-aesthetic",
@@ -3538,7 +3639,1248 @@
     "verificar": null,
     "scan": null,
     "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
-   }
+   },
+   "skills_destaque": []
+  },
+  {
+   "id": "kwp-productivity",
+   "nome": "Productivity (Anthropic)",
+   "categoria": "plugin",
+   "area": "O",
+   "descricao": "Memória do seu trabalho (pessoas, siglas, projetos), lista de tarefas e a varredura semanal do que ficou parado.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R16"
+   ],
+   "workflows": [
+    "W9"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install productivity@knowledge-work-plugins",
+   "imagens": [
+    "assets/refs/human-agents.jpg"
+   ],
+   "tags": [
+    "memória",
+    "tarefas"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install productivity@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install productivity@knowledge-work-plugins. Comandos com prefixo: /productivity:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Entrevista inicial",
+     "comando": "/productivity:start",
+     "faz": "Aprende quem é quem, siglas e projetos a partir da sua lista de tarefas real e grava TASKS.md, CLAUDE.md, memory/ e um painel HTML.",
+     "prompt": "/productivity:start — Sou [nome], [o que faço]. Minha lista de hoje: [cole]. Pergunte o que não entendeu antes de gravar. Em português.",
+     "dica": "Abra sempre na mesma pasta: a memória fica gravada nela."
+    },
+    {
+     "nome": "Varredura da semana",
+     "comando": "/productivity:update",
+     "faz": "Mostra tarefas paradas há mais de 30 dias ou vencidas e termos novos que a memória ainda não conhece.",
+     "prompt": "/productivity:update — Antes de mudar algo, liste o que está parado ou vencido e me pergunte o que fazer com cada item.",
+     "dica": "Rode sempre no mesmo dia da semana."
+    }
+   ]
+  },
+  {
+   "id": "kwp-operations",
+   "nome": "Operations (Anthropic)",
+   "categoria": "plugin",
+   "area": "O",
+   "descricao": "Tira o processo da sua cabeça: manual do processo, rotina executável, o que dá para automatizar, relatório de status e revisão de fornecedor.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R16"
+   ],
+   "workflows": [
+    "W9"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install operations@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "processos",
+    "relatórios"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install operations@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install operations@knowledge-work-plugins. Comandos com prefixo: /operations:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Manual do processo",
+     "comando": "/operations:process-doc",
+     "faz": "Escreve o processo com responsáveis, passo a passo, exceções e métricas.",
+     "prompt": "/operations:process-doc — Processo: [nome]. Como faço hoje: [conte]. Quem participa: [nomes]. Pergunte as exceções antes de escrever.",
+     "dica": "As exceções são a parte que vale ouro."
+    },
+    {
+     "nome": "Rotina executável",
+     "comando": "/operations:runbook",
+     "faz": "Passo a passo que outra pessoa consegue seguir, com resultado esperado e o que fazer se falhar.",
+     "prompt": "/operations:runbook — Rotina: [qual], frequência [x]. Escreva para quem nunca fez, cada passo com o resultado esperado.",
+     "dica": ""
+    },
+    {
+     "nome": "O que automatizar",
+     "comando": "process-optimization (pelo nome)",
+     "faz": "Compara o processo atual com o proposto e aponta esperas, retrabalho e trabalho manual.",
+     "prompt": "Rode a process-optimization neste processo: [cole]. Separe o que eu mudo sozinho do que exige comprar ou contratar.",
+     "dica": ""
+    },
+    {
+     "nome": "Relatório de status",
+     "comando": "/operations:status-report",
+     "faz": "Resumo, farol verde/amarelo/vermelho, indicadores, riscos e decisões pendentes com prazo.",
+     "prompt": "/operations:status-report semanal — Área: [x]. Notas do período: [cole]. Termine com decisões pendentes, prazo e plano B.",
+     "dica": ""
+    },
+    {
+     "nome": "Vale renovar?",
+     "comando": "/operations:vendor-review",
+     "faz": "Custo real de uma ferramenta ou fornecedor, incluindo o custo de sair, e pontos para negociar.",
+     "prompt": "/operations:vendor-review — Ferramenta: [nome], pago [valor/período]. O que uso de verdade: [x]. Em reais.",
+     "dica": "Rode um mês antes da renovação."
+    }
+   ]
+  },
+  {
+   "id": "kwp-zapier",
+   "nome": "Zapier (plugin)",
+   "categoria": "plugin",
+   "area": "O",
+   "descricao": "Liga o Claude ao Gmail, Agenda, Planilhas, WhatsApp e outros apps pela Zapier: onboarding, primeira ação, kit da sua função e auditoria do que está ligado.",
+   "custo": "Freemium",
+   "custo_detalhe": "MIT · plano grátis da Zapier: 100 tarefas/mês (cada ação do Claude consome 2)",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R16"
+   ],
+   "workflows": [
+    "W9"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Zapier",
+    "url": "https://zapier.com"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install zapier@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "conexões",
+    "Gmail",
+    "WhatsApp"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install zapier@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install zapier@knowledge-work-plugins. Comandos com prefixo: /zapier:<skill>. Precisa de conta na Zapier."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Onboarding",
+     "comando": "(pelo nome) onboard do Zapier",
+     "faz": "Faz a conexão e diagnostica o que já está ligado.",
+     "prompt": "Faça o onboard do Zapier comigo. Uso: [Gmail, Agenda, Planilhas...]. Explique cada permissão e comece só com ações de leitura.",
+     "dica": "Ligue primeiro só leitura."
+    },
+    {
+     "nome": "Primeira ação",
+     "comando": "zapier-demo",
+     "faz": "Ativa e roda uma ação de leitura dentro da conversa.",
+     "prompt": "Me mostre o Zapier funcionando com uma ação de leitura no [app].",
+     "dica": ""
+    },
+    {
+     "nome": "Kit da sua função",
+     "comando": "(pelo nome)",
+     "faz": "Sugere de 4 a 6 usos concretos e quais ações ligar.",
+     "prompt": "Monte meu kit do Zapier: faço [descreva], uso [apps], a tarefa que mais repito é [x]. No máximo 5 usos.",
+     "dica": ""
+    },
+    {
+     "nome": "Auditoria",
+     "comando": "(pelo nome)",
+     "faz": "Lista o que está ligado, leitura × escrita, duplicados e o que desligar.",
+     "prompt": "Audite meu Zapier e diga o que desligar.",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "kwp-plugin-management",
+   "nome": "Plugin Management (Anthropic)",
+   "categoria": "plugin",
+   "area": "O",
+   "descricao": "Cria um plugin seu com as suas skills e adapta os plugins prontos às suas ferramentas e ao seu vocabulário. Roda no app Claude para desktop (Cowork).",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "App Claude (Cowork)",
+   "status": "Instalado (parcial)",
+   "confianca": "Verificado",
+   "fontes": [
+    "R16"
+   ],
+   "workflows": [
+    "W9"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install cowork-plugin-management@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "plugins"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install cowork-plugin-management@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install cowork-plugin-management@knowledge-work-plugins. Comandos com prefixo: /cowork-plugin-management:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Personalizar plugins",
+     "comando": "cowork-plugin-customizer",
+     "faz": "Troca as ferramentas de exemplo dos pacotes pelas que você usa.",
+     "prompt": "Personalize o plugin operations: tarefas em [x], time conversa em [y], documentos em [z]. Mostre o que mudou antes de salvar.",
+     "dica": ""
+    },
+    {
+     "nome": "Criar meu plugin",
+     "comando": "(pelo nome)",
+     "faz": "Monta por conversa um pacote com as suas skills para instalar em outras máquinas.",
+     "prompt": "Crie um plugin meu para [quem], com as skills [liste] e as regras da casa [x].",
+     "dica": "Monte 2 ou 3 skills antes de empacotar."
+    }
+   ]
+  },
+  {
+   "id": "agent-skills",
+   "nome": "Agent Skills (Anthropic)",
+   "categoria": "plugin",
+   "area": "L",
+   "descricao": "Pacote oficial de skills de exemplo: skill-creator, frontend-design, web-artifacts-builder, theme-factory, webapp-testing, mcp-builder e outras.",
+   "custo": "Grátis",
+   "custo_detalhe": "Licença por skill (Apache-2.0)",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Instalado (parcial)",
+   "confianca": "Verificado",
+   "fontes": [
+    "R16",
+    "R18"
+   ],
+   "workflows": [
+    "W6",
+    "W9"
+   ],
+   "github": {
+    "repo": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills",
+    "stars": 201881,
+    "forks": 23625,
+    "license": "Apache-2.0 (por skill)",
+    "updated": "2026-11-16",
+    "created": "2025-09-22",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/skills\nclaude plugin install example-skills@anthropic-agent-skills",
+   "imagens": [
+    "assets/refs/human-build.jpg"
+   ],
+   "tags": [
+    "oficial"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/skills",
+      "claude plugin install example-skills@anthropic-agent-skills"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "O repositório é anthropics/skills, mas o marketplace se chama anthropic-agent-skills. Sem prefixo: peça pelo nome (\"use a skill-creator para...\")."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Criar a sua skill",
+     "comando": "skill-creator",
+     "faz": "Entrevista, escreve, testa e ajusta a descrição de uma skill sua.",
+     "prompt": "Use a skill-creator para transformar [o trabalho] numa skill minha. Quando entra: [frases]. Saída: [formato]. Limites: [x].",
+     "dica": "A descrição é o que faz o Claude lembrar de usar."
+    },
+    {
+     "nome": "Direção visual",
+     "comando": "frontend-design",
+     "faz": "Plano de cores, fontes e um elemento de assinatura antes do código.",
+     "prompt": "Use a frontend-design para a direção visual de [página], com a marca [cores/fonte] e sem [o que não quero].",
+     "dica": ""
+    },
+    {
+     "nome": "App em um arquivo",
+     "comando": "web-artifacts-builder",
+     "faz": "App React com componentes prontos empacotado num único HTML.",
+     "prompt": "Use a web-artifacts-builder para montar [o app]. Mostre a lista de telas antes de construir.",
+     "dica": ""
+    },
+    {
+     "nome": "Tema pronto",
+     "comando": "theme-factory",
+     "faz": "Dez temas (paleta + fontes) para escolher e aplicar de uma vez.",
+     "prompt": "Use a theme-factory em [arquivo], clima [sério/elegante...]. Mostre os temas antes de aplicar.",
+     "dica": ""
+    },
+    {
+     "nome": "Testar no navegador",
+     "comando": "webapp-testing",
+     "faz": "Abre a página, clica, preenche, tira fotos e traz erros do console. Precisa de Python.",
+     "prompt": "Use a webapp-testing em [arquivo/localhost]. Teste o caminho certo e o errado (vazio, e-mail inválido, clique duplo).",
+     "dica": ""
+    },
+    {
+     "nome": "Ligar um serviço ao Claude",
+     "comando": "mcp-builder",
+     "faz": "Constrói um servidor MCP para um serviço que não tem conector.",
+     "prompt": "Use a mcp-builder para ligar [serviço + link da API]. Comece pelas ações de leitura.",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "social-media-skills",
+   "nome": "Social Media Skills (Charlie Hills)",
+   "categoria": "plugin",
+   "area": "H",
+   "descricao": "17 skills de redes sociais que escrevem na sua voz: arquivo de voz, matriz de ideias, ganchos, posts, nota do post, roteiro de reels e briefing de capa do YouTube.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT · reels-scripting usa Apify e Google AI (planos grátis); post-scorer tem modo pago opcional",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R17"
+   ],
+   "workflows": [
+    "W7",
+    "W5"
+   ],
+   "github": {
+    "repo": "charlie947/social-media-skills",
+    "url": "https://github.com/charlie947/social-media-skills",
+    "stars": 4822,
+    "forks": 1034,
+    "license": "MIT",
+    "updated": "2026-10-18",
+    "created": "2026-04-22",
+    "owner": "charlie947",
+    "owner_url": "https://github.com/charlie947",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "charlie947",
+    "url": "https://github.com/charlie947"
+   },
+   "instalar": "claude plugin marketplace add charlie947/social-media-skills\nclaude plugin install social-media-skills@social-media-skills",
+   "imagens": [
+    "assets/refs/human-create.jpg"
+   ],
+   "tags": [
+    "Instagram",
+    "voz",
+    "reels",
+    "thumbnail"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add charlie947/social-media-skills",
+      "claude plugin install social-media-skills@social-media-skills"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/charlie947/social-media-skills",
+    "nota": "Dentro do Claude Code: /plugin marketplace add charlie947/social-media-skills e /plugin install social-media-skills@social-media-skills"
+   },
+   "skills_destaque": [
+    {
+     "nome": "Sua voz",
+     "comando": "voice-builder",
+     "faz": "Gera about-me.md e voice.md, que todas as outras leem antes de escrever.",
+     "prompt": "Rode a voice-builder. Sou [nome], faço [x] para [público]. Vou colar 3 textos meus: extraia o tom deles. Em português, com o que eu nunca escrevo.",
+     "dica": "Mande textos reais, não adjetivos."
+    },
+    {
+     "nome": "32 ideias",
+     "comando": "content-matrix",
+     "faz": "Tabela pilares × 8 formatos com chamadas prontas.",
+     "prompt": "Rode a content-matrix com os pilares [1], [2], [3], em português. Diga a ideia mais forte.",
+     "dica": "Peça português: o padrão é inglês."
+    },
+    {
+     "nome": "Seis ganchos",
+     "comando": "hook-generator",
+     "faz": "Seis aberturas em ângulos diferentes.",
+     "prompt": "Rode a hook-generator para [tema], em português, com até 50+ caracteres por linha.",
+     "dica": ""
+    },
+    {
+     "nome": "Post na sua voz",
+     "comando": "post-writer",
+     "faz": "Mostra ângulos e estruturas antes de escrever.",
+     "prompt": "Rode a post-writer sobre [tema]. Canal: [Instagram], tamanho [x]. Mostre os ângulos antes.",
+     "dica": ""
+    },
+    {
+     "nome": "Nota do post",
+     "comando": "post-scorer",
+     "faz": "Nota de 1 a 10 em gancho, ritmo, formato, chamada e voz.",
+     "prompt": "Rode a post-scorer neste rascunho sem coletar histórico: [cole].",
+     "dica": ""
+    },
+    {
+     "nome": "Roteiro de reels",
+     "comando": "reels-scripting",
+     "faz": "Destrincha um reels de referência e escreve o seu no mesmo esqueleto.",
+     "prompt": "Rode a reels-scripting com a referência [url] para o meu assunto [x], com marcação de tempo e fala natural.",
+     "dica": "Precisa de contas Apify e Google AI (grátis)."
+    },
+    {
+     "nome": "Capa do YouTube",
+     "comando": "youtube-thumbnail",
+     "faz": "Briefing de capa e prompt de imagem.",
+     "prompt": "Rode a youtube-thumbnail para o título [x], foto [caminho], tom [curiosidade], até 4 palavras em português.",
+     "dica": "Use sempre a mesma foto de referência."
+    }
+   ]
+  },
+  {
+   "id": "kwp-marketing",
+   "nome": "Marketing (Anthropic)",
+   "categoria": "plugin",
+   "area": "P",
+   "descricao": "Conteúdo no formato certo (blog, newsletter, página), revisão de marca, plano de campanha semana a semana e sequência de e-mails.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R17"
+   ],
+   "workflows": [
+    "W8"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install marketing@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "campanha",
+    "e-mail"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install marketing@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install marketing@knowledge-work-plugins. Comandos com prefixo: /marketing:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Conteúdo no formato",
+     "comando": "/marketing:draft-content",
+     "faz": "Blog, newsletter, página ou release com a estrutura certa.",
+     "prompt": "/marketing:draft-content — Tipo: [x]. Tema: [y]. Público: [quem, medos]. Tom: [cole uma frase sua]. Em português.",
+     "dica": ""
+    },
+    {
+     "nome": "Revisão de marca",
+     "comando": "/marketing:brand-review",
+     "faz": "Desvios de marca por gravidade, com antes e depois.",
+     "prompt": "/marketing:brand-review — Texto: [cole]. Regras de marca: [cole]. O que nunca escrevo: [x].",
+     "dica": "Sem as suas regras, vira corretor comum."
+    },
+    {
+     "nome": "Plano de campanha",
+     "comando": "/marketing:campaign-plan",
+     "faz": "Mensagem central, canais, calendário semanal e métricas.",
+     "prompt": "/marketing:campaign-plan — Objetivo [com número], público, prazo, verba [R$ ou sem verba], produto e canais.",
+     "dica": ""
+    },
+    {
+     "nome": "Sequência de e-mails",
+     "comando": "/marketing:email-sequence",
+     "faz": "E-mails, intervalos, condições de saída e testes.",
+     "prompt": "/marketing:email-sequence — Tipo [boas-vindas...], objetivo, quem recebe, oferta, ciclo de compra de [x] dias.",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "ui-craft",
+   "nome": "UI Craft (Eduardo Calvo)",
+   "categoria": "plugin",
+   "area": "I",
+   "descricao": "Tira a cara de IA das telas: brief da marca, tokens, construção de página completa (/craft), acabamento (/polish), crítica com prints em 3 larguras (/critique) e redesenho seguro (/redesign).",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT · mantido por uma pessoa",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R18"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "educlopez/ui-craft",
+    "url": "https://github.com/educlopez/ui-craft",
+    "stars": 490,
+    "forks": 27,
+    "license": "MIT",
+    "updated": "2026-11-27",
+    "created": "2026-03-19",
+    "owner": "educlopez",
+    "owner_url": "https://github.com/educlopez",
+    "owner_type": "User",
+    "homepage": "https://ui-craft.smoothui.dev",
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "educlopez",
+    "url": "https://github.com/educlopez"
+   },
+   "instalar": "claude plugin marketplace add educlopez/ui-craft\nclaude plugin install ui-craft@ui-craft",
+   "imagens": [
+    "assets/img/ui-craft-1.jpg",
+    "assets/img/ui-craft-2.jpg"
+   ],
+   "tags": [
+    "design",
+    "landing page"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add educlopez/ui-craft",
+      "claude plugin install ui-craft@ui-craft"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/educlopez/ui-craft",
+    "nota": "Dentro do Claude Code: /plugin marketplace add educlopez/ui-craft e /plugin install ui-craft@ui-craft"
+   },
+   "skills_destaque": [
+    {
+     "nome": "Brief da marca",
+     "comando": "/ui-craft:brief e /ui-craft:tokens",
+     "faz": "Grava a marca em .ui-craft/brief.md e fecha cores, fontes e espaçamentos.",
+     "prompt": "/ui-craft:brief — Marca [x], público [y], cores [hex], fontes [z], fora de escopo [w].",
+     "dica": "Rode uma vez no começo do projeto."
+    },
+    {
+     "nome": "Tela inteira",
+     "comando": "/ui-craft:craft landing",
+     "faz": "Constrói a página de ponta a ponta com régua de aceitação (receitas: landing, painel, login).",
+     "prompt": "/ui-craft:craft landing — Vendo [x] para [y]; ação: [comprar/WhatsApp]; cor [hex]. Perguntas todas no começo. Nada de roxo com gradiente.",
+     "dica": ""
+    },
+    {
+     "nome": "Acabamento",
+     "comando": "/ui-craft:polish",
+     "faz": "Ritmo de espaçamento, tipografia, estados de hover e tabela do que mudou.",
+     "prompt": "/ui-craft:polish [arquivo] — O que me incomoda: [x]. Mostre a tabela de mudanças antes de aceitar.",
+     "dica": ""
+    },
+    {
+     "nome": "Crítica",
+     "comando": "/ui-craft:critique",
+     "faz": "Prints em 3 larguras e tabela de achados, sem mexer no código.",
+     "prompt": "/ui-craft:critique [arquivo/url] — Diga o que se vê nos 2 primeiros segundos; depois a tabela do mais grave ao menos.",
+     "dica": ""
+    },
+    {
+     "nome": "Redesenho seguro",
+     "comando": "/ui-craft:redesign",
+     "faz": "Inventário do site, o que não pode mudar e o tamanho da reforma.",
+     "prompt": "/ui-craft:redesign [url] — Não pode mudar: [logo, cor, endereços]. Mostre o inventário antes de mexer.",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "kwp-product-management",
+   "nome": "Product Management (Anthropic)",
+   "categoria": "plugin",
+   "area": "L",
+   "descricao": "Escreve o que você quer antes de mandar construir: especificação com o que fica dentro e fora, critérios de aceitação, e um brainstorm que discute a sua ideia.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R18"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install product-management@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "especificação"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install product-management@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install product-management@knowledge-work-plugins. Comandos com prefixo: /product-management:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Especificação",
+     "comando": "/product-management:write-spec",
+     "faz": "Problema, público, dentro/fora do escopo, critérios de aceitação e fases.",
+     "prompt": "/product-management:write-spec — Quero construir [5 linhas]. Quem usa: [x]. Ação principal: [y]. Sinal de sucesso: [z]. Uma pergunta por vez; liste o que fica de fora.",
+     "dica": "O arquivo mais importante do projeto."
+    },
+    {
+     "nome": "Sócio crítico",
+     "comando": "product-brainstorming (pelo nome)",
+     "faz": "Discute a ideia, separa sintoma de causa e propõe 5 a 7 caminhos, um deles oposto ao seu.",
+     "prompt": "Use a product-brainstorming como sócio crítico: ideia [x], para quem [y], por que agora [z]. Comece pelo problema.",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "kwp-design",
+   "nome": "Design (Anthropic)",
+   "categoria": "plugin",
+   "area": "I",
+   "descricao": "Textos da interface (botões, erros, telas vazias), auditoria de acessibilidade (contraste, teclado, toque), crítica de design e handoff. Também disponível no diretório de plugins do app Claude.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R18"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install design@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "acessibilidade",
+    "UX writing"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install design@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install design@knowledge-work-plugins. Comandos com prefixo: /design:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Textos da tela",
+     "comando": "/design:ux-copy",
+     "faz": "Botões com verbo, erros que explicam e telas vazias que convidam.",
+     "prompt": "/design:ux-copy — Tela [x], o que a pessoa quer fazer [y], textos atuais [cole], termos dos meus clientes [z]. Em português, tratando por você.",
+     "dica": ""
+    },
+    {
+     "nome": "Acessibilidade",
+     "comando": "/design:accessibility-review",
+     "faz": "Auditoria WCAG: contraste, teclado, alvo de toque, rótulos e erros.",
+     "prompt": "/design:accessibility-review — Página [x]. Separe o que conserto hoje do que exige refazer. Comece por contraste e tamanho dos botões.",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "kwp-engineering",
+   "nome": "Engineering (Anthropic)",
+   "categoria": "plugin",
+   "area": "L",
+   "descricao": "Conserto guiado (reproduzir → localizar → entender → corrigir) e documentação com começo rápido para quem for mexer depois.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R18"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install engineering@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "debug",
+    "documentação"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install engineering@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install engineering@knowledge-work-plugins. Comandos com prefixo: /engineering:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Quando quebra",
+     "comando": "/engineering:debug",
+     "faz": "Reproduz o erro, acha a parte, explica a causa e só então corrige.",
+     "prompt": "/engineering:debug — Deveria: [x]. Acontece: [y]. Erro inteiro: [cole]. O que mudei antes: [z].",
+     "dica": ""
+    },
+    {
+     "nome": "Manual do projeto",
+     "comando": "/engineering:documentation",
+     "faz": "README com começo rápido de 5 minutos, configuração e manutenção.",
+     "prompt": "/engineering:documentation — Construí [x]; quem vai mexer: [y]; onde fica: [z]; o que costuma dar errado: [w].",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "marketing-skills-ch",
+   "nome": "Marketing Skills (Corey Haines)",
+   "categoria": "plugin",
+   "area": "P",
+   "descricao": "49 skills de marketing: arquivo do seu negócio (product-marketing), pesquisa de cliente, oferta, preço, conversão de página, prospecção, e-mail frio e retenção.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R19"
+   ],
+   "workflows": [
+    "W8"
+   ],
+   "github": {
+    "repo": "coreyhaines31/marketingskills",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "stars": 63159,
+    "forks": 9230,
+    "license": "MIT",
+    "updated": "2026-11-26",
+    "created": "2026-01-15",
+    "owner": "coreyhaines31",
+    "owner_url": "https://github.com/coreyhaines31",
+    "owner_type": "User",
+    "homepage": "https://marketing-skills.com",
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   },
+   "instalar": "claude plugin marketplace add coreyhaines31/marketingskills\nclaude plugin install marketing-skills@marketingskills",
+   "imagens": [
+    "assets/refs/human-growth.jpg"
+   ],
+   "tags": [
+    "vendas",
+    "oferta",
+    "preço"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add coreyhaines31/marketingskills",
+      "claude plugin install marketing-skills@marketingskills"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/coreyhaines31/marketingskills",
+    "nota": "Dentro do Claude Code: /plugin marketplace add coreyhaines31/marketingskills e /plugin install marketing-skills@marketingskills"
+   },
+   "skills_destaque": [
+    {
+     "nome": "Arquivo do negócio",
+     "comando": "product-marketing",
+     "faz": "12 seções sobre o que vende, para quem, contra quem e por quanto, em .agents/product-marketing.md. As outras leem este arquivo.",
+     "prompt": "Rode a product-marketing. Vendo [x] para [y]. Não tenho código: vou colar site, uma proposta e 3 conversas de cliente. Use as frases exatas dos clientes.",
+     "dica": "Comece por aqui; abra sempre na mesma pasta."
+    },
+    {
+     "nome": "Voz do cliente",
+     "comando": "customer-research",
+     "faz": "Temas que se repetem no mercado, com frase original, link e data.",
+     "prompt": "Rode a customer-research em fonte pública: mercado [x], pergunta [y]. Procure em Reclame Aqui, Google, grupos de Facebook, Instagram e YouTube.",
+     "dica": ""
+    },
+    {
+     "nome": "Oferta",
+     "comando": "offers",
+     "faz": "Nota nas 4 alavancas de valor e qual peça consertar primeiro.",
+     "prompt": "Rode a offers: vendo [serviço/curso/consultoria] com [o que inclui] por [preço]. Garantia: [x]. Nada de escassez inventada.",
+     "dica": ""
+    },
+    {
+     "nome": "Preço",
+     "comando": "pricing",
+     "faz": "Indicador de valor, faixas, números e o que fazer com quem já é cliente.",
+     "prompt": "Rode a pricing: vendo [x] por [preço] para [quem]; concorrentes cobram [y]. Em reais.",
+     "dica": ""
+    },
+    {
+     "nome": "Página que converte",
+     "comando": "cro",
+     "faz": "Sete camadas da página: ganho rápido, mudança grande e o que testar.",
+     "prompt": "Rode a cro em [url]. Objetivo [x], tráfego de [y], conversão hoje [z%]. Três versões do título.",
+     "dica": ""
+    },
+    {
+     "nome": "Prospecção",
+     "comando": "prospecting",
+     "faz": "Lista de clientes possíveis com motivo e link de prova, só dados públicos.",
+     "prompt": "Rode a prospecting: cliente ideal [setor, porte, região], decisor [cargo], [n] nomes, sem ferramenta paga.",
+     "dica": ""
+    },
+    {
+     "nome": "E-mail frio",
+     "comando": "cold-email",
+     "faz": "Primeiro e-mail e 3 acompanhamentos por ângulos diferentes.",
+     "prompt": "Rode a cold-email: para [cargo], resolvo [x], prova [y], sinal que justifica o contato agora [z].",
+     "dica": ""
+    },
+    {
+     "nome": "Cancelamento",
+     "comando": "churn-prevention",
+     "faz": "Pergunta de saída e uma oferta para cada motivo.",
+     "prompt": "Rode a churn-prevention: cobro [x] de [n] clientes, perco [m]/mês; motivos [liste]; posso oferecer [pausa, troca...].",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "kwp-sales",
+   "nome": "Sales (Anthropic)",
+   "categoria": "plugin",
+   "area": "P",
+   "descricao": "Inteligência de concorrentes, preparo de reunião, resumo com próximos passos e revisão do funil de vendas.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R19"
+   ],
+   "workflows": [
+    "W8"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install sales@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "vendas",
+    "reuniões"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install sales@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install sales@knowledge-work-plugins. Comandos com prefixo: /sales:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Concorrentes",
+     "comando": "/sales:competitive-intelligence",
+     "faz": "HTML com uma aba por concorrente, comparação e resposta pronta.",
+     "prompt": "/sales:competitive-intelligence — Minha empresa [x]; concorrentes [até 5 com site]. Marque o que for suposição e cite o link de cada preço.",
+     "dica": ""
+    },
+    {
+     "nome": "Preparar reunião",
+     "comando": "/sales:call-prep",
+     "faz": "Retrato da empresa, quem está na sala, pauta e perguntas.",
+     "prompt": "/sales:call-prep — Empresa [x], tipo de reunião [y], quem estará [z], objetivo [w], conversa anterior [cole].",
+     "dica": ""
+    },
+    {
+     "nome": "Resumo da reunião",
+     "comando": "/sales:call-summary",
+     "faz": "Decisões, objeções, próximos passos com dono e data e e-mail de retorno.",
+     "prompt": "/sales:call-summary — [cole a anotação]. Separe tarefas minhas e do cliente, com data.",
+     "dica": ""
+    },
+    {
+     "nome": "Funil",
+     "comando": "/sales:pipeline-review",
+     "faz": "Nota de saúde do funil, negócios parados e plano da semana.",
+     "prompt": "/sales:pipeline-review — Negócios: [nome, valor, etapa, data, último contato]. Meta do mês [R$].",
+     "dica": ""
+    }
+   ]
+  },
+  {
+   "id": "kwp-customer-support",
+   "nome": "Customer Support (Anthropic)",
+   "categoria": "plugin",
+   "area": "P",
+   "descricao": "Resposta difícil no tom certo (atraso, não, cliente irritado) e artigo de ajuda a partir de atendimentos repetidos.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cowork",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R19"
+   ],
+   "workflows": [
+    "W8"
+   ],
+   "github": {
+    "repo": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "stars": 37256,
+    "forks": 4142,
+    "license": "Apache-2.0",
+    "updated": "2026-11-26",
+    "created": "2026-01-23",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install customer-support@knowledge-work-plugins",
+   "imagens": [],
+   "tags": [
+    "atendimento",
+    "WhatsApp"
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add anthropics/knowledge-work-plugins",
+      "claude plugin install customer-support@knowledge-work-plugins"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Oficial da Anthropic. Dentro do Claude Code: /plugin marketplace add anthropics/knowledge-work-plugins e /plugin install customer-support@knowledge-work-plugins. Comandos com prefixo: /customer-support:<skill>."
+   },
+   "skills_destaque": [
+    {
+     "nome": "Resposta difícil",
+     "comando": "/customer-support:draft-response",
+     "faz": "Resposta pronta e notas de por que o tom e o que conferir.",
+     "prompt": "/customer-support:draft-response — Situação [x], cliente [y], posso oferecer [z], não posso [w], canal [WhatsApp].",
+     "dica": ""
+    },
+    {
+     "nome": "Artigo de ajuda",
+     "comando": "/customer-support:kb-article",
+     "faz": "FAQ ou mensagem automática no vocabulário do cliente.",
+     "prompt": "/customer-support:kb-article — [cole 2 a 3 atendimentos com a mesma dúvida e a resposta].",
+     "dica": ""
+    }
+   ]
   }
  ],
  "fontes": [
@@ -3709,6 +5051,58 @@
    "engajamento": "17 mil curtidas · 16 mil comentários",
    "resumo": "5 plugins grátis: FreeLLMAPI, Agent Reach, SkillSpector (NVIDIA), Lemo Opuscar e Ponytail.",
    "imagem": "assets/refs/r15-cinco-plugins.jpg"
+  },
+  {
+   "id": "R16",
+   "data": "2026-11-28",
+   "publicado": "2026-08-25",
+   "autor": "Human Academy",
+   "perfil": "https://humanacademy.ai",
+   "url": "https://academypass.ai/skills/agents",
+   "url_entrega": "https://conteudo.humanacademy.ai/entrega/skills-agents",
+   "plataforma": "Site (material gratuito)",
+   "engajamento": "Escola com +35.000 alunos",
+   "resumo": "Agents · 14 skills que automatizam tarefas. Pacotes Productivity, Operations, Zapier, Plugin Management e Agent Skills, com o roteiro de uma tarde.",
+   "imagem": "assets/refs/human-agents.jpg"
+  },
+  {
+   "id": "R17",
+   "data": "2026-11-28",
+   "publicado": "2026-08-25",
+   "autor": "Human Academy",
+   "perfil": "https://humanacademy.ai",
+   "url": "https://academypass.ai/skills/create",
+   "url_entrega": "https://conteudo.humanacademy.ai/entrega/skills-create",
+   "plataforma": "Site (material gratuito)",
+   "engajamento": "Escola com +35.000 alunos",
+   "resumo": "Create · 12 skills que criam na sua voz. Pacotes Social Media Skills, Marketing e Taste Skill: voz, ideias, texto, roteiro de reels, capa e campanha.",
+   "imagem": "assets/refs/human-create.jpg"
+  },
+  {
+   "id": "R18",
+   "data": "2026-11-28",
+   "publicado": "2026-08-25",
+   "autor": "Human Academy",
+   "perfil": "https://humanacademy.ai",
+   "url": "https://academypass.ai/skills/build",
+   "url_entrega": "https://conteudo.humanacademy.ai/entrega/skills-build",
+   "plataforma": "Site (material gratuito)",
+   "engajamento": "Escola com +35.000 alunos",
+   "resumo": "Build · 15 skills que constroem sem código. Pacotes Agent Skills, UI Craft, Product Management, Design e Engineering: especificar, construir, polir, testar e documentar.",
+   "imagem": "assets/refs/human-build.jpg"
+  },
+  {
+   "id": "R19",
+   "data": "2026-11-28",
+   "publicado": "2026-08-25",
+   "autor": "Human Academy",
+   "perfil": "https://humanacademy.ai",
+   "url": "https://academypass.ai/skills/growth",
+   "url_entrega": "https://conteudo.humanacademy.ai/entrega/skills-growth",
+   "plataforma": "Site (material gratuito)",
+   "engajamento": "Escola com +35.000 alunos",
+   "resumo": "Growth · 14 skills que vendem sem achismo. Pacotes Marketing Skills, Sales e Customer Support: posicionamento, oferta, preço, prospecção, venda e retenção.",
+   "imagem": "assets/refs/human-growth.jpg"
   }
  ],
  "workflows": [
@@ -4527,6 +5921,15 @@
      "nota": "Remotion exporta imagens com npx remotion still."
     },
     {
+     "id": "capa",
+     "etapa": "Briefing de capa (opcional)",
+     "principal": null,
+     "alternativas": [
+      "social-media-skills"
+     ],
+     "nota": "youtube-thumbnail: briefing + prompt de imagem."
+    },
+    {
      "id": "visual",
      "etapa": "Qualidade visual",
      "principal": "impeccable",
@@ -4657,13 +6060,15 @@
    "prompt": "Leia o CLAUDE.md e o marca/marca.md. Monte um carrossel de 7 lâminas (1080×1350) sobre \"5 sinais de que você está no piloto automático\": capa forte, uma ideia por lâmina, CTA no final. Mostre a prévia antes de exportar.",
    "fontes": [
     "R2",
-    "R6"
+    "R6",
+    "R17"
    ],
    "lacuna": "Ainda não há no catálogo um gerador de imagem grátis e local para fotos realistas. Mande um link de um para preencher esta etapa.",
    "ferramentas": [
     "skillspector",
     "remotion",
     "hyperframes",
+    "social-media-skills",
     "impeccable",
     "taste-skill",
     "claude-drawing-skill",
@@ -4681,7 +6086,7 @@
    "grupo": "sites",
    "recomendado": true,
    "nome": "Site, landing page ou app",
-   "para": "App do canal, site da consultoria, landing page ou clone de um produto.",
+   "para": "App do canal, site da consultoria, landing page ou clone de um produto, do pedido escrito ao teste no celular.",
    "resultado": "Projeto no ar com design próprio, agenda/atendimento open source e vídeo de lançamento.",
    "custo": "Grátis até o deploy",
    "setup": "Por projeto",
@@ -4701,21 +6106,50 @@
      "nota": "Recomenda hooks, skills e MCP para o projeto."
     },
     {
-     "id": "build",
-     "etapa": "Planejar e construir",
-     "principal": "replica-skill",
+     "id": "spec",
+     "etapa": "Especificar o que construir",
+     "principal": "kwp-product-management",
      "alternativas": [],
-     "nota": "No app Claude; no Claude Code, o próprio Claude constrói."
+     "nota": "write-spec; se a ideia estiver crua, product-brainstorming antes."
+    },
+    {
+     "id": "build",
+     "etapa": "Construir a primeira versão",
+     "principal": "ui-craft",
+     "alternativas": [
+      "agent-skills",
+      "replica-skill"
+     ],
+     "nota": "/ui-craft:craft para páginas; web-artifacts-builder para apps; replica para clones."
     },
     {
      "id": "design",
-     "etapa": "Design",
+     "etapa": "Tirar a cara de IA",
      "principal": "impeccable",
      "alternativas": [
+      "ui-craft",
       "taste-skill",
+      "kwp-design",
       "frontend-design"
      ],
-     "nota": ""
+     "nota": "Impeccable ou /ui-craft:polish; textos da tela com /design:ux-copy."
+    },
+    {
+     "id": "teste",
+     "etapa": "Testar antes de mostrar",
+     "principal": "kwp-design",
+     "alternativas": [
+      "agent-skills",
+      "ui-craft"
+     ],
+     "nota": "accessibility-review; webapp-testing e /ui-craft:critique como reforço."
+    },
+    {
+     "id": "manutencao",
+     "etapa": "Consertar e documentar",
+     "principal": "kwp-engineering",
+     "alternativas": [],
+     "nota": "/engineering:debug e /engineering:documentation."
     },
     {
      "id": "tokens",
@@ -4747,16 +6181,6 @@
       "product-launch-motion"
      ],
      "nota": ""
-    },
-    {
-     "id": "reserva",
-     "etapa": "Modelos grátis de reserva (opcional)",
-     "principal": null,
-     "alternativas": [
-      "omniroute",
-      "freellmapi"
-     ],
-     "nota": ""
     }
    ],
    "perguntas": [
@@ -4774,19 +6198,31 @@
      "opcoes": [
       {
        "valor": "landing",
-       "rotulo": "Landing page"
+       "rotulo": "Landing page",
+       "escolhe": {
+        "build": "ui-craft"
+       }
       },
       {
        "valor": "site",
-       "rotulo": "Site com várias páginas"
+       "rotulo": "Site com várias páginas",
+       "escolhe": {
+        "build": "ui-craft"
+       }
       },
       {
        "valor": "app",
-       "rotulo": "App / SaaS"
+       "rotulo": "App / SaaS",
+       "escolhe": {
+        "build": "agent-skills"
+       }
       },
       {
        "valor": "clone",
-       "rotulo": "Clone de um app existente"
+       "rotulo": "Clone de um app existente",
+       "escolhe": {
+        "build": "replica-skill"
+       }
       }
      ]
     },
@@ -4873,25 +6309,33 @@
    ],
    "passos": [
     "No Claude Code, peça: \"recomende automações para este projeto\" (Claude Code Setup).",
-    "Planeje com o Claude (ou use o pacote replica no app para clones).",
-    "Construa com o Impeccable revisando o visual a cada tela.",
-    "Use Cal.diy/Chatwoot onde precisaria de SaaS pago.",
-    "Publique e, se quiser, faça o vídeo de lançamento."
+    "Escreva a especificação com /product-management:write-spec (o que entra e o que fica de fora).",
+    "Rode /ui-craft:brief e /ui-craft:tokens com a sua marca (uma vez).",
+    "Construa: /ui-craft:craft landing (página), web-artifacts-builder (app) ou replica (clone).",
+    "Dê acabamento com Impeccable ou /ui-craft:polish e revise os textos com /design:ux-copy.",
+    "Teste com /design:accessibility-review e abra no celular antes de mostrar.",
+    "Use Cal.diy/Chatwoot onde precisaria de SaaS pago e documente com /engineering:documentation."
    ],
-   "prompt": "Leia o CLAUDE.md. Vamos construir a landing page do projeto: proponha estrutura, textos e design com a marca em marca.md, me mostre antes de codar, e use /polish do Impeccable ao final de cada tela.",
+   "prompt": "Leia o CLAUDE.md. Rode /product-management:write-spec para a landing page do projeto: uma pergunta por vez, e liste o que fica fora desta primeira versão. Depois siga para /ui-craft:brief com a marca em marca.md.",
    "fontes": [
     "R6",
     "R7",
     "R9",
-    "R15"
+    "R15",
+    "R18"
    ],
    "ferramentas": [
     "skillspector",
     "claude-code-setup",
+    "kwp-product-management",
+    "ui-craft",
+    "agent-skills",
     "replica-skill",
     "impeccable",
     "taste-skill",
+    "kwp-design",
     "frontend-design",
+    "kwp-engineering",
     "ponytail",
     "headroom",
     "claude-mem",
@@ -4899,9 +6343,7 @@
     "chatwoot",
     "openproject",
     "appflowy",
-    "product-launch-motion",
-    "omniroute",
-    "freellmapi"
+    "product-launch-motion"
    ],
    "comando": "python scripts/novo_projeto.py --workflow W6"
   },
@@ -4923,6 +6365,13 @@
      "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
     },
     {
+     "id": "voz",
+     "etapa": "Voz da marca",
+     "principal": "social-media-skills",
+     "alternativas": [],
+     "nota": "voice-builder grava o arquivo de voz que todas leem."
+    },
+    {
      "id": "pesquisa",
      "etapa": "Pesquisa de tendências",
      "principal": "agent-reach",
@@ -4933,7 +6382,9 @@
      "id": "estrategia",
      "etapa": "Estratégia e roteiros",
      "principal": "instagram-agent-skill",
-     "alternativas": [],
+     "alternativas": [
+      "social-media-skills"
+     ],
      "nota": "26 fórmulas de gancho, revisor de legenda."
     },
     {
@@ -5041,6 +6492,7 @@
     "relatorios"
    ],
    "passos": [
+    "Rode a voice-builder com 3 textos seus (arquivo de voz).",
     "Peça a análise do perfil e dos 20 melhores posts + tendências do nicho.",
     "Gere o plano da semana (gancho, ritmo, legenda, CTA).",
     "Produza os vídeos com o W2.",
@@ -5050,10 +6502,12 @@
    "prompt": "Leia o CLAUDE.md. Pesquise o que está em alta sobre autodesenvolvimento (Reddit, YouTube, X), analise as métricas dos últimos 30 dias no Metricool e monte 7 roteiros para a próxima semana. Não agende nada sem minha confirmação.",
    "fontes": [
     "R5",
-    "R15"
+    "R15",
+    "R17"
    ],
    "ferramentas": [
     "skillspector",
+    "social-media-skills",
     "agent-reach",
     "instagram-agent-skill",
     "hyperframes",
@@ -5062,6 +6516,328 @@
     "gravity-blueprint"
    ],
    "comando": "python scripts/novo_projeto.py --workflow W5"
+  },
+  {
+   "id": "W8",
+   "grupo": "negocios",
+   "recomendado": true,
+   "nome": "Posicionar, precificar e vender",
+   "para": "Para a consultoria, o app ou um serviço: entender o mercado, ajustar oferta e preço, achar clientes, vender e reter.",
+   "resultado": "Arquivo do negócio, oferta e preço decididos, página revisada, lista de prospects, funil organizado e respostas de atendimento.",
+   "custo": "Grátis",
+   "setup": "1 tarde",
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "base",
+     "etapa": "Arquivo do negócio",
+     "principal": "marketing-skills-ch",
+     "alternativas": [],
+     "nota": "product-marketing: todas as outras leem este arquivo."
+    },
+    {
+     "id": "mercado",
+     "etapa": "Entender o mercado",
+     "principal": "marketing-skills-ch",
+     "alternativas": [
+      "kwp-sales",
+      "agent-reach"
+     ],
+     "nota": "customer-research e /sales:competitive-intelligence."
+    },
+    {
+     "id": "oferta",
+     "etapa": "Oferta e preço",
+     "principal": "marketing-skills-ch",
+     "alternativas": [],
+     "nota": "offers (serviço/curso) ou pricing (assinatura)."
+    },
+    {
+     "id": "aquisicao",
+     "etapa": "Trazer clientes",
+     "principal": "marketing-skills-ch",
+     "alternativas": [
+      "kwp-marketing"
+     ],
+     "nota": "cro, prospecting, cold-email; campanha e e-mails com o Marketing da Anthropic."
+    },
+    {
+     "id": "venda",
+     "etapa": "Conduzir a venda",
+     "principal": "kwp-sales",
+     "alternativas": [],
+     "nota": "call-prep, call-summary e pipeline-review."
+    },
+    {
+     "id": "retencao",
+     "etapa": "Atender e reter",
+     "principal": "kwp-customer-support",
+     "alternativas": [
+      "marketing-skills-ch"
+     ],
+     "nota": "draft-response, kb-article e churn-prevention."
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "negocio",
+     "pergunta": "O que você vende?",
+     "tipo": "escolha",
+     "padrao": "servico",
+     "opcoes": [
+      {
+       "valor": "servico",
+       "rotulo": "Serviço, consultoria ou mentoria"
+      },
+      {
+       "valor": "curso",
+       "rotulo": "Curso ou produto digital"
+      },
+      {
+       "valor": "assinatura",
+       "rotulo": "App ou assinatura"
+      }
+     ]
+    },
+    {
+     "id": "foco",
+     "pergunta": "Por onde começar depois do arquivo do negócio?",
+     "tipo": "escolha",
+     "padrao": "oferta",
+     "opcoes": [
+      {
+       "valor": "oferta",
+       "rotulo": "Arrumar oferta e preço"
+      },
+      {
+       "valor": "clientes",
+       "rotulo": "Achar clientes (prospecção e e-mail)"
+      },
+      {
+       "valor": "pagina",
+       "rotulo": "Melhorar a página de vendas"
+      },
+      {
+       "valor": "funil",
+       "rotulo": "Organizar o funil de vendas"
+      }
+     ]
+    },
+    {
+     "id": "pesquisa",
+     "pergunta": "Pesquisar o que o mercado fala na internet (Agent Reach)?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "sim",
+       "rotulo": "Sim",
+       "escolhe": {
+        "mercado": "agent-reach"
+       }
+      },
+      {
+       "valor": "nao",
+       "rotulo": "Não, só o que eu colar"
+      }
+     ]
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    ".agents",
+    "pesquisa",
+    "oferta",
+    "vendas",
+    "atendimento"
+   ],
+   "passos": [
+    "Abra o Claude Code sempre nesta mesma pasta (o arquivo do negócio fica em .agents/).",
+    "Rode a product-marketing colando site, uma proposta e 3 conversas de cliente; revise linha por linha.",
+    "Escolha uma: offers (serviço/curso) ou pricing (assinatura) e saia com um número decidido.",
+    "Pesquise o mercado (customer-research) e os concorrentes (/sales:competitive-intelligence).",
+    "Ataque o foco escolhido: cro na página, prospecting + cold-email, ou /sales:pipeline-review.",
+    "No atendimento, use /customer-support:draft-response e transforme dúvidas repetidas em artigo."
+   ],
+   "prompt": "Leia o CLAUDE.md. Rode a product-marketing: eu vendo [o que] para [quem]. Não tenho código; vou colar o texto do site, uma proposta e três conversas de cliente. Use as frases exatas dos clientes. Em português.",
+   "fontes": [
+    "R19"
+   ],
+   "ferramentas": [
+    "skillspector",
+    "marketing-skills-ch",
+    "kwp-sales",
+    "agent-reach",
+    "kwp-marketing",
+    "kwp-customer-support"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W8"
+  },
+  {
+   "id": "W9",
+   "grupo": "automacao",
+   "recomendado": true,
+   "nome": "Automatizar rotinas e processos",
+   "para": "Fazer o Claude conhecer seu trabalho, escrever os processos, ligar seus apps e manter tudo rodando toda semana.",
+   "resultado": "Memória do trabalho, processos escritos, a primeira automação rodando nos seus apps e a revisão semanal.",
+   "custo": "Grátis (Zapier com plano grátis)",
+   "setup": "1 tarde",
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "memoria",
+     "etapa": "Memória do seu trabalho",
+     "principal": "kwp-productivity",
+     "alternativas": [],
+     "nota": "/productivity:start com a sua lista real."
+    },
+    {
+     "id": "processo",
+     "etapa": "Escrever o processo",
+     "principal": "kwp-operations",
+     "alternativas": [],
+     "nota": "process-doc, runbook e process-optimization."
+    },
+    {
+     "id": "conexoes",
+     "etapa": "Ligar seus apps",
+     "principal": "kwp-zapier",
+     "alternativas": [],
+     "nota": "Comece só com ações de leitura."
+    },
+    {
+     "id": "skill",
+     "etapa": "Virar skill ou plugin seu",
+     "principal": "agent-skills",
+     "alternativas": [
+      "kwp-plugin-management",
+      "skill-creator"
+     ],
+     "nota": "skill-creator; plugin próprio no app Claude."
+    },
+    {
+     "id": "manter",
+     "etapa": "Manter rodando",
+     "principal": "kwp-productivity",
+     "alternativas": [
+      "kwp-operations"
+     ],
+     "nota": "/productivity:update semanal, status-report e vendor-review."
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "zapier",
+     "pergunta": "Ligar seus apps (Gmail, Agenda, Planilhas, WhatsApp) pela Zapier?",
+     "tipo": "escolha",
+     "padrao": "sim",
+     "opcoes": [
+      {
+       "valor": "sim",
+       "rotulo": "Sim (conta Zapier, plano grátis)",
+       "escolhe": {
+        "conexoes": "kwp-zapier"
+       }
+      },
+      {
+       "valor": "nao",
+       "rotulo": "Não agora",
+       "escolhe": {
+        "conexoes": null
+       }
+      }
+     ]
+    },
+    {
+     "id": "processo_alvo",
+     "pergunta": "Qual processo mais te interrompe hoje? (ex.: responder leads, publicar vídeo, fechamento do mês)",
+     "tipo": "texto",
+     "padrao": "publicar vídeo do canal"
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "memory",
+    "processos",
+    "rotinas",
+    "relatorios"
+   ],
+   "passos": [
+    "Abra o Claude Code sempre nesta mesma pasta (a memória fica gravada nela).",
+    "Rode /productivity:start com a sua lista de tarefas real e revise a memória.",
+    "Escreva o processo que mais te interrompe com /operations:process-doc.",
+    "Passe pela process-optimization e escolha um passo manual para automatizar.",
+    "Ligue esse passo na Zapier (só leitura primeiro) e veja rodar.",
+    "Toda segunda: /productivity:update. Antes de renovar ferramenta: /operations:vendor-review."
+   ],
+   "prompt": "Leia o CLAUDE.md. Rode /productivity:start: sou [nome], [o que faço], trabalho [sozinho/com sócio]. Minha lista de hoje: [cole]. Pergunte siglas e apelidos antes de gravar. Em português.",
+   "fontes": [
+    "R16"
+   ],
+   "ferramentas": [
+    "skillspector",
+    "kwp-productivity",
+    "kwp-operations",
+    "kwp-zapier",
+    "agent-skills",
+    "kwp-plugin-management",
+    "skill-creator"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W9"
   }
  ],
  "prerequisitos": {

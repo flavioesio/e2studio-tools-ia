@@ -1,6 +1,6 @@
 # Manual de Ferramentas & Workflows — Tempo de Reprogramar
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **72 ferramentas · 7 workflows · 14 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **86 ferramentas · 9 workflows · 18 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -86,6 +86,7 @@ Imagens PNG prontas (carrossel 1080×1350, story 1080×1920, thumbnail 1280×720
 | --- | --- | --- |
 | Segurança | SkillSpector (NVIDIA) | — |
 | Layout e render | Remotion | HyperFrames (HeyGen) |
+| Briefing de capa (opcional) | opcional | Social Media Skills (Charlie Hills) |
 | Qualidade visual | Impeccable | Taste Skill |
 | Ilustração em código (opcional) | opcional | claude-drawing-skill, huashu-art-motion |
 | Fotos, personagens e produtos com IA (opcional) | opcional | Photoshooting, Character Sheet Studio, Personagens com cara de filme, Trapper Aesthetic (ideias visuais) |
@@ -102,14 +103,49 @@ Projeto no ar com design próprio, agenda/atendimento open source e vídeo de la
 | --- | --- | --- |
 | Segurança | SkillSpector (NVIDIA) | — |
 | Configurar o Claude Code | Claude Code Setup (plugin oficial) | — |
-| Planejar e construir | replica-skill (pacote) | — |
-| Design | Impeccable | Taste Skill, frontend-design |
+| Especificar o que construir | Product Management (Anthropic) | — |
+| Construir a primeira versão | UI Craft (Eduardo Calvo) | Agent Skills (Anthropic), replica-skill (pacote) |
+| Tirar a cara de IA | Impeccable | UI Craft (Eduardo Calvo), Taste Skill, Design (Anthropic), frontend-design |
+| Testar antes de mostrar | Design (Anthropic) | Agent Skills (Anthropic), UI Craft (Eduardo Calvo) |
+| Consertar e documentar | Engineering (Anthropic) | — |
 | Economia de tokens | Ponytail | Headroom, Claude-Mem |
 | Serviços prontos (opcional) | opcional | Cal.diy, Chatwoot, OpenProject, AppFlowy |
 | Vídeo de lançamento (opcional) | opcional | Product Launch Motion |
-| Modelos grátis de reserva (opcional) | opcional | OmniRoute, FreeLLMAPI |
 
 Começar: `python scripts/novo_projeto.py --workflow W6`
+
+### Negócios e vendas
+
+**W8 — Posicionar, precificar e vender** ★ recomendado · Grátis · setup 1 tarde  
+Arquivo do negócio, oferta e preço decididos, página revisada, lista de prospects, funil organizado e respostas de atendimento.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Arquivo do negócio | Marketing Skills (Corey Haines) | — |
+| Entender o mercado | Marketing Skills (Corey Haines) | Sales (Anthropic), Agent Reach |
+| Oferta e preço | Marketing Skills (Corey Haines) | — |
+| Trazer clientes | Marketing Skills (Corey Haines) | Marketing (Anthropic) |
+| Conduzir a venda | Sales (Anthropic) | — |
+| Atender e reter | Customer Support (Anthropic) | Marketing Skills (Corey Haines) |
+
+Começar: `python scripts/novo_projeto.py --workflow W8`
+
+### Automação e rotina
+
+**W9 — Automatizar rotinas e processos** ★ recomendado · Grátis (Zapier com plano grátis) · setup 1 tarde  
+Memória do trabalho, processos escritos, a primeira automação rodando nos seus apps e a revisão semanal.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Memória do seu trabalho | Productivity (Anthropic) | — |
+| Escrever o processo | Operations (Anthropic) | — |
+| Ligar seus apps | Zapier (plugin) | — |
+| Virar skill ou plugin seu | Agent Skills (Anthropic) | Plugin Management (Anthropic), skill-creator |
+| Manter rodando | Productivity (Anthropic) | Operations (Anthropic) |
+
+Começar: `python scripts/novo_projeto.py --workflow W9`
 
 ### Gestão de redes sociais
 
@@ -119,8 +155,9 @@ Começar: `python scripts/novo_projeto.py --workflow W6`
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
 | Segurança | SkillSpector (NVIDIA) | — |
+| Voz da marca | Social Media Skills (Charlie Hills) | — |
 | Pesquisa de tendências | Agent Reach | — |
-| Estratégia e roteiros | instagram-agent-skill | — |
+| Estratégia e roteiros | instagram-agent-skill | Social Media Skills (Charlie Hills) |
 | Produção | HyperFrames (HeyGen) | Remotion |
 | Agendar e medir | Metricool (conector) | — |
 | Painel de inteligência | opcional | gravity-blueprint |
@@ -166,7 +203,7 @@ Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a
 | gravity-blueprint | Instagram e distribuição | Grátis | — | — | Instalado | Painel de inteligência de conteúdo: linhas editoriais, métricas, conteúdos líderes e comentários. |
 | frontend-design | Design e qualidade visual | Grátis | — | — | Instalado | Direção estética e tipografia para interfaces. |
 | skill-creator | Produtividade do Claude Code | Grátis | — | — | Instalado | Cria, testa e melhora skills. |
-| replica-skill (pacote) | Clonar apps | Grátis | — | — | Instalado | Onze skills, do mapeamento do app original ao deploy do clone com marca própria: recon, architect, design, build, backend, test, diff, entrepreneur, brand, launch e deploy. |
+| replica-skill (pacote) | Apps e sites | Grátis | — | — | Instalado | Onze skills, do mapeamento do app original ao deploy do clone com marca própria: recon, architect, design, build, backend, test, diff, entrepreneur, brand, launch e deploy. |
 | Character Sheet Studio | Imagens e personagens com IA | Grátis | — | — | Instalado | Cria character sheets (fichas de personagem) a partir de fotos reais, mantendo o rosto intocado: pede as fotos, escolhe modelo e conexão, gera os corpos e monta o board. Base para manter o mesmo personagem em todas as cenas. |
 | Revisor de Produto (ficha de produto) | Imagens e personagens com IA | Grátis | — | — | Instalado | Monta sozinho a ficha do produto a partir das fotos oficiais e confere, parte por parte (cor, forma, contagem, textos, logo, acabamento), se o produto da arte feita com IA bate com o original. Entrega relatório, comparativo e prompts de correção. |
 | Personagens com cara de filme | Imagens e personagens com IA | Grátis | — | — | Instalado | Escreve prompts de imagem prontos num visual fotográfico de cinema: character sheets, key art, close-ups, locações, objetos, mascotes e pôsteres. Também cria variações a partir de uma referência. |
@@ -181,9 +218,23 @@ Pacote instalado no Claude Code que pode trazer várias skills, comandos, hooks 
 
 | Ferramenta | Área de uso | Custo | ★ | Atualizado | Status | Descrição |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Agent Skills (Anthropic)](https://github.com/anthropics/skills) | Apps e sites | Grátis | 201.9k | 2026-11-16 | Instalado (parcial) | Pacote oficial de skills de exemplo: skill-creator, frontend-design, web-artifacts-builder, theme-factory, webapp-testing, mcp-builder e outras. |
 | [Ponytail](https://github.com/DietrichGebert/ponytail) | Produtividade do Claude Code | Grátis | 200.7k | 2026-11-22 | Avaliar | Faz o agente pensar como o "sênior mais preguiçoso da sala": escreve só o código necessário e evita complicar. No vídeo, o gasto de tokens caiu cerca de 52% numa sequência de tarefas. |
 | [Claude-Mem](https://github.com/thedotmack/claude-mem) | Produtividade do Claude Code | Grátis | 120.3k | 2026-11-28 | Avaliar | Memória entre sessões: registra o que o agente fez, comprime com IA e devolve o contexto certo na próxima sessão. |
+| [Marketing Skills (Corey Haines)](https://github.com/coreyhaines31/marketingskills) | Marketing, vendas e atendimento | Grátis | 63.2k | 2026-11-26 | Novo | 49 skills de marketing: arquivo do seu negócio (product-marketing), pesquisa de cliente, oferta, preço, conversão de página, prospecção, e-mail frio e retenção. |
 | [Claude Code Setup (plugin oficial)](https://github.com/anthropics/claude-plugins-official) | Produtividade do Claude Code | Grátis | 48.5k | 2026-11-28 | Avaliar | Plugin oficial da Anthropic que analisa o projeto e recomenda as automações certas para o Claude Code: hooks, skills, servidores MCP, subagentes e comandos. Só recomenda; não altera arquivos. |
+| [Productivity (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Automação e rotina | Grátis | 37.3k | 2026-11-26 | Novo | Memória do seu trabalho (pessoas, siglas, projetos), lista de tarefas e a varredura semanal do que ficou parado. |
+| [Operations (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Automação e rotina | Grátis | 37.3k | 2026-11-26 | Novo | Tira o processo da sua cabeça: manual do processo, rotina executável, o que dá para automatizar, relatório de status e revisão de fornecedor. |
+| [Zapier (plugin)](https://github.com/anthropics/knowledge-work-plugins) | Automação e rotina | Freemium | 37.3k | 2026-11-26 | Novo | Liga o Claude ao Gmail, Agenda, Planilhas, WhatsApp e outros apps pela Zapier: onboarding, primeira ação, kit da sua função e auditoria do que está ligado. |
+| [Plugin Management (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Automação e rotina | Grátis | 37.3k | 2026-11-26 | Instalado (parcial) | Cria um plugin seu com as suas skills e adapta os plugins prontos às suas ferramentas e ao seu vocabulário. Roda no app Claude para desktop (Cowork). |
+| [Marketing (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Marketing, vendas e atendimento | Grátis | 37.3k | 2026-11-26 | Novo | Conteúdo no formato certo (blog, newsletter, página), revisão de marca, plano de campanha semana a semana e sequência de e-mails. |
+| [Product Management (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Apps e sites | Grátis | 37.3k | 2026-11-26 | Novo | Escreve o que você quer antes de mandar construir: especificação com o que fica dentro e fora, critérios de aceitação, e um brainstorm que discute a sua ideia. |
+| [Design (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Design e qualidade visual | Grátis | 37.3k | 2026-11-26 | Novo | Textos da interface (botões, erros, telas vazias), auditoria de acessibilidade (contraste, teclado, toque), crítica de design e handoff. Também disponível no diretório de plugins do app Claude. |
+| [Engineering (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Apps e sites | Grátis | 37.3k | 2026-11-26 | Novo | Conserto guiado (reproduzir → localizar → entender → corrigir) e documentação com começo rápido para quem for mexer depois. |
+| [Sales (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Marketing, vendas e atendimento | Grátis | 37.3k | 2026-11-26 | Novo | Inteligência de concorrentes, preparo de reunião, resumo com próximos passos e revisão do funil de vendas. |
+| [Customer Support (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Marketing, vendas e atendimento | Grátis | 37.3k | 2026-11-26 | Novo | Resposta difícil no tom certo (atraso, não, cliente irritado) e artigo de ajuda a partir de atendimentos repetidos. |
+| [Social Media Skills (Charlie Hills)](https://github.com/charlie947/social-media-skills) | Instagram e distribuição | Grátis | 4.8k | 2026-10-18 | Novo | 17 skills de redes sociais que escrevem na sua voz: arquivo de voz, matriz de ideias, ganchos, posts, nota do post, roteiro de reels e briefing de capa do YouTube. |
+| [UI Craft (Eduardo Calvo)](https://github.com/educlopez/ui-craft) | Design e qualidade visual | Grátis | 490 | 2026-11-27 | Novo | Tira a cara de IA das telas: brief da marca, tokens, construção de página completa (/craft), acabamento (/polish), crítica com prints em 3 larguras (/critique) e redesenho seguro (/redesign). |
 
 ## Conector (MCP)
 
@@ -259,6 +310,10 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R19 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/growth) | Growth · 14 skills que vendem sem achismo. Pacotes Marketing Skills, Sales e Customer Support: posicionamento, oferta, preço, prospecção, venda e retenção. |
+| R18 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/build) | Build · 15 skills que constroem sem código. Pacotes Agent Skills, UI Craft, Product Management, Design e Engineering: especificar, construir, polir, testar e documentar. |
+| R17 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/create) | Create · 12 skills que criam na sua voz. Pacotes Social Media Skills, Marketing e Taste Skill: voz, ideias, texto, roteiro de reels, capa e campanha. |
+| R16 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/agents) | Agents · 14 skills que automatizam tarefas. Pacotes Productivity, Operations, Zapier, Plugin Management e Agent Skills, com o roteiro de uma tarde. |
 | R15 | 2026-11-28 | @99hud | [Instagram](https://www.instagram.com/reel/DfcdDO9iVjJ/) | 5 plugins grátis: FreeLLMAPI, Agent Reach, SkillSpector (NVIDIA), Lemo Opuscar e Ponytail. |
 | R14 | 2026-11-28 | @ohenriquedaia | [Instagram](https://www.instagram.com/reel/DfmU6Q-k4q3/) | LongCat Avatar: avatar falante grátis. |
 | R13 | 2026-11-28 | @larissagomes.ia | [Instagram](https://www.instagram.com/reel/DgFOtpOhgLT/) | Edição com Claude Code em 8 passos, terminando numa skill. |

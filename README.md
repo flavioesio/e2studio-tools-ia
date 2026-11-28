@@ -1,6 +1,6 @@
 # Manual de Ferramentas & Workflows — Tempo de Reprogramar
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **60 ferramentas · 6 workflows · 12 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **61 ferramentas · 6 workflows · 13 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -138,6 +138,7 @@ Memória, tokens, custo e skills.
 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Gateway / proxy | Grátis | 90.9k | 2026-11-28 | Avaliar | Gateway de IA: um endpoint para 375 provedores (mais de 150 grátis) e 1.400+ modelos. Quando a cota acaba, passa para outro modelo sozinho, e a compressão economiza de 15% a 95% dos tokens. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Gateway / proxy | Grátis | 81.1k | 2026-11-28 | Avaliar | Comprime saídas de ferramentas, logs, arquivos e trechos de RAG antes de chegarem ao modelo: cerca de 20% menos tokens em código e de 60% a 95% em JSON, com as mesmas respostas. |
 | [Claude Code Setup (plugin oficial)](https://github.com/anthropics/claude-plugins-official) | Plugin | Grátis | 48.5k | 2026-11-28 | Avaliar | Plugin oficial da Anthropic que analisa o projeto e recomenda as automações certas para o Claude Code: hooks, skills, servidores MCP, subagentes e comandos. Só recomenda; não altera arquivos. |
+| [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) | Aplicativo | Grátis | 10.4k | 2026-11-20 | Avaliar | Escritório virtual em pixel art: cada terminal do Claude Code vira um personagem que anda, senta à mesa e mostra o que está fazendo (digitando, lendo, esperando você). Sub-agentes e times aparecem como personagens separados. Roda no VS Code ou no navegador. Alternativa pública ao "Escritório dos Agentes" do R1. |
 | [Task Observer](https://github.com/rebelytics/one-skill-to-rule-them-all) | Skill | Grátis | 4.1k | 2026-11-27 | Avaliar | Meta-skill que observa as sessões e transforma correções e fluxos repetidos em propostas de skill, cada uma com evidência. Nada muda sem a sua aprovação. |
 | skill-creator | Skill instalada | Grátis | — | — | Instalado | Cria, testa e melhora skills. |
 
@@ -177,6 +178,7 @@ Do mapeamento ao deploy.
 | R4 | 2026-11-28 | Igor Henrique | [Facebook](https://www.facebook.com/share/r/1DvAQu9r8t/) | Máquina de Reels: Remotion + HyperFrames, FFmpeg, Whisper e yt-dlp, com estilo aprendido de referências. |
 | R3 | 2026-11-28 | @guivilas.ia | [Instagram](https://www.instagram.com/reel/DemDwS1kdSZ/) | OpenMontage: ideia vira roteiro, imagens, som e montagem. |
 | R2 | 2026-11-28 | @yanbrauer_ | [Instagram](https://www.instagram.com/reel/DgNYNNvTlmd/) | 4 repositórios para vídeos sem cara de IA: bang-motion, vox-director, huashu-art-motion, claude-drawing-skill. |
+| R1 | 2026-11-28 | @manodoscriativos | [Instagram](https://www.instagram.com/reel/Df8Bbt1Brc3/) | Escritório 3D dos agentes estilo GTA: o original é só por DM (descartado); entrou o Pixel Agents como alternativa pública. |
 
 ---
 Gerado por `scripts/build.py` a partir de `data/catalog.json`. Não edite este arquivo à mão.

@@ -2346,9 +2346,65 @@
    "tags": [
     "oficial"
    ]
+  },
+  {
+   "id": "pixel-agents",
+   "nome": "Pixel Agents",
+   "categoria": "J",
+   "tipo": "Aplicativo",
+   "descricao": "Escritório virtual em pixel art: cada terminal do Claude Code vira um personagem que anda, senta à mesa e mostra o que está fazendo (digitando, lendo, esperando você). Sub-agentes e times aparecem como personagens separados. Roda no VS Code ou no navegador. Alternativa pública ao \"Escritório dos Agentes\" do R1.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "VS Code ou navegador (npx pixel-agents)",
+   "status": "Avaliar",
+   "confianca": "Verificado (alternativa encontrada na busca)",
+   "fontes": [
+    "R1"
+   ],
+   "workflows": [],
+   "github": {
+    "repo": "pixel-agents-hq/pixel-agents",
+    "url": "https://github.com/pixel-agents-hq/pixel-agents",
+    "stars": 10444,
+    "forks": 1773,
+    "license": "MIT",
+    "updated": "2026-11-20",
+    "created": "2026-02-08",
+    "owner": "pixel-agents-hq",
+    "owner_url": "https://github.com/pixel-agents-hq",
+    "owner_type": "Organization",
+    "homepage": "https://pixel-agents.com/",
+    "checked": "2026-11-28"
+   },
+   "site": "https://pixel-agents.com/",
+   "criador": {
+    "nome": "Pablo De Lucca (pixel-agents-hq)",
+    "url": "https://github.com/pixel-agents-hq"
+   },
+   "instalar": "npx pixel-agents",
+   "imagens": [
+    "assets/img/pixel-agents-1.jpg",
+    "assets/img/pixel-agents-2.jpg"
+   ],
+   "tags": [
+    "alternativa ao Escritório dos Agentes",
+    "visualização de agentes"
+   ]
   }
  ],
  "fontes": [
+  {
+   "id": "R1",
+   "data": "2026-11-28",
+   "publicado": "2026-11-19",
+   "autor": "@manodoscriativos",
+   "perfil": "https://www.instagram.com/manodoscriativos/",
+   "url": "https://www.instagram.com/reel/Df8Bbt1Brc3/",
+   "plataforma": "Instagram",
+   "engajamento": "892 curtidas · 1.136 comentários",
+   "resumo": "Escritório 3D dos agentes estilo GTA: o original é só por DM (descartado); entrou o Pixel Agents como alternativa pública.",
+   "imagem": null
+  },
   {
    "id": "R2",
    "data": "2026-11-28",
@@ -2675,19 +2731,13 @@
   {
    "id": "escritorio-agentes",
    "nome": "Escritório dos Agentes (GTA VI)",
-   "motivo": "Só enviado por DM (R1). Busquei e não é público; existem projetos parecidos (ex.: pixel-agents), mas não são o do vídeo.",
+   "motivo": "Só enviado por DM (R1), não é público. Substituído pela alternativa Pixel Agents.",
    "data": "2026-11-28"
   },
   {
    "id": "sistema-video-diario",
    "nome": "Sistema \"um vídeo por dia\"",
    "motivo": "Nomes da skill e do conector não revelados (R12), só por DM",
-   "data": "2026-11-28"
-  },
-  {
-   "id": "R1",
-   "nome": "@manodoscriativos (https://www.instagram.com/reel/Df8Bbt1Brc3/)",
-   "motivo": "Fonte sem ferramenta compartilhada",
    "data": "2026-11-28"
   },
   {

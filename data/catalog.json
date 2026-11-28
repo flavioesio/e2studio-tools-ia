@@ -1,7 +1,41 @@
 {
  "atualizado": "2026-11-28",
- "versao": 1,
+ "versao": 2,
  "categorias": {
+  "skill": {
+   "nome": "Skill",
+   "desc": "Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a fazer uma tarefa bem. Não roda sozinha: o Claude lê e executa."
+  },
+  "plugin": {
+   "nome": "Plugin",
+   "desc": "Pacote instalado no Claude Code que pode trazer várias skills, comandos, hooks e subagentes de uma vez."
+  },
+  "conector": {
+   "nome": "Conector (MCP)",
+   "desc": "Ponte entre o Claude e um serviço externo, para ele ler ou fazer coisas lá."
+  },
+  "agente": {
+   "nome": "Agente / pipeline",
+   "desc": "Sistema que encadeia várias etapas sozinho (pesquisa → roteiro → cenas → montagem), com o Claude no comando."
+  },
+  "modelo": {
+   "nome": "Modelo de IA",
+   "desc": "O \"cérebro\" que gera ou entende conteúdo: transcreve, gera vídeo, anima rosto."
+  },
+  "motor": {
+   "nome": "Motor / biblioteca",
+   "desc": "Código que desenha e renderiza o vídeo ou a animação. A skill diz como fazer; o motor faz."
+  },
+  "aplicativo": {
+   "nome": "Aplicativo",
+   "desc": "Programa que você instala e roda, com ou sem o Claude."
+  },
+  "infra": {
+   "nome": "Infraestrutura",
+   "desc": "Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automaticamente."
+  }
+ },
+ "areas": {
   "A": {
    "nome": "Motores de vídeo por código",
    "desc": "A base que transforma código em vídeo."
@@ -59,8 +93,8 @@
   {
    "id": "remotion",
    "nome": "Remotion",
-   "categoria": "A",
-   "tipo": "Motor / biblioteca",
+   "categoria": "motor",
+   "area": "A",
    "descricao": "Cria vídeos em React: cenas, textos, gráficos e legendas viram código e são renderizados em MP4. Já instalado aqui como plugin com 13 skills.",
    "custo": "Grátis",
    "custo_detalhe": "Grátis para pessoa física e empresas pequenas; licença paga para empresas maiores",
@@ -105,8 +139,8 @@
   {
    "id": "hyperframes",
    "nome": "HyperFrames (HeyGen)",
-   "categoria": "A",
-   "tipo": "Motor / biblioteca",
+   "categoria": "motor",
+   "area": "A",
    "descricao": "Editor de vídeo open source feito para agentes: você (ou o Claude) escreve HTML e ele renderiza MP4. Animações GSAP, legendas, narração, visual que reage ao áudio e site que vira vídeo. Tem app Studio grátis.",
    "custo": "Grátis",
    "custo_detalhe": "Open source; o plano Pro do Studio adiciona modelos de vídeo, voz e música da HeyGen",
@@ -152,8 +186,8 @@
   {
    "id": "gsap",
    "nome": "GSAP",
-   "categoria": "A",
-   "tipo": "Motor / biblioteca",
+   "categoria": "motor",
+   "area": "A",
    "descricao": "Biblioteca de animação para a web. É o motor das animações dentro do HyperFrames.",
    "custo": "Grátis",
    "custo_detalhe": "Grátis, inclusive os plugins",
@@ -194,8 +228,8 @@
   {
    "id": "lottie-web",
    "nome": "Lottie Web",
-   "categoria": "A",
-   "tipo": "Motor / biblioteca",
+   "categoria": "motor",
+   "area": "A",
    "descricao": "Toca animações exportadas do After Effects (arquivos JSON) na web, Android, iOS e React Native.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -237,8 +271,8 @@
   {
    "id": "motion",
    "nome": "Motion (motion.dev)",
-   "categoria": "A",
-   "tipo": "Motor / biblioteca",
+   "categoria": "motor",
+   "area": "A",
    "descricao": "Biblioteca moderna de animação para React e JavaScript: molas, rolagem e gestos.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -283,8 +317,8 @@
   {
    "id": "bang-motion",
    "nome": "bang-motion",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Motion graphics no navegador: aberturas, promos, vinhetas, tipografia cinética e cinco estilos de vídeo explicativo que se movem como vídeo, não como slide. Gera um único index.html.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -326,8 +360,8 @@
   {
    "id": "vox-director",
    "nome": "vox-director",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Transforma um tema em vídeo explicativo pronto no estilo colagem de papel da Vox, de ponta a ponta, usando Atlas Cloud + FFmpeg.",
    "custo": "Freemium",
    "custo_detalhe": "Skill grátis (MIT); a geração usa Atlas Cloud, que é pago",
@@ -370,8 +404,8 @@
   {
    "id": "huashu-art-motion",
    "nome": "huashu-art-motion",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Anima obras de arte com código: 35 estilos artísticos e 9 formatos de narração (repositório em chinês).",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -413,8 +447,8 @@
   {
    "id": "claude-drawing-skill",
    "nome": "claude-drawing-skill",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "O Claude pinta com código em 83 estilos (aquarela, nanquim, ukiyo-e, vitral, livro infantil...) e gera GIFs do desenho sendo feito. Não usa modelo de imagem: só CPU.",
    "custo": "Grátis local",
    "custo_detalhe": "MIT; roda em CPU com numpy + Pillow",
@@ -456,8 +490,8 @@
   {
    "id": "claude-motion-design",
    "nome": "Claude Motion Design",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Vídeos de motion design só com código: HTML + Playwright + FFmpeg. Sem After Effects e sem licença do Remotion.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -498,8 +532,8 @@
   {
    "id": "motion-graphics-skills",
    "nome": "Motion Graphics Skills",
-   "categoria": "B",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "13 skills de motion graphics para lançamentos, em que cada quadro é código. Sem After Effects e sem gerador de vídeo.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -536,13 +570,15 @@
     "assets/img/motion-graphics-skills-1.jpg",
     "assets/img/motion-graphics-skills-2.jpg"
    ],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "claude-remotion-skill",
    "nome": "Claude Remotion Skill",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Ensina o Claude a criar e editar vídeos de motion graphics no Remotion: B-roll, legendas e design de som a partir de um prompt.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -585,8 +621,8 @@
   {
    "id": "klik-anim",
    "nome": "Klik Anim",
-   "categoria": "B",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Duas skills para motion graphics no Remotion: as leis de animação (klik-anim-bible) e o pipeline de produção de ponta a ponta (klik-remotion-method).",
    "custo": "Grátis",
    "custo_detalhe": "Sem licença declarada",
@@ -620,13 +656,15 @@
    },
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "hyperframes-motion-reel",
    "nome": "HyperFrames Motion Reel",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Reels de motion com cara de showreel e sincronizados com a batida (120 BPM / 60 FPS), feitos no HyperFrames.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -665,8 +703,8 @@
   {
    "id": "product-launch-motion",
    "nome": "Product Launch Motion",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Vídeos de lançamento de produto nível Dribbble, feitos em código: uma forma que nunca corta, molas, um cursor guiando cada mudança e efeitos sonoros na batida.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -709,8 +747,8 @@
   {
    "id": "motion-design-skills",
    "nome": "Motion Design Skills",
-   "categoria": "B",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Fundamentos de motion design como skills: ritmo, tipografia, cor, composição, After Effects, Remotion, logos e fundos.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -746,13 +784,15 @@
    "imagens": [
     "assets/img/motion-design-skills-1.jpg"
    ],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "herk-edit-kit",
    "nome": "Herk Edit Kit (Nate Herk)",
-   "categoria": "B",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Edita vídeos, Reels e Shorts com Claude Code ou Codex: 15 skills, cortes guiados pela transcrição, storytelling, 406 cards de motion graphics e templates de HyperFrames.",
    "custo": "Grátis",
    "custo_detalhe": "Licença própria",
@@ -786,13 +826,15 @@
    },
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "remotion-skills",
    "nome": "Remotion Skills (oficial)",
-   "categoria": "B",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Skills oficiais de agente do Remotion. O plugin remotion instalado aqui já cobre a maior parte.",
    "custo": "Grátis",
    "custo_detalhe": "Grátis",
@@ -827,13 +869,15 @@
    },
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "motion-graphics-bb",
    "nome": "Motion Graphics (Barty-Bart)",
-   "categoria": "B",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Skills de motion graphics para Claude Code e Codex, com imagens de apoio.",
    "custo": "Grátis",
    "custo_detalhe": "Licença própria",
@@ -872,13 +916,15 @@
     "assets/img/motion-graphics-skills-1.jpg",
     "assets/img/motion-graphics-skills-2.jpg"
    ],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "motion-dev-animations",
    "nome": "Motion Dev Animations",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Skill para a biblioteca Motion.dev: animações a 120 fps, física de mola, efeitos de rolagem e gestos.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -918,8 +964,8 @@
   {
    "id": "awesome-motion-design",
    "nome": "Awesome Motion Design Agent Skills",
-   "categoria": "B",
-   "tipo": "Catálogo",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Lista curada de skills de motion design (GSAP, Motion, Remotion, Lottie, Rive), boa para descobrir novas.",
    "custo": "Grátis",
    "custo_detalhe": "CC0",
@@ -955,13 +1001,15 @@
    "imagens": [
     "assets/img/awesome-motion-design-agent-skills-1.jpg"
    ],
-   "tags": []
+   "tags": [
+    "catálogo"
+   ]
   },
   {
    "id": "video-making",
    "nome": "video-making",
-   "categoria": "B",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Skill instalada para criar um vídeo novo do zero.",
    "custo": "Grátis",
    "custo_detalhe": "Já disponível",
@@ -984,8 +1032,8 @@
   {
    "id": "humanblender-camera",
    "nome": "humanblender-camera",
-   "categoria": "B",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Movimento de câmera e blocagem no Blender, depois prompt para Seedance.",
    "custo": "Grátis",
    "custo_detalhe": "Já disponível",
@@ -1008,8 +1056,8 @@
   {
    "id": "human-edit",
    "nome": "human-edit",
-   "categoria": "C",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "C",
    "descricao": "Edita vídeo falado em 9:16: decupagem, gancho, cortes de pausa, zoom, inserts, legendas, CTA e áudio.",
    "custo": "Grátis",
    "custo_detalhe": "Já disponível",
@@ -1032,8 +1080,8 @@
   {
    "id": "ffmpeg",
    "nome": "FFmpeg",
-   "categoria": "C",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "C",
    "descricao": "Canivete suíço do vídeo: corta, junta, converte, comprime e exporta. Base de qualquer edição automática.",
    "custo": "Grátis local",
    "custo_detalhe": "LGPL/GPL",
@@ -1078,8 +1126,8 @@
   {
    "id": "whisper",
    "nome": "Whisper (OpenAI)",
-   "categoria": "C",
-   "tipo": "Modelo de IA",
+   "categoria": "modelo",
+   "area": "C",
    "descricao": "Transcreve a fala (inclusive em português) e gera legendas sincronizadas. Roda no seu computador.",
    "custo": "Grátis local",
    "custo_detalhe": "MIT",
@@ -1125,8 +1173,8 @@
   {
    "id": "yt-dlp",
    "nome": "yt-dlp",
-   "categoria": "C",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "C",
    "descricao": "Baixa vídeos e áudios de referência pela linha de comando (só quando o download é permitido).",
    "custo": "Grátis local",
    "custo_detalhe": "Unlicense",
@@ -1166,8 +1214,8 @@
   {
    "id": "cap",
    "nome": "Cap",
-   "categoria": "C",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "C",
    "descricao": "Gravador de tela open source, alternativa ao Loom (US$ 18/mês). Gravações bonitas e fáceis de compartilhar.",
    "custo": "Grátis",
    "custo_detalhe": "Open source; tem plano pago na nuvem",
@@ -1210,8 +1258,8 @@
   {
    "id": "openmontage",
    "nome": "OpenMontage",
-   "categoria": "D",
-   "tipo": "Pipeline",
+   "categoria": "agente",
+   "area": "D",
    "descricao": "Estúdio de vídeo completo dentro do Claude Code: pesquisa, roteiro, imagens, som, montagem e renderização. São 12 pipelines, mais de 100 ferramentas e mais de 700 arquivos de skill. Tem um caminho 100% grátis com acervos abertos.",
    "custo": "Freemium",
    "custo_detalhe": "Código grátis (AGPL-3.0); geradores externos podem cobrar",
@@ -1253,8 +1301,8 @@
   {
    "id": "ltx",
    "nome": "LTX 2.5 (Lightricks)",
-   "categoria": "E",
-   "tipo": "Modelo de IA",
+   "categoria": "modelo",
+   "area": "E",
    "descricao": "Gera vídeo em 4K com som no seu computador e mantém personagem, luz e voz entre cortes. Pesos abertos; roda em placa de vídeo e em Mac.",
    "custo": "Grátis local",
    "custo_detalhe": "Uso livre até US$ 10 milhões de faturamento por ano",
@@ -1294,8 +1342,8 @@
   {
    "id": "longcat-avatar",
    "nome": "LongCat Video Avatar",
-   "categoria": "E",
-   "tipo": "Modelo de IA",
+   "categoria": "modelo",
+   "area": "E",
    "descricao": "Foto + áudio viram um vídeo seu falando, com boca sincronizada, expressão no rosto e movimento do corpo. Dá para testar no site sem instalar.",
    "custo": "Grátis",
    "custo_detalhe": "Teste grátis no site; pesos abertos",
@@ -1337,8 +1385,8 @@
   {
    "id": "open-higgsfield",
    "nome": "Open-Higgsfield-AI",
-   "categoria": "E",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "E",
    "descricao": "Alternativa open source ao Higgsfield (US$ 19/mês): estúdio de imagem e cinema com mais de 20 modelos. O estúdio é grátis; a geração pela API é paga.",
    "custo": "Freemium",
    "custo_detalhe": "Estúdio grátis; geração paga (muapi)",
@@ -1379,8 +1427,8 @@
   {
    "id": "skills-personagem",
    "nome": "Skills de personagem e cena (instaladas)",
-   "categoria": "E",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "E",
    "descricao": "gta-scene-director, wan-scene-director, character-sheet-studio, photoshooting e personagens-com-cara-de-filme: personagens, referências e cenas consistentes para vídeo com IA.",
    "custo": "Grátis",
    "custo_detalhe": "Skills grátis; geradores à parte",
@@ -1403,8 +1451,8 @@
   {
    "id": "voicestudio",
    "nome": "VoiceStudio",
-   "categoria": "F",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "F",
    "descricao": "Alternativa 100% local e open source ao ElevenLabs: clonagem e design de voz, dublagem, ditado, transcrição e audiolivros em 646 idiomas.",
    "custo": "Grátis local",
    "custo_detalhe": "AGPL-3.0",
@@ -1449,8 +1497,8 @@
   {
    "id": "elevenlabs",
    "nome": "ElevenLabs (conector)",
-   "categoria": "F",
-   "tipo": "Conector",
+   "categoria": "conector",
+   "area": "F",
    "descricao": "Voz, clonagem, imagem e vídeo pelo conector já ligado. Gasta créditos: sempre pedir antes.",
    "custo": "Pago",
    "custo_detalhe": "Créditos da conta",
@@ -1473,8 +1521,8 @@
   {
    "id": "openwhispr",
    "nome": "OpenWhispr",
-   "categoria": "F",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "F",
    "descricao": "Ditado por voz que transforma fala em texto com modelos locais (Parakeet/Whisper) ou na nuvem. Alternativa ao Wispr Flow (US$ 15/mês).",
    "custo": "Grátis local",
    "custo_detalhe": "MIT",
@@ -1513,8 +1561,8 @@
   {
    "id": "diretor-de-cinema",
    "nome": "diretor-de-cinema",
-   "categoria": "G",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "G",
    "descricao": "Transforma uma ideia em prompt Seedance com cara de filmado: câmera na mão, luz prática, continuidade.",
    "custo": "Grátis",
    "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
@@ -1537,8 +1585,8 @@
   {
    "id": "diretor-de-animacao",
    "nome": "diretor-de-animacao",
-   "categoria": "G",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "G",
    "descricao": "Prompts de animação para Seedance 2.0/2.5, com catálogo de falhas para corrigir.",
    "custo": "Grátis",
    "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
@@ -1561,8 +1609,8 @@
   {
    "id": "da-historia-aos-clipes",
    "nome": "da-historia-aos-clipes",
-   "categoria": "G",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "G",
    "descricao": "Transforma roteiro ou história em clipes de até 15 s com prompts prontos.",
    "custo": "Grátis",
    "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
@@ -1585,8 +1633,8 @@
   {
    "id": "storyboard-cinematografico",
    "nome": "storyboard-cinematografico",
-   "categoria": "G",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "G",
    "descricao": "Transforma roteiro em storyboard desenhado, com continuidade de personagens e câmera.",
    "custo": "Grátis",
    "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
@@ -1609,8 +1657,8 @@
   {
    "id": "instagram-agent-skill",
    "nome": "instagram-agent-skill",
-   "categoria": "H",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "H",
    "descricao": "Treze skills que tocam uma conta de Instagram: Reels a partir de 26 fórmulas de gancho pontuadas, pesquisa viral, revisor de legenda e humanizador de texto.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -1646,13 +1694,15 @@
    "imagens": [
     "assets/refs/r05-instagram-agent-skill.jpg"
    ],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "metricool",
    "nome": "Metricool (conector)",
-   "categoria": "H",
-   "tipo": "Conector",
+   "categoria": "conector",
+   "area": "H",
    "descricao": "Agenda posts e lê métricas de Instagram, TikTok e YouTube pelo conector já ligado.",
    "custo": "Freemium",
    "custo_detalhe": "Plano da conta Metricool",
@@ -1675,8 +1725,8 @@
   {
    "id": "gravity-blueprint",
    "nome": "gravity-blueprint",
-   "categoria": "H",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "H",
    "descricao": "Painel de inteligência de conteúdo: linhas editoriais, métricas, conteúdos líderes e comentários.",
    "custo": "Grátis",
    "custo_detalhe": "Já disponível",
@@ -1699,8 +1749,8 @@
   {
    "id": "impeccable",
    "nome": "Impeccable",
-   "categoria": "I",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "I",
    "descricao": "Vocabulário de design para o agente: comandos para polir e ousar, revisão com critique e audit, e regras que barram visual genérico de IA antes de publicar.",
    "custo": "Grátis",
    "custo_detalhe": "Apache-2.0",
@@ -1743,8 +1793,8 @@
   {
    "id": "taste-skill",
    "nome": "Taste Skill",
-   "categoria": "I",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "I",
    "descricao": "Dá \"bom gosto\" ao agente: direção de arte, imagens de referência e conferência no navegador, em vez de páginas genéricas de IA.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -1782,13 +1832,15 @@
     "assets/img/taste-skill-1.jpg",
     "assets/img/taste-skill-2.jpg"
    ],
-   "tags": []
+   "tags": [
+    "pacote"
+   ]
   },
   {
    "id": "frontend-design",
    "nome": "frontend-design",
-   "categoria": "I",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "I",
    "descricao": "Direção estética e tipografia para interfaces.",
    "custo": "Grátis",
    "custo_detalhe": "Já disponível",
@@ -1811,8 +1863,8 @@
   {
    "id": "omniroute",
    "nome": "OmniRoute",
-   "categoria": "J",
-   "tipo": "Gateway / proxy",
+   "categoria": "infra",
+   "area": "J",
    "descricao": "Gateway de IA: um endpoint para 375 provedores (mais de 150 grátis) e 1.400+ modelos. Quando a cota acaba, passa para outro modelo sozinho, e a compressão economiza de 15% a 95% dos tokens.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -1854,8 +1906,8 @@
   {
    "id": "claude-mem",
    "nome": "Claude-Mem",
-   "categoria": "J",
-   "tipo": "Plugin",
+   "categoria": "plugin",
+   "area": "J",
    "descricao": "Memória entre sessões: registra o que o agente fez, comprime com IA e devolve o contexto certo na próxima sessão.",
    "custo": "Grátis",
    "custo_detalhe": "Apache-2.0",
@@ -1897,8 +1949,8 @@
   {
    "id": "headroom",
    "nome": "Headroom",
-   "categoria": "J",
-   "tipo": "Gateway / proxy",
+   "categoria": "infra",
+   "area": "J",
    "descricao": "Comprime saídas de ferramentas, logs, arquivos e trechos de RAG antes de chegarem ao modelo: cerca de 20% menos tokens em código e de 60% a 95% em JSON, com as mesmas respostas.",
    "custo": "Grátis",
    "custo_detalhe": "Apache-2.0",
@@ -1940,8 +1992,8 @@
   {
    "id": "task-observer",
    "nome": "Task Observer",
-   "categoria": "J",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "J",
    "descricao": "Meta-skill que observa as sessões e transforma correções e fluxos repetidos em propostas de skill, cada uma com evidência. Nada muda sem a sua aprovação.",
    "custo": "Grátis",
    "custo_detalhe": "CC BY 4.0",
@@ -1978,8 +2030,8 @@
   {
    "id": "skill-creator",
    "nome": "skill-creator",
-   "categoria": "J",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "J",
    "descricao": "Cria, testa e melhora skills.",
    "custo": "Grátis",
    "custo_detalhe": "Já disponível",
@@ -2000,8 +2052,8 @@
   {
    "id": "openseo",
    "nome": "OpenSEO",
-   "categoria": "K",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "K",
    "descricao": "Alternativa open source a Semrush e Ahrefs (US$ 139/mês) para SEO. O vídeo mostra openseo.so; o repositório oficial ainda não foi confirmado.",
    "custo": "Grátis",
    "custo_detalhe": "Open source",
@@ -2028,8 +2080,8 @@
   {
    "id": "appflowy",
    "nome": "AppFlowy",
-   "categoria": "K",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "K",
    "descricao": "Alternativa open source ao Notion (US$ 12/mês): projetos, wikis e times com IA, sem perder o controle dos dados.",
    "custo": "Grátis",
    "custo_detalhe": "AGPL-3.0",
@@ -2072,8 +2124,8 @@
   {
    "id": "openproject",
    "nome": "OpenProject",
-   "categoria": "K",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "K",
    "descricao": "Gestão de projetos open source, alternativa ao Asana (US$ 13/mês) e ao Jira: agile, Gantt, roadmap e apontamento de horas.",
    "custo": "Grátis",
    "custo_detalhe": "GPL-3.0",
@@ -2116,8 +2168,8 @@
   {
    "id": "cal-diy",
    "nome": "Cal.diy",
-   "categoria": "K",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "K",
    "descricao": "Agendamento open source, alternativa ao Calendly (US$ 12/mês). Bom para a agenda da consultoria.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -2160,8 +2212,8 @@
   {
    "id": "chatwoot",
    "nome": "Chatwoot",
-   "categoria": "K",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "K",
    "descricao": "Central de atendimento open source (chat ao vivo, e-mail, vários canais), alternativa ao Intercom (US$ 39/mês) e ao Zendesk.",
    "custo": "Grátis",
    "custo_detalhe": "Licença própria (MIT + enterprise)",
@@ -2204,8 +2256,8 @@
   {
    "id": "replica-skill",
    "nome": "replica-skill (pacote)",
-   "categoria": "L",
-   "tipo": "Skill instalada",
+   "categoria": "skill",
+   "area": "L",
    "descricao": "Onze skills, do mapeamento do app original ao deploy do clone com marca própria: recon, architect, design, build, backend, test, diff, entrepreneur, brand, launch e deploy.",
    "custo": "Grátis",
    "custo_detalhe": "Já disponível",
@@ -2228,8 +2280,8 @@
   {
    "id": "lottie-motion-design-skill",
    "nome": "Lottie Motion Design Skill (LottieFiles)",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Princípios universais de motion design para agentes: tempo, easing, coreografia e os princípios de animação da Disney adaptados para interface. Feita pela LottieFiles.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -2270,8 +2322,8 @@
   {
    "id": "animate-cth9191",
    "nome": "Animate",
-   "categoria": "B",
-   "tipo": "Skill",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Animação procedural em qualquer estilo: vídeos curtos em um único arquivo canvas, com história, visual e storyboard aprovados por etapas. Tem 7 estilos prontos ou um copiado das suas referências, sincroniza com a sua música e gera todos os formatos a partir de uma peça.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -2312,8 +2364,8 @@
   {
    "id": "claude-code-setup",
    "nome": "Claude Code Setup (plugin oficial)",
-   "categoria": "J",
-   "tipo": "Plugin",
+   "categoria": "plugin",
+   "area": "J",
    "descricao": "Plugin oficial da Anthropic que analisa o projeto e recomenda as automações certas para o Claude Code: hooks, skills, servidores MCP, subagentes e comandos. Só recomenda; não altera arquivos.",
    "custo": "Grátis",
    "custo_detalhe": "Plugin oficial (Apache-2.0)",
@@ -2354,8 +2406,8 @@
   {
    "id": "pixel-agents",
    "nome": "Pixel Agents",
-   "categoria": "J",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "J",
    "descricao": "Escritório virtual em pixel art: cada terminal do Claude Code vira um personagem que anda, senta à mesa e mostra o que está fazendo (digitando, lendo, esperando você). Sub-agentes e times aparecem como personagens separados. Roda no VS Code ou no navegador. Alternativa pública ao \"Escritório dos Agentes\" do R1.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",
@@ -2398,8 +2450,8 @@
   {
    "id": "freellmapi",
    "nome": "FreeLLMAPI",
-   "categoria": "J",
-   "tipo": "Gateway / proxy",
+   "categoria": "infra",
+   "area": "J",
    "descricao": "Junta 87 provedores e 1.313 modelos grátis atrás de um único endereço /v1, com roteamento inteligente, troca automática quando um cai e chaves criptografadas. O autor indica uso pessoal e experimental. Alternativa ao OmniRoute.",
    "custo": "Grátis",
    "custo_detalhe": "MIT; só para uso pessoal/experimental",
@@ -2443,8 +2495,8 @@
   {
    "id": "agent-reach",
    "nome": "Agent Reach",
-   "categoria": "M",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "M",
    "descricao": "Dá ao agente acesso à internet: lê e pesquisa Reddit, YouTube, X (Twitter), GitHub e outros com uma única linha de comando, sem pagar API. Bom para pesquisar o que está em alta no nicho antes de roteirizar.",
    "custo": "Grátis",
    "custo_detalhe": "MIT; sem taxa de API",
@@ -2488,8 +2540,8 @@
   {
    "id": "skillspector",
    "nome": "SkillSpector (NVIDIA)",
-   "categoria": "M",
-   "tipo": "Aplicativo",
+   "categoria": "aplicativo",
+   "area": "M",
    "descricao": "Scanner de segurança da NVIDIA para skills de agentes: encontra vulnerabilidades, código malicioso, prompt injection, vazamento de dados e riscos de dependência em skills do Claude Code, Codex e MCP antes de você instalar.",
    "custo": "Grátis",
    "custo_detalhe": "Apache-2.0",
@@ -2537,8 +2589,8 @@
   {
    "id": "lemo-opuscar",
    "nome": "Lemo Opuscar",
-   "categoria": "B",
-   "tipo": "Pacote de skills",
+   "categoria": "skill",
+   "area": "B",
    "descricao": "Caixa de estilos de filme feitos em código para o Claude Code: 99 estilos prontos (aquarela, cinema, colagem…) e a opção de criar o seu. Cada estilo é um prompt de estilo + um filme demo feito só com código, sem modelo de vídeo.",
    "custo": "Grátis",
    "custo_detalhe": "Licença própria",
@@ -2576,14 +2628,15 @@
     "assets/img/lemo-opuscar-2.jpg"
    ],
    "tags": [
-    "estilos de vídeo"
+    "estilos de vídeo",
+    "pacote"
    ]
   },
   {
    "id": "ponytail",
    "nome": "Ponytail",
-   "categoria": "J",
-   "tipo": "Plugin",
+   "categoria": "plugin",
+   "area": "J",
    "descricao": "Faz o agente pensar como o \"sênior mais preguiçoso da sala\": escreve só o código necessário e evita complicar. No vídeo, o gasto de tokens caiu cerca de 52% numa sequência de tarefas.",
    "custo": "Grátis",
    "custo_detalhe": "MIT",

@@ -20,6 +20,7 @@ def validate(d):
     idset, fontes, wfs = set(ids), {f["id"] for f in d["fontes"]}, {w["id"] for w in d["workflows"]}
     for t in d["ferramentas"]:
         assert t["categoria"] in d["categorias"], f"{t['id']}: categoria {t['categoria']} não existe"
+        assert t["area"] in d["areas"], f"{t['id']}: área {t['area']} não existe"
         for f in t["fontes"]:
             assert f in fontes or f == "Já tinha", f"{t['id']}: fonte {f} não existe"
         for w in t["workflows"]:
@@ -59,14 +60,14 @@ def readme(d):
         if not items:
             continue
         items.sort(key=lambda t: -((t.get("github") or {}).get("stars") or 0))
-        L.append(f"## {k}. {c['nome']}\n")
+        L.append(f"## {c['nome']}\n")
         L.append(f"{c['desc']}\n")
-        L.append("| Ferramenta | Tipo | Custo | ★ | Atualizado | Status | Descrição |")
+        L.append("| Ferramenta | Área de uso | Custo | ★ | Atualizado | Status | Descrição |")
         L.append("| --- | --- | --- | --- | --- | --- | --- |")
         for t in items:
             g = t.get("github") or {}
             name = f"[{t['nome']}]({g['url']})" if g.get("url") else (f"[{t['nome']}]({t['site']})" if t.get("site") else t["nome"])
-            L.append(f"| {name} | {t['tipo']} | {t['custo']} | {fmt_stars(g.get('stars'))} | {g.get('updated') or '—'} | {t['status']} | {t['descricao']} |")
+            L.append(f"| {name} | {d['areas'][t['area']]['nome']} | {t['custo']} | {fmt_stars(g.get('stars'))} | {g.get('updated') or '—'} | {t['status']} | {t['descricao']} |")
         L.append("")
     L.append("## Fontes analisadas\n")
     L.append("| ID | Data | Autor | Link | O que trouxe |")

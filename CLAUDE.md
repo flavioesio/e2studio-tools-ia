@@ -6,7 +6,7 @@ Responda sempre em português.
 - **Fonte única:** `data/catalog.json`. Nunca edite `docs/index.html` nem `README.md` à mão: eles são gerados.
 - **Gerar:** `python scripts/build.py` (valida os dados e regera o site e o README).
 - **Estrelas:** `python scripts/update_github_stats.py` (a Action `update-stats` roda toda segunda).
-- **Ficha a partir de um repo:** `python scripts/add_repo.py dono/repo --cat B --tipo Skill --fonte R15 --write`.
+- **Ficha a partir de um repo:** `python scripts/add_repo.py dono/repo --cat skill --area B --fonte R16 --write`.
 
 ## Regras de escolha
 1. Grátis e local primeiro; pago só com o custo escrito.
@@ -30,7 +30,7 @@ Responda sempre em português.
 3. Registre a fonte em `fontes` (id, data, autor, perfil, url, plataforma, engajamento, resumo, imagem).
 4. Para cada ferramenta: se já existe, acrescente o ID da fonte em `fontes` e atualize os dados; se é nova, crie a ficha (esquema abaixo).
 5. **Reestruture o cenário:** releia os workflows. Se a ferramenta nova for melhor numa etapa (mais grátis, mais estrelas,
-   mais ativa, já instalada), troque-a no workflow e mencione a antiga nos passos como alternativa. Crie categoria ou workflow
+   mais ativa, já instalada), troque-a no workflow e mencione a antiga nos passos como alternativa. Crie área de uso ou workflow
    novo se nenhum servir. Atualize `status` de ferramentas que mudaram.
 6. Rode `scripts/build.py`, confira o site, faça o commit (`Adiciona RNN: <resumo>`) e o push.
 7. Responda em poucas linhas: o que entrou, o que mudou nos workflows, o que ficou "Só no vídeo".
@@ -39,10 +39,17 @@ Responda sempre em português.
 Leia o catálogo e devolva o portfólio: objetivo, entregável, workflow base (W1–W6) e adaptações, ferramentas por etapa
 (com estrelas, custo e status), alternativas descartadas, o que instalar/aprovar, custo estimado e o primeiro passo com prompt pronto.
 
+## Categorias (o que a ferramenta É) — fixas
+skill · plugin · conector (MCP) · agente / pipeline · modelo de IA · motor / biblioteca · aplicativo · infraestrutura.
+Pacotes de skills e catálogos de skills ficam em `skill` (com a tag `pacote` ou `catálogo`). "Instalado" é status, não categoria.
+A **área de uso** (`areas`, A–M: vídeo, voz, Instagram, design…) diz para que serve e é só filtro secundário. Crie área nova se nenhuma servir; categoria nova só com o usuário.
+
 ## Esquema de uma ficha (`ferramentas[]`)
 ```json
 {
- "id": "slug-unico", "nome": "Nome", "categoria": "A-L", "tipo": "Skill | Pacote de skills | Motor / biblioteca | Pipeline | Modelo de IA | Aplicativo | Gateway / proxy | Plugin | Conector | Catálogo | Skill instalada",
+ "id": "slug-unico", "nome": "Nome",
+ "categoria": "skill | plugin | conector | agente | modelo | motor | aplicativo | infra",
+ "area": "A–M (área de uso, ver `areas`)",
  "descricao": "1–2 frases em português, do que faz e para quê",
  "custo": "Grátis | Grátis local | Freemium | Pago | Desconhecido", "custo_detalhe": "licença ou preço",
  "onde_roda": "Claude Code | Claude | PC | Navegador | Conector…", "status": "Instalado | Conectado | Novo | Avaliar | Referência | Descartado",

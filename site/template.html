@@ -41,10 +41,10 @@ main{max-width:1400px;margin:0 auto;padding:20px 24px 80px}
 select.search{appearance:none;cursor:pointer}
 .reset{background:none;border:none;color:var(--muted);cursor:pointer;font:inherit;font-size:13px;text-align:left;padding:0}
 .reset:hover{color:var(--gold2)}
-.cathead{display:flex;align-items:baseline;gap:10px;margin:22px 0 10px}
+.cathead{display:flex;align-items:center;gap:10px;margin:26px 0 4px}
 .cathead h2{font-size:17px;margin:0;font-weight:650}
 .cathead .k{color:var(--gold);font:700 13px Georgia,serif;border:1px solid var(--gold);border-radius:6px;padding:1px 7px}
-.cathead p{margin:0;color:var(--muted);font-size:13px}
+.catdesc{margin:0 0 12px;color:var(--muted);font-size:13.5px;max-width:860px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
 .card:hover{border-color:var(--gold);transform:translateY(-2px)}
@@ -143,11 +143,11 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:30px}
             <option value="upd">Atualizado recentemente</option>
             <option value="nome">Nome (A–Z)</option>
           </select></div>
+        <div class="fgroup"><h4>Categoria</h4><div class="chips" id="f-cat"></div></div>
         <div class="fgroup"><h4>Custo</h4><div class="chips" id="f-custo"></div></div>
         <div class="fgroup"><h4>Status</h4><div class="chips" id="f-status"></div></div>
         <div class="fgroup"><h4>Workflow</h4><div class="chips" id="f-wf"></div></div>
-        <div class="fgroup"><h4>Tipo</h4><div class="chips" id="f-tipo"></div></div>
-        <div class="fgroup"><h4>Categoria</h4><div class="chips" id="f-cat"></div></div>
+        <div class="fgroup"><h4>Área de uso</h4><div class="chips" id="f-area"></div></div>
         <button class="reset" id="reset">Limpar filtros</button></div></details>
       </aside>
       <div id="list"></div>
@@ -182,7 +182,7 @@ const fmtD = d=> d? d.split('-').reverse().join('/') : '—';
 const custoCls = c=> /^Grátis/.test(c)?'free': c==='Pago'?'paid':'mix';
 const custoGrp = c=> /^Grátis/.test(c)?'Grátis': c==='Pago'?'Pago':'Misto / desconhecido';
 const statusGrp = s=> /^Instalado/.test(s)||s==='Conectado'?'Já tenho': s;
-const state = {q:'',custo:new Set(),status:new Set(),wf:new Set(),tipo:new Set(),cat:new Set(),sort:'cat'};
+const state = {q:'',custo:new Set(),status:new Set(),wf:new Set(),area:new Set(),cat:new Set(),sort:'cat'};
 
 $('#sub').textContent = `Tempo de Reprogramar · ${T.length} ferramentas · ${D.workflows.length} workflows · atualizado em ${fmtD(D.atualizado)}`;
 $('#foot').innerHTML = `Dados em <code>data/catalog.json</code> · estrelas conferidas em ${fmtD(D.atualizado)} · gerado por <code>scripts/build.py</code>`;
@@ -196,26 +196,27 @@ function stats(){
 }
 function chips(el,key,values,label=x=>x){
   const counts={}; values.forEach(v=>counts[v]=(counts[v]||0)+1);
-  const keys=Object.keys(counts).sort((a,b)=>key==='cat'||key==='wf'?a.localeCompare(b):counts[b]-counts[a]);
+  const order=key==='cat'?Object.keys(D.categorias):key==='area'?Object.keys(D.areas):null;
+  const keys=Object.keys(counts).sort((a,b)=>order?order.indexOf(a)-order.indexOf(b):key==='wf'?a.localeCompare(b):counts[b]-counts[a]);
   $(el).innerHTML=keys.map(k=>`<span class="chip" data-k="${key}" data-v="${esc(k)}">${esc(label(k))}<small>${counts[k]}</small></span>`).join('');
 }
 function buildFilters(){
   chips('#f-custo','custo',T.map(t=>custoGrp(t.custo)));
   chips('#f-status','status',T.map(t=>statusGrp(t.status)));
   chips('#f-wf','wf',T.flatMap(t=>t.workflows),k=>`${k} · ${WF[k].nome.split(' ').slice(0,3).join(' ')}`);
-  chips('#f-tipo','tipo',T.map(t=>t.tipo));
-  chips('#f-cat','cat',T.map(t=>t.categoria),k=>`${k} · ${D.categorias[k].nome}`);
+  chips('#f-cat','cat',T.map(t=>t.categoria),k=>D.categorias[k].nome);
+  chips('#f-area','area',T.map(t=>t.area),k=>D.areas[k].nome);
   document.querySelectorAll('.side .chip').forEach(c=>c.onclick=()=>{
     const s=state[c.dataset.k]; s.has(c.dataset.v)?s.delete(c.dataset.v):s.add(c.dataset.v); c.classList.toggle('on'); render();
   });
 }
 function match(t){
   const q=state.q.trim().toLowerCase();
-  if(q){const hay=[t.nome,t.descricao,t.tipo,t.tags.join(' '),t.github?.repo,t.criador?.nome,...t.fontes.map(f=>FT[f]?.autor||'')].join(' ').toLowerCase(); if(!q.split(/\s+/).every(w=>hay.includes(w))) return false;}
+  if(q){const hay=[t.nome,t.descricao,D.categorias[t.categoria].nome,D.areas[t.area].nome,t.tags.join(' '),t.github?.repo,t.criador?.nome,...t.fontes.map(f=>FT[f]?.autor||'')].join(' ').toLowerCase(); if(!q.split(/\s+/).every(w=>hay.includes(w))) return false;}
   if(state.custo.size && !state.custo.has(custoGrp(t.custo))) return false;
   if(state.status.size && !state.status.has(statusGrp(t.status))) return false;
   if(state.wf.size && !t.workflows.some(w=>state.wf.has(w))) return false;
-  if(state.tipo.size && !state.tipo.has(t.tipo)) return false;
+  if(state.area.size && !state.area.has(t.area)) return false;
   if(state.cat.size && !state.cat.has(t.categoria)) return false;
   return true;
 }
@@ -224,7 +225,7 @@ function card(t){
   return `<div class="card" data-id="${t.id}">
     <div class="thumb"><span class="ph">${esc(t.nome[0])}</span>${img?`<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()" style="position:relative">`:''}${st!=null?`<span class="stars">★ ${fmtN(st)}</span>`:''}</div>
     <div class="cbody"><h3>${esc(t.nome)}</h3><p>${esc(t.descricao)}</p>
-    <div class="badges"><span class="b ${custoCls(t.custo)}">${esc(t.custo)}</span>${statusGrp(t.status)==='Já tenho'?'<span class="b inst">Já tenho</span>':`<span class="b">${esc(t.status)}</span>`}<span class="b">${esc(t.tipo)}</span>${t.workflows.map(w=>`<span class="b wfb">${w}</span>`).join('')}${/Só no vídeo/.test(t.confianca)?'<span class="b mix">Só no vídeo</span>':''}</div></div></div>`;
+    <div class="badges"><span class="b ${custoCls(t.custo)}">${esc(t.custo)}</span>${statusGrp(t.status)==='Já tenho'?'<span class="b inst">Já tenho</span>':`<span class="b">${esc(t.status)}</span>`}<span class="b">${esc(D.areas[t.area].nome)}</span>${t.workflows.map(w=>`<span class="b wfb">${w}</span>`).join('')}${/Só no vídeo/.test(t.confianca)?'<span class="b mix">Só no vídeo</span>':''}</div></div></div>`;
 }
 function render(){
   const list=T.filter(match);
@@ -234,7 +235,7 @@ function render(){
     for(const k of Object.keys(D.categorias)){
       const items=list.filter(t=>t.categoria===k); if(!items.length) continue;
       items.sort((a,b)=>(b.github?.stars||0)-(a.github?.stars||0));
-      html+=`<div class="cathead"><span class="k">${k}</span><h2>${esc(D.categorias[k].nome)}</h2><p>${esc(D.categorias[k].desc)} · ${items.length}</p></div><div class="grid">${items.map(card).join('')}</div>`;
+      html+=`<div class="cathead"><h2>${esc(D.categorias[k].nome)}</h2><span class="b gold">${items.length}</span></div><p class="catdesc">${esc(D.categorias[k].desc)}</p><div class="grid">${items.map(card).join('')}</div>`;
     }
   } else {
     const s=[...list]; if(state.sort==='stars') s.sort((a,b)=>(b.github?.stars??-1)-(a.github?.stars??-1));
@@ -250,14 +251,14 @@ function open(id){
   const t=byId[id]; if(!t) return; const g=t.github;
   const kv=[];
   if(g){kv.push(['Estrelas',g.stars!=null?'★ '+g.stars.toLocaleString('pt-BR'):'—'],['Forks',g.forks!=null?g.forks.toLocaleString('pt-BR'):'—'],['Licença',g.license||'—'],['Última atualização',fmtD(g.updated)],['Criado em',fmtD(g.created)],['Dono',`${g.owner} (${g.owner_type==='Organization'?'organização':'pessoa'})`]);}
-  kv.push(['Custo',t.custo],['Detalhe do custo',t.custo_detalhe],['Onde roda',t.onde_roda],['Status',t.status],['Confiança',t.confianca],['Categoria',`${t.categoria} · ${D.categorias[t.categoria].nome}`]);
+  kv.push(['Categoria',D.categorias[t.categoria].nome],['Área de uso',D.areas[t.area].nome],['Custo',t.custo],['Detalhe do custo',t.custo_detalhe],['Onde roda',t.onde_roda],['Status',t.status],['Confiança',t.confianca]);
   const links=[];
   if(g) links.push(`<a href="${g.url}" target="_blank" rel="noopener">Repositório oficial: ${esc(g.repo)}</a>`);
   if(t.site && (!g || t.site!==g.url)) links.push(`<a href="${esc(t.site)}" target="_blank" rel="noopener">Site: ${esc(t.site.replace(/^https?:\/\//,''))}</a>`);
   if(t.criador) links.push(`<a href="${esc(t.criador.url)}" target="_blank" rel="noopener">Criador original: ${esc(t.criador.nome)}</a>`);
   $('#drawer').innerHTML=`
    <div class="dhead"><button class="close" id="x">×</button>
-     <span class="b gold">${esc(t.tipo)}</span> <span class="b ${custoCls(t.custo)}">${esc(t.custo)}</span> ${g?.stars!=null?`<span class="b gold">★ ${fmtN(g.stars)}</span>`:''}
+     <span class="b gold">${esc(D.categorias[t.categoria].nome)}</span> <span class="b ${custoCls(t.custo)}">${esc(t.custo)}</span> ${g?.stars!=null?`<span class="b gold">★ ${fmtN(g.stars)}</span>`:''}
      <h2>${esc(t.nome)}</h2><div class="muted" style="font-size:14px">${esc(t.descricao)}</div></div>
    ${t.imagens.length?`<div class="dsec"><h4>Imagens de referência</h4><div class="gallery">${t.imagens.map(i=>`<img src="${esc(i)}" alt="${esc(t.nome)}" loading="lazy" onerror="this.remove()">`).join('')}</div></div>`:''}
    <div class="dsec"><h4>Confiabilidade e detalhes</h4><div class="kv">${kv.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div></div>
@@ -302,6 +303,10 @@ function renderFontes(){
 }
 function renderComo(){
   $('#como').innerHTML=`
+  <h3>As 8 categorias</h3>
+  <p>Toda ferramenta fica em uma categoria, que diz o que ela <b>é</b>. A "área de uso" (vídeo, voz, Instagram, design…) diz para que ela serve e aparece como filtro.</p>
+  <table>${Object.values(D.categorias).map(c=>`<tr><td style="white-space:nowrap"><b>${esc(c.nome)}</b></td><td>${esc(c.desc)}</td></tr>`).join('')}</table>
+  <p class="muted">Skill × Plugin: a skill é uma receita só; o plugin é uma caixa que pode trazer várias receitas e mais ferramentas. Skill × Motor: a skill ensina o Claude a animar bem; o motor é onde a animação acontece.</p>
   <h3>Adicionar uma URL nova</h3>
   <p>No Claude, cole o link (reel, vídeo, post ou repositório do GitHub) e escreva <b>"adiciona ao manual"</b>. O Claude:</p>
   <ol><li>abre o link e identifica cada ferramenta (legenda, quadros do vídeo, README);</li>
@@ -330,7 +335,7 @@ function show(v){
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 $('#q').oninput=e=>{state.q=e.target.value;render()};
 $('#sort').onchange=e=>{state.sort=e.target.value;render()};
-$('#reset').onclick=()=>{['custo','status','wf','tipo','cat'].forEach(k=>state[k].clear());state.q='';$('#q').value='';document.querySelectorAll('.side .chip.on').forEach(c=>c.classList.remove('on'));render()};
+$('#reset').onclick=()=>{['custo','status','wf','area','cat'].forEach(k=>state[k].clear());state.q='';$('#q').value='';document.querySelectorAll('.side .chip.on').forEach(c=>c.classList.remove('on'));render()};
 if(innerWidth<901) $('#fbox').removeAttribute('open');
 stats();buildFilters();render();renderWfs();renderFontes();renderComo();
 </script>

@@ -6,7 +6,7 @@ para docs/assets/img/ e imprime a ficha em JSON para revisar e colar em
 data/catalog.json (ou use --write para inserir direto).
 
 Uso:
-  python scripts/add_repo.py dono/repo --cat B --tipo Skill --fonte R15 [--write]
+  python scripts/add_repo.py dono/repo --cat skill --area B --fonte R16 [--write]
 """
 import argparse
 import io
@@ -84,8 +84,8 @@ def save_images(full, urls, limit=2):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("repo")
-    ap.add_argument("--cat", default="B")
-    ap.add_argument("--tipo", default="Skill")
+    ap.add_argument("--cat", default="skill", help="skill | plugin | conector | agente | modelo | motor | aplicativo | infra")
+    ap.add_argument("--area", default="B", help="área de uso: chave em data/catalog.json -> areas (A–M)")
     ap.add_argument("--fonte", default="")
     ap.add_argument("--write", action="store_true")
     a = ap.parse_args()
@@ -97,7 +97,7 @@ def main():
         "id": full.split("/")[1].lower(),
         "nome": full.split("/")[1],
         "categoria": a.cat,
-        "tipo": a.tipo,
+        "area": a.area,
         "descricao": f"REVISAR: {r.get('description') or ''}",
         "custo": "Grátis",
         "custo_detalhe": lic or "Licença não declarada",

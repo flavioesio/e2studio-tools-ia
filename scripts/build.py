@@ -29,8 +29,16 @@ def validate(d):
             if not img.startswith("http"):
                 assert (ROOT / "docs" / img).exists(), f"{t['id']}: imagem {img} não encontrada"
     for w in d["workflows"]:
+        assert w["grupo"] in d["grupos"], f"{w['id']}: grupo {w['grupo']} não existe"
         for f in w["ferramentas"]:
             assert f in idset, f"{w['id']}: ferramenta {f} não existe"
+        for e in w["etapas"]:
+            for f in ([e["principal"]] if e["principal"] else []) + e["alternativas"]:
+                assert f in idset, f"{w['id']}/{e['id']}: ferramenta {f} não existe"
+        for q in w["perguntas"]:
+            for o in q.get("opcoes", []):
+                for et, f in (o.get("escolhe") or {}).items():
+                    assert f is None or f in idset, f"{w['id']}/{q['id']}: ferramenta {f} não existe"
 
 
 def fmt_stars(n):
@@ -47,14 +55,27 @@ def readme(d):
              f"{len(d['fontes'])} URLs analisadas** · atualizado em {d['atualizado']}.\n")
     L.append("**Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.\n")
     L.append("**Atualizar:** cole uma URL no Claude e escreva \"adiciona ao manual\". Veja `CLAUDE.md`.\n")
-    L.append("## Workflows\n")
-    L.append("| ID | Workflow | Para quê | Custo | Ferramentas |")
-    L.append("| --- | --- | --- | --- | --- |")
+    L.append("## Começar um projeto (um comando)\n")
+    L.append("```bash\npython scripts/novo_projeto.py            # pergunta o objetivo\npython scripts/novo_projeto.py --workflow W2\n```")
+    L.append("No Claude Code, aberto nesta pasta: `/novo-projeto` (ou `/novo-projeto W2`).\n")
+    L.append("## Workflows por objetivo\n")
     byid = {t["id"]: t for t in d["ferramentas"]}
-    for w in d["workflows"]:
-        tools = ", ".join(byid[i]["nome"] for i in w["ferramentas"])
-        L.append(f"| {w['id']} | {w['nome']} | {w['para']} | {w['custo']} | {tools} |")
-    L.append("")
+    for gk, g in d["grupos"].items():
+        ws = [w for w in d["workflows"] if w["grupo"] == gk]
+        if not ws:
+            continue
+        L.append(f"### {g['nome']}\n")
+        for w in ws:
+            rec = " ★ recomendado" if w.get("recomendado") else ""
+            L.append(f"**{w['id']} — {w['nome']}**{rec} · {w['custo']} · setup {w['setup']}  ")
+            L.append(f"{w['resultado']}\n")
+            L.append("| Etapa | Recomendado | Alternativas |")
+            L.append("| --- | --- | --- |")
+            for e in w["etapas"]:
+                pri = byid[e["principal"]]["nome"] if e["principal"] else ("opcional" if e["alternativas"] else e["nota"])
+                alts = ", ".join(byid[x]["nome"] for x in e["alternativas"] if x != e["principal"])
+                L.append(f"| {e['etapa']} | {pri} | {alts or '—'} |")
+            L.append(f"\nComeçar: `python scripts/novo_projeto.py --workflow {w['id']}`\n")
     for k, c in d["categorias"].items():
         items = [t for t in d["ferramentas"] if t["categoria"] == k]
         if not items:

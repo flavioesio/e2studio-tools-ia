@@ -1,21 +1,130 @@
 # Manual de Ferramentas & Workflows — Tempo de Reprogramar
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **66 ferramentas · 6 workflows · 14 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **66 ferramentas · 7 workflows · 14 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
 **Atualizar:** cole uma URL no Claude e escreva "adiciona ao manual". Veja `CLAUDE.md`.
 
-## Workflows
+## Começar um projeto (um comando)
 
-| ID | Workflow | Para quê | Custo | Ferramentas |
-| --- | --- | --- | --- | --- |
-| W1 | Edição automática de vídeo gravado | Reels e Shorts a partir de uma gravação bruta | Grátis | human-edit, FFmpeg, Whisper (OpenAI), yt-dlp, Remotion, HyperFrames (HeyGen), Herk Edit Kit (Nate Herk), SkillSpector (NVIDIA) |
-| W2 | Vídeo animado sem aparecer | Explicativos, listas, frases e motion graphics para o canal | Grátis | HyperFrames (HeyGen), Remotion, bang-motion, Lemo Opuscar, Motion Graphics Skills, claude-drawing-skill, Impeccable, Taste Skill, Whisper (OpenAI), VoiceStudio, SkillSpector (NVIDIA) |
-| W3 | Vídeo completo com avatar e voz | Aulas e vídeos longos sem câmera | Grátis local (exige GPU) | OpenMontage, LongCat Video Avatar, LTX 2.5 (Lightricks), VoiceStudio, ElevenLabs (conector), FFmpeg, SkillSpector (NVIDIA) |
-| W4 | Cena cinematográfica com IA | Aberturas, trailers e trechos com cara de filme | Pago (gerador de vídeo) ou local com LTX | storyboard-cinematografico, da-historia-aos-clipes, diretor-de-cinema, diretor-de-animacao, Skills de personagem e cena (instaladas), LTX 2.5 (Lightricks), Open-Higgsfield-AI, FFmpeg |
-| W5 | Instagram no piloto automático com aprovação | Planejar, produzir, agendar e aprender com as métricas | Grátis + conta Metricool | instagram-agent-skill, Agent Reach, Metricool (conector), gravity-blueprint, HyperFrames (HeyGen), SkillSpector (NVIDIA) |
-| W6 | Produto digital (app, site, SaaS) | App do canal, consultoria e clones | Grátis até o deploy | replica-skill (pacote), Claude Code Setup (plugin oficial), Impeccable, Taste Skill, Cal.diy, Chatwoot, OpenProject, AppFlowy, OmniRoute, Headroom, Claude-Mem, Product Launch Motion, Ponytail, FreeLLMAPI, SkillSpector (NVIDIA) |
+```bash
+python scripts/novo_projeto.py            # pergunta o objetivo
+python scripts/novo_projeto.py --workflow W2
+```
+No Claude Code, aberto nesta pasta: `/novo-projeto` (ou `/novo-projeto W2`).
+
+## Workflows por objetivo
+
+### Vídeos para redes sociais
+
+**W2 — Reels e Shorts animados, sem aparecer** ★ recomendado · Grátis · setup 1 tarde  
+Vídeo curto pronto (9:16 e/ou 16:9) com texto animado, visual da marca, legenda e narração opcional.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Roteiro | O próprio Claude escreve a partir do tema. | — |
+| Motor de vídeo | HyperFrames (HeyGen) | Remotion |
+| Estilo e animação | Lemo Opuscar | bang-motion, Motion Graphics Skills, claude-drawing-skill, Animate, Lottie Motion Design Skill (LottieFiles) |
+| Qualidade visual | Impeccable | Taste Skill |
+| Narração (opcional) | opcional | VoiceStudio, ElevenLabs (conector) |
+| Legendas | Whisper (OpenAI) | — |
+| Exportar e converter | FFmpeg | — |
+
+Começar: `python scripts/novo_projeto.py --workflow W2`
+
+**W1 — Reels editados a partir de gravação** · Grátis · setup 1 tarde  
+Vídeo editado em 9:16 com o seu estilo salvo como skill para os próximos.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Edição guiada | Herk Edit Kit (Nate Herk) | human-edit, Claude Remotion Skill |
+| Motor de vídeo | HyperFrames (HeyGen) | Remotion |
+| Legendas | Whisper (OpenAI) | — |
+| Baixar referências | yt-dlp | — |
+| Cortar e exportar | FFmpeg | — |
+
+Começar: `python scripts/novo_projeto.py --workflow W1`
+
+**W4 — Cena cinematográfica e trailer com IA** · Grátis local com GPU, ou gerador pago · setup Imediato (app) / 1 dia (local)  
+Clipes de até 15 s gerados por IA e montados num vídeo curto.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Storyboard | storyboard-cinematografico | — |
+| Prompts de cena | diretor-de-cinema | diretor-de-animacao, da-historia-aos-clipes |
+| Personagem fixo | Skills de personagem e cena (instaladas) | — |
+| Geração de vídeo | LTX 2.5 (Lightricks) | Open-Higgsfield-AI |
+| Montagem | FFmpeg | Remotion |
+
+Começar: `python scripts/novo_projeto.py --workflow W4`
+
+### Vídeo longo e aulas
+
+**W3 — Vídeo longo ou aula com avatar e voz** ★ recomendado · Grátis local (com GPU) ou grátis no navegador · setup 1 a 2 dias  
+Vídeo de vários minutos com narração na sua voz, avatar nas partes-chave e cenas de apoio.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Produção completa | OpenMontage | — |
+| Avatar falante | LongCat Video Avatar | LTX 2.5 (Lightricks) |
+| Voz | VoiceStudio | ElevenLabs (conector) |
+| Legendas | Whisper (OpenAI) | — |
+| Montagem final | FFmpeg | — |
+
+Começar: `python scripts/novo_projeto.py --workflow W3`
+
+### Imagens e posts
+
+**W7 — Carrosséis, thumbnails e posts** ★ recomendado · Grátis · setup 1 hora  
+Imagens PNG prontas (carrossel 1080×1350, story 1080×1920, thumbnail 1280×720).
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Layout e render | Remotion | HyperFrames (HeyGen) |
+| Qualidade visual | Impeccable | Taste Skill |
+| Ilustração em código (opcional) | opcional | claude-drawing-skill, huashu-art-motion |
+| Fotos e personagens com IA (opcional) | opcional | Skills de personagem e cena (instaladas) |
+
+Começar: `python scripts/novo_projeto.py --workflow W7`
+
+### Sites e apps
+
+**W6 — Site, landing page ou app** ★ recomendado · Grátis até o deploy · setup Por projeto  
+Projeto no ar com design próprio, agenda/atendimento open source e vídeo de lançamento.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Configurar o Claude Code | Claude Code Setup (plugin oficial) | — |
+| Planejar e construir | replica-skill (pacote) | — |
+| Design | Impeccable | Taste Skill, frontend-design |
+| Economia de tokens | Ponytail | Headroom, Claude-Mem |
+| Serviços prontos (opcional) | opcional | Cal.diy, Chatwoot, OpenProject, AppFlowy |
+| Vídeo de lançamento (opcional) | opcional | Product Launch Motion |
+| Modelos grátis de reserva (opcional) | opcional | OmniRoute, FreeLLMAPI |
+
+Começar: `python scripts/novo_projeto.py --workflow W6`
+
+### Gestão de redes sociais
+
+**W5 — Instagram no piloto automático, com aprovação** ★ recomendado · Grátis + plano Metricool · setup 1 tarde  
+7 posts por semana planejados com base em tendências e nas suas métricas, agendados no Metricool.
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Pesquisa de tendências | Agent Reach | — |
+| Estratégia e roteiros | instagram-agent-skill | — |
+| Produção | HyperFrames (HeyGen) | Remotion |
+| Agendar e medir | Metricool (conector) | — |
+| Painel de inteligência | opcional | gravity-blueprint |
+
+Começar: `python scripts/novo_projeto.py --workflow W5`
 
 ## Skill
 

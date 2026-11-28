@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-11-28",
- "versao": 2,
+ "versao": 3,
  "categorias": {
   "skill": {
    "nome": "Skill",
@@ -89,6 +89,28 @@
    "desc": "Pesquisar na internet e checar skills antes de instalar."
   }
  },
+ "grupos": {
+  "video-redes": {
+   "nome": "Vídeos para redes sociais",
+   "desc": "Reels, Shorts e TikTok: animado, editado ou cinematográfico."
+  },
+  "video-longo": {
+   "nome": "Vídeo longo e aulas",
+   "desc": "YouTube, aulas e explicativos longos sem aparecer na câmera."
+  },
+  "imagens": {
+   "nome": "Imagens e posts",
+   "desc": "Carrosséis, thumbnails, capas e ilustrações."
+  },
+  "sites": {
+   "nome": "Sites e apps",
+   "desc": "Landing pages, sites, apps e clones."
+  },
+  "gestao": {
+   "nome": "Gestão de redes sociais",
+   "desc": "Planejar, produzir, agendar e aprender com as métricas."
+  }
+ },
  "ferramentas": [
   {
    "id": "remotion",
@@ -108,8 +130,11 @@
     "R13"
    ],
    "workflows": [
+    "W2",
     "W1",
-    "W2"
+    "W4",
+    "W7",
+    "W5"
    ],
    "github": {
     "repo": "remotion-dev/remotion",
@@ -130,11 +155,25 @@
     "nome": "remotion-dev",
     "url": "https://github.com/remotion-dev"
    },
-   "instalar": "npx create-video@latest",
+   "instalar": "npx -y skills add remotion-dev/skills",
    "imagens": [
     "https://remotion.media/homepage/readme-hero-light-f7ec8ed9562c.webp"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y skills add remotion-dev/skills"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/remotion-dev/skills",
+    "nota": "Para criar o projeto de vídeo: npx create-video@latest --skills (na pasta do projeto)."
+   }
   },
   {
    "id": "hyperframes",
@@ -154,8 +193,10 @@
     "R13"
    ],
    "workflows": [
+    "W2",
     "W1",
-    "W2"
+    "W7",
+    "W5"
    ],
    "github": {
     "repo": "heygen-com/hyperframes",
@@ -176,12 +217,26 @@
     "nome": "heygen-com",
     "url": "https://github.com/heygen-com"
    },
-   "instalar": "npx skills add heygen-com/hyperframes",
+   "instalar": "npx -y skills add heygen-com/hyperframes",
    "imagens": [
     "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
     "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y skills add heygen-com/hyperframes"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/heygen-com/hyperframes",
+    "nota": null
+   }
   },
   {
    "id": "gsap",
@@ -197,9 +252,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "greensock/GSAP",
     "url": "https://github.com/greensock/GSAP",
@@ -223,7 +276,8 @@
    "imagens": [
     "https://gsap.com/GSAP-share-image.png"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": null
   },
   {
    "id": "lottie-web",
@@ -239,9 +293,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "airbnb/lottie-web",
     "url": "https://github.com/airbnb/lottie-web",
@@ -266,7 +318,8 @@
     "assets/img/lottie-web-1.jpg",
     "assets/img/lottie-web-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": null
   },
   {
    "id": "motion",
@@ -282,9 +335,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "motiondivision/motion",
     "url": "https://github.com/motiondivision/motion",
@@ -312,7 +363,8 @@
     "assets/img/motion-graphics-skills-1.jpg",
     "assets/img/motion-graphics-skills-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": null
   },
   {
    "id": "bang-motion",
@@ -350,12 +402,27 @@
     "nome": "bangtutorial",
     "url": "https://github.com/bangtutorial"
    },
-   "instalar": null,
+   "instalar": "claude plugin marketplace add bangtutorial/bang-motion  &&  claude plugin install bang-motion@bang-motion",
    "imagens": [
     "assets/img/bang-motion-1.jpg",
     "assets/img/bang-motion-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add bangtutorial/bang-motion",
+      "claude plugin install bang-motion@bang-motion"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/bangtutorial/bang-motion",
+    "nota": "Dentro do Claude Code também funciona: /plugin marketplace add bangtutorial/bang-motion e /plugin install bang-motion@bang-motion"
+   }
   },
   {
    "id": "vox-director",
@@ -371,10 +438,7 @@
    "fontes": [
     "R2"
    ],
-   "workflows": [
-    "W2",
-    "W3"
-   ],
+   "workflows": [],
    "github": {
     "repo": "Alisa0808/vox-director",
     "url": "https://github.com/Alisa0808/vox-director",
@@ -394,12 +458,26 @@
     "nome": "Alisa0808",
     "url": "https://github.com/Alisa0808"
    },
-   "instalar": null,
+   "instalar": "git clone https://github.com/Alisa0808/vox-director.git ~/.claude/skills/vox-director",
    "imagens": [
     "assets/img/vox-director-1.jpg",
     "assets/img/vox-director-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/Alisa0808/vox-director.git ~/.claude/skills/vox-director"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/Alisa0808/vox-director",
+    "nota": "A geração usa Atlas Cloud, que é pago."
+   }
   },
   {
    "id": "huashu-art-motion",
@@ -416,7 +494,7 @@
     "R2"
    ],
    "workflows": [
-    "W2"
+    "W7"
    ],
    "github": {
     "repo": "alchaincyf/huashu-art-motion",
@@ -437,12 +515,26 @@
     "nome": "alchaincyf",
     "url": "https://github.com/alchaincyf"
    },
-   "instalar": null,
+   "instalar": "git clone https://github.com/alchaincyf/huashu-art-motion.git ~/.claude/skills/huashu-art-motion",
    "imagens": [
     "assets/img/huashu-art-motion-1.jpg",
     "assets/img/huashu-art-motion-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/alchaincyf/huashu-art-motion.git ~/.claude/skills/huashu-art-motion"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/alchaincyf/huashu-art-motion",
+    "nota": null
+   }
   },
   {
    "id": "claude-drawing-skill",
@@ -459,7 +551,8 @@
     "R2"
    ],
    "workflows": [
-    "W2"
+    "W2",
+    "W7"
    ],
    "github": {
     "repo": "cloveric/claude-drawing-skill",
@@ -480,12 +573,28 @@
     "nome": "cloveric",
     "url": "https://github.com/cloveric"
    },
-   "instalar": null,
+   "instalar": "git clone https://github.com/cloveric/claude-drawing-skill.git ~/.claude/skills/claude-drawing  &&  python -m pip install -r ~/.claude/skills/claude-drawing/requirements.txt",
    "imagens": [
     "assets/img/claude-drawing-skill-1.jpg",
     "assets/img/claude-drawing-skill-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git",
+     "python"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/cloveric/claude-drawing-skill.git ~/.claude/skills/claude-drawing",
+      "python -m pip install -r ~/.claude/skills/claude-drawing/requirements.txt"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/cloveric/claude-drawing-skill",
+    "nota": null
+   }
   },
   {
    "id": "claude-motion-design",
@@ -501,9 +610,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "howseen-ai/claude-motion-design",
     "url": "https://github.com/howseen-ai/claude-motion-design",
@@ -527,7 +634,8 @@
    "imagens": [
     "assets/img/claude-motion-design-1.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": null
   },
   {
    "id": "motion-graphics-skills",
@@ -565,14 +673,28 @@
     "nome": "charlie947",
     "url": "https://github.com/charlie947"
    },
-   "instalar": null,
+   "instalar": "npx -y skills add charlie947/motion-graphics-skills",
    "imagens": [
     "assets/img/motion-graphics-skills-1.jpg",
     "assets/img/motion-graphics-skills-2.jpg"
    ],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y skills add charlie947/motion-graphics-skills"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/charlie947/motion-graphics-skills",
+    "nota": null
+   }
   },
   {
    "id": "claude-remotion-skill",
@@ -589,8 +711,7 @@
     "R8"
    ],
    "workflows": [
-    "W1",
-    "W2"
+    "W1"
    ],
    "github": {
     "repo": "haidrrrry/claude-remotion-skill",
@@ -611,12 +732,26 @@
     "nome": "haidrrrry",
     "url": "https://github.com/haidrrrry"
    },
-   "instalar": null,
+   "instalar": "git clone https://github.com/haidrrrry/claude-remotion-skill.git ~/.claude/skills/claude-remotion-skill",
    "imagens": [
     "assets/img/claude-remotion-skill-1.jpg",
     "assets/img/claude-remotion-skill-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/haidrrrry/claude-remotion-skill.git ~/.claude/skills/claude-remotion-skill"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/haidrrrry/claude-remotion-skill",
+    "nota": null
+   }
   },
   {
    "id": "klik-anim",
@@ -632,9 +767,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "t3knobox/klik-anim-skill-creation",
     "url": "https://github.com/t3knobox/klik-anim-skill-creation",
@@ -658,7 +791,8 @@
    "imagens": [],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": null
   },
   {
    "id": "hyperframes-motion-reel",
@@ -674,9 +808,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "Sunwood-ai-labs/hyperframes-motion-reel-skill",
     "url": "https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill",
@@ -698,7 +830,8 @@
    },
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": null
   },
   {
    "id": "product-launch-motion",
@@ -715,7 +848,6 @@
     "R8"
    ],
    "workflows": [
-    "W2",
     "W6"
    ],
    "github": {
@@ -737,12 +869,26 @@
     "nome": "AbubakrChan",
     "url": "https://github.com/AbubakrChan"
    },
-   "instalar": null,
+   "instalar": "git clone https://github.com/AbubakrChan/product-launch-motion.git ~/.claude/skills/product-launch-motion",
    "imagens": [
     "assets/img/product-launch-motion-1.jpg",
     "assets/img/product-launch-motion-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/AbubakrChan/product-launch-motion.git ~/.claude/skills/product-launch-motion"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/AbubakrChan/product-launch-motion",
+    "nota": null
+   }
   },
   {
    "id": "motion-design-skills",
@@ -758,9 +904,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "iart-ai/motion-design-skills",
     "url": "https://github.com/iart-ai/motion-design-skills",
@@ -786,7 +930,8 @@
    ],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": null
   },
   {
    "id": "herk-edit-kit",
@@ -824,11 +969,26 @@
     "nome": "nateherkai",
     "url": "https://github.com/nateherkai"
    },
-   "instalar": null,
+   "instalar": "git clone https://github.com/nateherkai/herk-edit-kit.git",
    "imagens": [],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git",
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/nateherkai/herk-edit-kit.git"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/nateherkai/herk-edit-kit",
+    "nota": "Abra a pasta herk-edit-kit no Claude Code e siga o README. Prévia: npx hyperframes preview"
+   }
   },
   {
    "id": "remotion-skills",
@@ -844,10 +1004,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W1",
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "remotion-dev/skills",
     "url": "https://github.com/remotion-dev/skills",
@@ -867,11 +1024,25 @@
     "nome": "remotion-dev",
     "url": "https://github.com/remotion-dev"
    },
-   "instalar": null,
+   "instalar": "npx -y skills add remotion-dev/skills",
    "imagens": [],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y skills add remotion-dev/skills"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/remotion-dev/skills",
+    "nota": null
+   }
   },
   {
    "id": "motion-graphics-bb",
@@ -887,9 +1058,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "Barty-Bart/motion-graphics",
     "url": "https://github.com/Barty-Bart/motion-graphics",
@@ -918,7 +1087,8 @@
    ],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": null
   },
   {
    "id": "motion-dev-animations",
@@ -934,10 +1104,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2",
-    "W6"
-   ],
+   "workflows": [],
    "github": {
     "repo": "199-biotechnologies/motion-dev-animations-skill",
     "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
@@ -959,7 +1126,8 @@
    },
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": null
   },
   {
    "id": "awesome-motion-design",
@@ -975,9 +1143,7 @@
    "fontes": [
     "R8"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": {
     "repo": "frankxai/awesome-motion-design-agent-skills",
     "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
@@ -1003,7 +1169,8 @@
    ],
    "tags": [
     "catálogo"
-   ]
+   ],
+   "instalacao": null
   },
   {
    "id": "video-making",
@@ -1019,15 +1186,21 @@
    "fontes": [
     "Já tinha"
    ],
-   "workflows": [
-    "W2"
-   ],
+   "workflows": [],
    "github": null,
    "site": null,
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "humanblender-camera",
@@ -1043,15 +1216,21 @@
    "fontes": [
     "Já tinha"
    ],
-   "workflows": [
-    "W4"
-   ],
+   "workflows": [],
    "github": null,
    "site": null,
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "human-edit",
@@ -1075,7 +1254,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "ffmpeg",
@@ -1095,10 +1282,10 @@
     "R13"
    ],
    "workflows": [
-    "W1",
     "W2",
-    "W3",
-    "W4"
+    "W1",
+    "W4",
+    "W3"
    ],
    "github": {
     "repo": "FFmpeg/FFmpeg",
@@ -1119,9 +1306,27 @@
     "nome": "FFmpeg",
     "url": "https://github.com/FFmpeg"
    },
-   "instalar": "winget install ffmpeg  |  brew install ffmpeg",
+   "instalar": "brew install ffmpeg",
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [],
+    "cmd": {
+     "windows": [
+      "winget install --id Gyan.FFmpeg -e"
+     ],
+     "mac": [
+      "brew install ffmpeg"
+     ],
+     "linux": [
+      "sudo apt-get install -y ffmpeg"
+     ]
+    },
+    "verificar": "ffmpeg -version",
+    "scan": null,
+    "nota": null
+   }
   },
   {
    "id": "whisper",
@@ -1141,8 +1346,8 @@
     "R13"
    ],
    "workflows": [
-    "W1",
     "W2",
+    "W1",
     "W3"
    ],
    "github": {
@@ -1164,11 +1369,26 @@
     "nome": "openai",
     "url": "https://github.com/openai"
    },
-   "instalar": "pip install -U openai-whisper",
+   "instalar": "python -m pip install -U openai-whisper",
    "imagens": [
     "assets/img/whisper-1.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "python",
+     "ffmpeg"
+    ],
+    "cmd": {
+     "all": [
+      "python -m pip install -U openai-whisper"
+     ]
+    },
+    "verificar": "whisper --help",
+    "scan": null,
+    "nota": null
+   }
   },
   {
    "id": "yt-dlp",
@@ -1207,9 +1427,27 @@
     "nome": "yt-dlp",
     "url": "https://github.com/yt-dlp"
    },
-   "instalar": "winget install yt-dlp  |  brew install yt-dlp",
+   "instalar": "brew install yt-dlp",
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [],
+    "cmd": {
+     "windows": [
+      "winget install --id yt-dlp.yt-dlp -e"
+     ],
+     "mac": [
+      "brew install yt-dlp"
+     ],
+     "linux": [
+      "python -m pip install -U yt-dlp"
+     ]
+    },
+    "verificar": "yt-dlp --version",
+    "scan": null,
+    "nota": null
+   }
   },
   {
    "id": "cap",
@@ -1225,9 +1463,7 @@
    "fontes": [
     "R7"
    ],
-   "workflows": [
-    "W1"
-   ],
+   "workflows": [],
    "github": {
     "repo": "CapSoftware/Cap",
     "url": "https://github.com/CapSoftware/Cap",
@@ -1253,7 +1489,8 @@
    ],
    "tags": [
     "substitui Loom"
-   ]
+   ],
+   "instalacao": null
   },
   {
    "id": "openmontage",
@@ -1291,12 +1528,30 @@
     "nome": "OpenMontageInc",
     "url": "https://github.com/OpenMontageInc"
    },
-   "instalar": "git clone https://github.com/OpenMontageInc/OpenMontage.git && cd OpenMontage && make setup",
+   "instalar": "git clone https://github.com/OpenMontageInc/OpenMontage.git  &&  cd OpenMontage && make setup",
    "imagens": [
     "assets/img/openmontage-1.jpg",
     "assets/img/openmontage-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git",
+     "python",
+     "node",
+     "ffmpeg"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/OpenMontageInc/OpenMontage.git",
+      "cd OpenMontage && make setup"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/OpenMontageInc/OpenMontage",
+    "nota": "Abra a pasta OpenMontage no Claude Code e descreva o vídeo."
+   }
   },
   {
    "id": "ltx",
@@ -1313,8 +1568,8 @@
     "R11"
    ],
    "workflows": [
-    "W3",
-    "W4"
+    "W4",
+    "W3"
    ],
    "github": {
     "repo": "Lightricks/LTX-Video",
@@ -1335,9 +1590,25 @@
     "nome": "Lightricks",
     "url": "https://github.com/Lightricks"
    },
-   "instalar": null,
+   "instalar": "git clone https://github.com/Lightricks/LTX-Video.git  &&  cd LTX-Video && python -m pip install -e .[inference]",
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "git",
+     "python"
+    ],
+    "cmd": {
+     "all": [
+      "git clone https://github.com/Lightricks/LTX-Video.git",
+      "cd LTX-Video && python -m pip install -e .[inference]"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/Lightricks/LTX-Video",
+    "nota": "Precisa de placa de vídeo (ou Mac com Apple Silicon). Teste 5 s em 1080p antes de 4K."
+   }
   },
   {
    "id": "longcat-avatar",
@@ -1380,7 +1651,15 @@
    "tags": [
     "avatar",
     "sem aparecer"
-   ]
+   ],
+   "instalacao": {
+    "modo": "site",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Usa no navegador, sem instalar: https://github.com/MeiGen-AI/LongCat-Video-Avatar"
+   }
   },
   {
    "id": "open-higgsfield",
@@ -1422,7 +1701,15 @@
    "imagens": [],
    "tags": [
     "substitui Higgsfield"
-   ]
+   ],
+   "instalacao": {
+    "modo": "site",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Usa no navegador, sem instalar: https://muapi.ai/open-higgsfield-ai"
+   }
   },
   {
    "id": "skills-personagem",
@@ -1439,14 +1726,23 @@
     "Já tinha"
    ],
    "workflows": [
-    "W4"
+    "W4",
+    "W7"
    ],
    "github": null,
    "site": null,
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "voicestudio",
@@ -1485,14 +1781,33 @@
     "nome": "debpalash",
     "url": "https://github.com/debpalash"
    },
-   "instalar": null,
+   "instalar": "brew tap debpalash/tap  &&  brew install --cask debpalash/tap/voicestudio",
    "imagens": [
     "assets/img/voicestudio-1.jpg",
     "assets/img/voicestudio-2.jpg"
    ],
    "tags": [
     "substitui ElevenLabs"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [],
+    "cmd": {
+     "mac": [
+      "brew tap debpalash/tap",
+      "brew install --cask debpalash/tap/voicestudio"
+     ],
+     "linux": [
+      "curl -fsSL https://voicestudio.sh/install | sh"
+     ],
+     "windows": [
+      "powershell -c \"irm https://voicestudio.sh/install.ps1 | iex\""
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/debpalash/VoiceStudio",
+    "nota": null
+   }
   },
   {
    "id": "elevenlabs",
@@ -1509,6 +1824,7 @@
     "Já tinha"
    ],
    "workflows": [
+    "W2",
     "W3"
    ],
    "github": null,
@@ -1516,7 +1832,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "conector",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Conector já ligado na sua conta. Gasta créditos/plano: o Claude pede permissão antes de usar."
+   }
   },
   {
    "id": "openwhispr",
@@ -1556,7 +1880,8 @@
    "imagens": [],
    "tags": [
     "substitui Wispr Flow"
-   ]
+   ],
+   "instalacao": null
   },
   {
    "id": "diretor-de-cinema",
@@ -1580,7 +1905,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "diretor-de-animacao",
@@ -1604,7 +1937,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "da-historia-aos-clipes",
@@ -1628,7 +1969,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "storyboard-cinematografico",
@@ -1652,7 +2001,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "instagram-agent-skill",
@@ -1690,13 +2047,28 @@
     "nome": "Jakeschincariol",
     "url": "https://github.com/Jakeschincariol"
    },
-   "instalar": null,
+   "instalar": "claude plugin marketplace add Jakeschincariol/instagram-agent-skill  &&  claude plugin install instagram-agent",
    "imagens": [
     "assets/refs/r05-instagram-agent-skill.jpg"
    ],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add Jakeschincariol/instagram-agent-skill",
+      "claude plugin install instagram-agent"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "nota": "Dentro do Claude Code também funciona: /plugin marketplace add Jakeschincariol/instagram-agent-skill e /plugin install instagram-agent"
+   }
   },
   {
    "id": "metricool",
@@ -1720,7 +2092,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "conector",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Conector já ligado na sua conta. Gasta créditos/plano: o Claude pede permissão antes de usar."
+   }
   },
   {
    "id": "gravity-blueprint",
@@ -1744,7 +2124,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "impeccable",
@@ -1762,6 +2150,7 @@
    ],
    "workflows": [
     "W2",
+    "W7",
     "W6"
    ],
    "github": {
@@ -1783,12 +2172,26 @@
     "nome": "pbakaus",
     "url": "https://github.com/pbakaus"
    },
-   "instalar": "npx skills add pbakaus/impeccable",
+   "instalar": "npx -y skills add pbakaus/impeccable",
    "imagens": [
     "assets/img/impeccable-1.jpg",
     "assets/img/impeccable-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y skills add pbakaus/impeccable"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/pbakaus/impeccable",
+    "nota": null
+   }
   },
   {
    "id": "taste-skill",
@@ -1806,6 +2209,7 @@
    ],
    "workflows": [
     "W2",
+    "W7",
     "W6"
    ],
    "github": {
@@ -1834,7 +2238,21 @@
    ],
    "tags": [
     "pacote"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y skills add leonxlnx/taste-skill --skill design-taste-frontend-v1 --agent claude-code"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/leonxlnx/taste-skill",
+    "nota": null
+   }
   },
   {
    "id": "frontend-design",
@@ -1858,7 +2276,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "omniroute",
@@ -1901,7 +2327,21 @@
     "assets/img/omniroute-1.jpg",
     "assets/img/omniroute-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npm i -g omniroute"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/cheaper-inference/OmniRoute",
+    "nota": null
+   }
   },
   {
    "id": "claude-mem",
@@ -1939,12 +2379,27 @@
     "nome": "thedotmack",
     "url": "https://github.com/thedotmack"
    },
-   "instalar": null,
+   "instalar": "npx -y claude-mem install",
    "imagens": [
     "assets/img/claude-mem-1.jpg",
     "assets/img/claude-mem-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node",
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y claude-mem install"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/thedotmack/claude-mem",
+    "nota": null
+   }
   },
   {
    "id": "headroom",
@@ -1982,12 +2437,26 @@
     "nome": "headroomlabs-ai",
     "url": "https://github.com/headroomlabs-ai"
    },
-   "instalar": "pip install \"headroom-ai[all]\" && headroom wrap claude",
+   "instalar": "python -m pip install \"headroom-ai[all]\"",
    "imagens": [
     "assets/img/headroom-1.jpg",
     "assets/img/headroom-2.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "python"
+    ],
+    "cmd": {
+     "all": [
+      "python -m pip install \"headroom-ai[all]\""
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/headroomlabs-ai/headroom",
+    "nota": "Para usar: headroom wrap claude"
+   }
   },
   {
    "id": "task-observer",
@@ -2025,7 +2494,8 @@
    },
    "instalar": "npx skills add rebelytics/one-skill-to-rule-them-all --skill task-observer",
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": null
   },
   {
    "id": "skill-creator",
@@ -2047,7 +2517,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "openseo",
@@ -2063,9 +2541,7 @@
    "fontes": [
     "R7"
    ],
-   "workflows": [
-    "W6"
-   ],
+   "workflows": [],
    "github": null,
    "site": "https://openseo.so",
    "criador": null,
@@ -2075,7 +2551,8 @@
    ],
    "tags": [
     "substitui Semrush"
-   ]
+   ],
+   "instalacao": null
   },
   {
    "id": "appflowy",
@@ -2119,7 +2596,15 @@
    ],
    "tags": [
     "substitui Notion"
-   ]
+   ],
+   "instalacao": {
+    "modo": "site",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Usa no navegador, sem instalar: https://appflowy.com"
+   }
   },
   {
    "id": "openproject",
@@ -2163,7 +2648,15 @@
    ],
    "tags": [
     "substitui Asana"
-   ]
+   ],
+   "instalacao": {
+    "modo": "site",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Usa no navegador, sem instalar: https://www.openproject.org"
+   }
   },
   {
    "id": "cal-diy",
@@ -2207,7 +2700,15 @@
    ],
    "tags": [
     "substitui Calendly"
-   ]
+   ],
+   "instalacao": {
+    "modo": "site",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Usa no navegador, sem instalar: https://cal.diy (self-hosted: ver README)"
+   }
   },
   {
    "id": "chatwoot",
@@ -2251,7 +2752,15 @@
    ],
    "tags": [
     "substitui Intercom"
-   ]
+   ],
+   "instalacao": {
+    "modo": "site",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Usa no navegador, sem instalar: https://www.chatwoot.com (self-hosted: ver README)"
+   }
   },
   {
    "id": "replica-skill",
@@ -2275,7 +2784,15 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "app",
+    "requer": [],
+    "cmd": {},
+    "verificar": null,
+    "scan": null,
+    "nota": "Já disponível no app Claude (claude.ai / desktop). Não precisa instalar."
+   }
   },
   {
    "id": "lottie-motion-design-skill",
@@ -2313,11 +2830,25 @@
     "nome": "LottieFiles",
     "url": "https://github.com/LottieFiles"
    },
-   "instalar": "npx skills add LottieFiles/motion-design-skill",
+   "instalar": "npx -y skills add LottieFiles/motion-design-skill",
    "imagens": [],
    "tags": [
     "lottie"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y skills add LottieFiles/motion-design-skill"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/LottieFiles/motion-design-skill",
+    "nota": null
+   }
   },
   {
    "id": "animate-cth9191",
@@ -2355,11 +2886,29 @@
     "nome": "cth9191",
     "url": "https://github.com/cth9191"
    },
-   "instalar": null,
+   "instalar": "npm i -g playwright\nnpx playwright install chromium\nclaude plugin marketplace add cth9191/animate\nclaude plugin install animate@animate",
    "imagens": [
     "assets/img/animate-1.jpg"
    ],
-   "tags": []
+   "tags": [],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude",
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npm i -g playwright",
+      "npx playwright install chromium",
+      "claude plugin marketplace add cth9191/animate",
+      "claude plugin install animate@animate"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/cth9191/animate",
+    "nota": "Dentro do Claude Code também funciona: /plugin marketplace add cth9191/animate e /plugin install animate@animate"
+   }
   },
   {
    "id": "claude-code-setup",
@@ -2397,11 +2946,25 @@
     "nome": "Anthropic",
     "url": "https://github.com/anthropics"
    },
-   "instalar": "/plugin install claude-code-setup@claude-plugins-official",
+   "instalar": "claude plugin install claude-code-setup@claude-plugins-official",
    "imagens": [],
    "tags": [
     "oficial"
-   ]
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin install claude-code-setup@claude-plugins-official"
+     ]
+    },
+    "verificar": null,
+    "scan": null,
+    "nota": "Plugin oficial da Anthropic. Depois peça: \"recomende automações para este projeto\"."
+   }
   },
   {
    "id": "pixel-agents",
@@ -2437,7 +3000,7 @@
     "nome": "Pablo De Lucca (pixel-agents-hq)",
     "url": "https://github.com/pixel-agents-hq"
    },
-   "instalar": "npx pixel-agents",
+   "instalar": "npx -y pixel-agents",
    "imagens": [
     "assets/img/pixel-agents-1.jpg",
     "assets/img/pixel-agents-2.jpg"
@@ -2445,7 +3008,21 @@
    "tags": [
     "alternativa ao Escritório dos Agentes",
     "visualização de agentes"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "node"
+    ],
+    "cmd": {
+     "all": [
+      "npx -y pixel-agents"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/pixel-agents-hq/pixel-agents",
+    "nota": null
+   }
   },
   {
    "id": "freellmapi",
@@ -2483,14 +3060,29 @@
     "nome": "tashfeenahmed",
     "url": "https://github.com/tashfeenahmed"
    },
-   "instalar": null,
+   "instalar": "curl -fsSL https://freellmapi.co/install.sh | bash",
    "imagens": [
     "assets/img/freellmapi-1.jpg",
     "assets/img/freellmapi-2.jpg"
    ],
    "tags": [
     "modelos grátis"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [],
+    "cmd": {
+     "mac": [
+      "curl -fsSL https://freellmapi.co/install.sh | bash"
+     ],
+     "linux": [
+      "curl -fsSL https://freellmapi.co/install.sh | bash"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/tashfeenahmed/freellmapi",
+    "nota": "Só para uso pessoal/experimental (aviso do autor)."
+   }
   },
   {
    "id": "agent-reach",
@@ -2528,14 +3120,29 @@
     "nome": "Panniantong",
     "url": "https://github.com/Panniantong"
    },
-   "instalar": null,
+   "instalar": "uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip  &&  agent-reach setup",
    "imagens": [
     "assets/refs/r15-cinco-plugins.jpg"
    ],
    "tags": [
     "pesquisa",
     "tendências"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "uv"
+    ],
+    "cmd": {
+     "all": [
+      "uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip",
+      "agent-reach setup"
+     ]
+    },
+    "verificar": "agent-reach version",
+    "scan": "https://github.com/Panniantong/Agent-Reach",
+    "nota": "Não instale o pacote 'agent-reach' do PyPI: não é este projeto."
+   }
   },
   {
    "id": "skillspector",
@@ -2552,11 +3159,12 @@
     "R15"
    ],
    "workflows": [
-    "W1",
     "W2",
+    "W1",
     "W3",
-    "W5",
-    "W6"
+    "W7",
+    "W6",
+    "W5"
    ],
    "github": {
     "repo": "NVIDIA/SkillSpector",
@@ -2577,14 +3185,28 @@
     "nome": "NVIDIA",
     "url": "https://github.com/NVIDIA"
    },
-   "instalar": null,
+   "instalar": "uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git",
    "imagens": [
     "assets/refs/r15-cinco-plugins.jpg"
    ],
    "tags": [
     "segurança",
     "antes de instalar"
-   ]
+   ],
+   "instalacao": {
+    "modo": "terminal",
+    "requer": [
+     "uv"
+    ],
+    "cmd": {
+     "all": [
+      "uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git"
+     ]
+    },
+    "verificar": "skillspector --version",
+    "scan": null,
+    "nota": "Uso: skillspector scan <url-do-repositório> --no-llm"
+   }
   },
   {
    "id": "lemo-opuscar",
@@ -2622,7 +3244,7 @@
     "nome": "lemomo-ai",
     "url": "https://github.com/lemomo-ai"
    },
-   "instalar": null,
+   "instalar": "claude plugin marketplace add lemomo-ai/lemo-opuscar  &&  claude plugin install lemo-opuscar@lemolab",
    "imagens": [
     "assets/img/lemo-opuscar-1.jpg",
     "assets/img/lemo-opuscar-2.jpg"
@@ -2630,7 +3252,22 @@
    "tags": [
     "estilos de vídeo",
     "pacote"
-   ]
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add lemomo-ai/lemo-opuscar",
+      "claude plugin install lemo-opuscar@lemolab"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/lemomo-ai/lemo-opuscar",
+    "nota": "Dentro do Claude Code também funciona: /plugin marketplace add lemomo-ai/lemo-opuscar e /plugin install lemo-opuscar@lemolab"
+   }
   },
   {
    "id": "ponytail",
@@ -2668,14 +3305,29 @@
     "nome": "DietrichGebert",
     "url": "https://github.com/DietrichGebert"
    },
-   "instalar": null,
+   "instalar": "claude plugin marketplace add DietrichGebert/ponytail  &&  claude plugin install ponytail@ponytail",
    "imagens": [
     "assets/img/ponytail-1.jpg",
     "assets/img/ponytail-2.jpg"
    ],
    "tags": [
     "economia de tokens"
-   ]
+   ],
+   "instalacao": {
+    "modo": "plugin",
+    "requer": [
+     "claude"
+    ],
+    "cmd": {
+     "all": [
+      "claude plugin marketplace add DietrichGebert/ponytail",
+      "claude plugin install ponytail@ponytail"
+     ]
+    },
+    "verificar": null,
+    "scan": "https://github.com/DietrichGebert/ponytail",
+    "nota": "Dentro do Claude Code também funciona: /plugin marketplace add DietrichGebert/ponytail e /plugin install ponytail@ponytail"
+   }
   }
  ],
  "fontes": [
@@ -2850,198 +3502,1420 @@
  ],
  "workflows": [
   {
-   "id": "W1",
-   "nome": "Edição automática de vídeo gravado",
-   "para": "Reels e Shorts a partir de uma gravação bruta",
-   "custo": "Grátis",
-   "setup": "1 tarde",
-   "ferramentas": [
-    "human-edit",
-    "ffmpeg",
-    "whisper",
-    "yt-dlp",
-    "remotion",
-    "hyperframes",
-    "herk-edit-kit",
-    "skillspector"
-   ],
-   "passos": [
-    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
-    "Crie a pasta do projeto com BRUTO, REFERENCIAS e IMAGENS.",
-    "Instale FFmpeg, Whisper e yt-dlp (guia de instalação).",
-    "Coloque de 3 a 5 vídeos de referência e peça a análise de cortes, legendas, animações e ritmo.",
-    "Salve o resultado como estilo.md: ele vira a sua skill de edição.",
-    "Coloque a gravação em BRUTO e peça a edição.",
-    "Ajuste por comandos (gancho, cena, legenda) e exporte em 9:16."
-   ],
-   "prompt": "Use o human-edit e o meu estilo.md. Edite BRUTO/video01.mp4 para Reels de 45 s: gancho nos 3 primeiros segundos, corte de pausas, legenda amarela palavra a palavra, zoom nas frases fortes e CTA para o canal no final.",
-   "fontes": [
-    "R4",
-    "R10",
-    "R13"
-   ]
-  },
-  {
    "id": "W2",
-   "nome": "Vídeo animado sem aparecer",
-   "para": "Explicativos, listas, frases e motion graphics para o canal",
+   "grupo": "video-redes",
+   "recomendado": true,
+   "nome": "Reels e Shorts animados, sem aparecer",
+   "para": "Explicativos, listas, frases e motion graphics para o canal, sem gravar nem aparecer.",
+   "resultado": "Vídeo curto pronto (9:16 e/ou 16:9) com texto animado, visual da marca, legenda e narração opcional.",
    "custo": "Grátis",
    "setup": "1 tarde",
-   "ferramentas": [
-    "hyperframes",
-    "remotion",
-    "bang-motion",
-    "lemo-opuscar",
-    "motion-graphics-skills",
-    "claude-drawing-skill",
-    "impeccable",
-    "taste-skill",
-    "whisper",
-    "voicestudio",
-    "skillspector"
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "roteiro",
+     "etapa": "Roteiro",
+     "principal": null,
+     "alternativas": [],
+     "nota": "O próprio Claude escreve a partir do tema."
+    },
+    {
+     "id": "motor",
+     "etapa": "Motor de vídeo",
+     "principal": "hyperframes",
+     "alternativas": [
+      "remotion"
+     ],
+     "nota": "HyperFrames usa HTML: o Claude acerta mais rápido."
+    },
+    {
+     "id": "estilo",
+     "etapa": "Estilo e animação",
+     "principal": "lemo-opuscar",
+     "alternativas": [
+      "bang-motion",
+      "motion-graphics-skills",
+      "claude-drawing-skill",
+      "animate-cth9191",
+      "lottie-motion-design-skill"
+     ],
+     "nota": "99 estilos de filme prontos."
+    },
+    {
+     "id": "visual",
+     "etapa": "Qualidade visual",
+     "principal": "impeccable",
+     "alternativas": [
+      "taste-skill"
+     ],
+     "nota": "Evita a cara de IA genérica."
+    },
+    {
+     "id": "narracao",
+     "etapa": "Narração (opcional)",
+     "principal": null,
+     "alternativas": [
+      "voicestudio",
+      "elevenlabs"
+     ],
+     "nota": "Sem narração por padrão."
+    },
+    {
+     "id": "legenda",
+     "etapa": "Legendas",
+     "principal": "whisper",
+     "alternativas": [],
+     "nota": ""
+    },
+    {
+     "id": "export",
+     "etapa": "Exportar e converter",
+     "principal": "ffmpeg",
+     "alternativas": [],
+     "nota": ""
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "plataforma",
+     "pergunta": "Para onde é o vídeo?",
+     "tipo": "escolha",
+     "padrao": "vertical",
+     "opcoes": [
+      {
+       "valor": "vertical",
+       "rotulo": "Reels / Shorts / TikTok (9:16)"
+      },
+      {
+       "valor": "horizontal",
+       "rotulo": "YouTube (16:9)"
+      },
+      {
+       "valor": "ambos",
+       "rotulo": "Os dois formatos"
+      }
+     ]
+    },
+    {
+     "id": "estilo",
+     "pergunta": "Qual estilo visual?",
+     "tipo": "escolha",
+     "padrao": "lemo",
+     "opcoes": [
+      {
+       "valor": "lemo",
+       "rotulo": "Estilos de filme prontos (Lemo Opuscar)",
+       "escolhe": {
+        "estilo": "lemo-opuscar"
+       }
+      },
+      {
+       "valor": "tipografia",
+       "rotulo": "Tipografia cinética (bang-motion)",
+       "escolhe": {
+        "estilo": "bang-motion"
+       }
+      },
+      {
+       "valor": "motion",
+       "rotulo": "Motion graphics de lançamento (Motion Graphics Skills)",
+       "escolhe": {
+        "estilo": "motion-graphics-skills"
+       }
+      },
+      {
+       "valor": "desenho",
+       "rotulo": "Desenho à mão / ilustração (claude-drawing-skill)",
+       "escolhe": {
+        "estilo": "claude-drawing-skill"
+       }
+      },
+      {
+       "valor": "animate",
+       "rotulo": "Animação com história e storyboard (Animate)",
+       "escolhe": {
+        "estilo": "animate-cth9191"
+       }
+      }
+     ]
+    },
+    {
+     "id": "motor",
+     "pergunta": "Qual motor de vídeo?",
+     "tipo": "escolha",
+     "padrao": "hyperframes",
+     "opcoes": [
+      {
+       "valor": "hyperframes",
+       "rotulo": "HyperFrames (recomendado)",
+       "escolhe": {
+        "motor": "hyperframes"
+       }
+      },
+      {
+       "valor": "remotion",
+       "rotulo": "Remotion (React)",
+       "escolhe": {
+        "motor": "remotion"
+       }
+      }
+     ]
+    },
+    {
+     "id": "narracao",
+     "pergunta": "Vai ter narração?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só texto e música",
+       "escolhe": {
+        "narracao": null
+       }
+      },
+      {
+       "valor": "local",
+       "rotulo": "Sim, voz grátis local (VoiceStudio)",
+       "escolhe": {
+        "narracao": "voicestudio"
+       }
+      },
+      {
+       "valor": "elevenlabs",
+       "rotulo": "Sim, ElevenLabs (pago, pede aprovação)",
+       "escolhe": {
+        "narracao": "elevenlabs"
+       },
+       "pago": true
+      }
+     ]
+    },
+    {
+     "id": "marca",
+     "pergunta": "Cores e fonte da marca (ex.: dourado #D4AE5C sobre preto, fonte Inter)",
+     "tipo": "texto",
+     "padrao": "dourado #D4AE5C sobre preto, logo TR"
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "roteiros",
+    "marca",
+    "cenas",
+    "audio",
+    "saida"
    ],
    "passos": [
-    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
-    "Escreva o roteiro (ou peça ao Claude a partir de um tema do canal).",
-    "Escolha o estilo: tipografia cinética (bang-motion), desenho à mão (claude-drawing-skill), colagem documental (vox-director) ou um dos 99 estilos de filme do Lemo Opuscar.",
-    "Defina a identidade uma vez (dourado sobre preto, fonte, logo TR) e salve como marca.md.",
-    "Gere cena a cena no HyperFrames ou no Remotion e revise o preview.",
-    "Narração opcional: VoiceStudio (grátis, local) ou ElevenLabs (com aprovação).",
-    "Renderize em 9:16 para Reels/Shorts e em 16:9 para o YouTube."
+    "Abra a pasta do projeto no Claude Code (cd <pasta> && claude).",
+    "Cole o primeiro prompt (abaixo): o Claude escreve o roteiro e mostra para você aprovar.",
+    "Aprovado o roteiro, ele gera cena a cena no motor escolhido; revise a prévia.",
+    "Peça ajustes por texto (ritmo, cor, frase, transição).",
+    "Renderize: 9:16 para Reels/Shorts, 16:9 para YouTube. Os arquivos ficam em saida/."
    ],
-   "prompt": "Com HyperFrames e o marca.md, faça um vídeo de 40 s em 9:16 sobre 3 hábitos para reprogramar a mente. Texto animado palavra a palavra, fundo preto, destaques dourados, transição a cada frase e logo TR no final.",
+   "prompt": "Leia o CLAUDE.md e o marca/marca.md. Faça um vídeo de 40 s sobre \"3 hábitos para reprogramar a mente\": primeiro me mostre o roteiro, depois gere as cenas e uma prévia antes de renderizar.",
    "fontes": [
     "R2",
     "R6",
     "R8",
     "R15"
-   ]
+   ],
+   "ferramentas": [
+    "skillspector",
+    "hyperframes",
+    "remotion",
+    "lemo-opuscar",
+    "bang-motion",
+    "motion-graphics-skills",
+    "claude-drawing-skill",
+    "animate-cth9191",
+    "lottie-motion-design-skill",
+    "impeccable",
+    "taste-skill",
+    "voicestudio",
+    "elevenlabs",
+    "whisper",
+    "ffmpeg"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W2"
+  },
+  {
+   "id": "W1",
+   "grupo": "video-redes",
+   "recomendado": false,
+   "nome": "Reels editados a partir de gravação",
+   "para": "Você grava (tela, voz ou rosto) e o Claude edita: cortes, legendas, zoom, inserts e CTA.",
+   "resultado": "Vídeo editado em 9:16 com o seu estilo salvo como skill para os próximos.",
+   "custo": "Grátis",
+   "setup": "1 tarde",
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "edicao",
+     "etapa": "Edição guiada",
+     "principal": "herk-edit-kit",
+     "alternativas": [
+      "human-edit",
+      "claude-remotion-skill"
+     ],
+     "nota": "human-edit já está no app Claude."
+    },
+    {
+     "id": "motor",
+     "etapa": "Motor de vídeo",
+     "principal": "hyperframes",
+     "alternativas": [
+      "remotion"
+     ],
+     "nota": ""
+    },
+    {
+     "id": "legenda",
+     "etapa": "Legendas",
+     "principal": "whisper",
+     "alternativas": [],
+     "nota": ""
+    },
+    {
+     "id": "refs",
+     "etapa": "Baixar referências",
+     "principal": "yt-dlp",
+     "alternativas": [],
+     "nota": "Só quando o download é permitido."
+    },
+    {
+     "id": "export",
+     "etapa": "Cortar e exportar",
+     "principal": "ffmpeg",
+     "alternativas": [],
+     "nota": ""
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "plataforma",
+     "pergunta": "Para onde é o vídeo?",
+     "tipo": "escolha",
+     "padrao": "vertical",
+     "opcoes": [
+      {
+       "valor": "vertical",
+       "rotulo": "Reels / Shorts / TikTok (9:16)"
+      },
+      {
+       "valor": "horizontal",
+       "rotulo": "YouTube (16:9)"
+      },
+      {
+       "valor": "ambos",
+       "rotulo": "Os dois formatos"
+      }
+     ]
+    },
+    {
+     "id": "edicao",
+     "pergunta": "Qual kit de edição?",
+     "tipo": "escolha",
+     "padrao": "herk",
+     "opcoes": [
+      {
+       "valor": "herk",
+       "rotulo": "Herk Edit Kit (Claude Code, 15 skills)",
+       "escolhe": {
+        "edicao": "herk-edit-kit"
+       }
+      },
+      {
+       "valor": "human",
+       "rotulo": "human-edit (já no app Claude)",
+       "escolhe": {
+        "edicao": "human-edit"
+       }
+      },
+      {
+       "valor": "remotion",
+       "rotulo": "Claude Remotion Skill",
+       "escolhe": {
+        "edicao": "claude-remotion-skill",
+        "motor": "remotion"
+       }
+      }
+     ]
+    },
+    {
+     "id": "refs",
+     "pergunta": "Vai mandar vídeos de referência para copiar o estilo?",
+     "tipo": "escolha",
+     "padrao": "sim",
+     "opcoes": [
+      {
+       "valor": "sim",
+       "rotulo": "Sim (instala yt-dlp)",
+       "escolhe": {
+        "refs": "yt-dlp"
+       }
+      },
+      {
+       "valor": "nao",
+       "rotulo": "Não",
+       "escolhe": {
+        "refs": null
+       }
+      }
+     ]
+    },
+    {
+     "id": "legenda_estilo",
+     "pergunta": "Estilo de legenda (ex.: amarela, palavra a palavra, caixa alta)",
+     "tipo": "texto",
+     "padrao": "palavra a palavra, destaque dourado"
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "bruto",
+    "referencias",
+    "imagens",
+    "saida"
+   ],
+   "passos": [
+    "Coloque de 3 a 5 vídeos de referência em referencias/.",
+    "No Claude Code, peça a análise do estilo e salve como estilo.md (vira a sua skill).",
+    "Coloque a gravação em bruto/ e peça a edição.",
+    "Ajuste por comandos (gancho, cena, legenda) e exporte em saida/."
+   ],
+   "prompt": "Leia o CLAUDE.md. Analise os vídeos em referencias/ (cortes, legendas, ritmo, animações) e salve como estilo.md. Depois edite bruto/video01.mp4 para Reels de 45 s seguindo esse estilo.",
+   "fontes": [
+    "R4",
+    "R10",
+    "R13"
+   ],
+   "ferramentas": [
+    "skillspector",
+    "herk-edit-kit",
+    "human-edit",
+    "claude-remotion-skill",
+    "hyperframes",
+    "remotion",
+    "whisper",
+    "yt-dlp",
+    "ffmpeg"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W1"
+  },
+  {
+   "id": "W4",
+   "grupo": "video-redes",
+   "recomendado": false,
+   "nome": "Cena cinematográfica e trailer com IA",
+   "para": "Aberturas, trailers e trechos com cara de filme, com personagem consistente.",
+   "resultado": "Clipes de até 15 s gerados por IA e montados num vídeo curto.",
+   "custo": "Grátis local com GPU, ou gerador pago",
+   "setup": "Imediato (app) / 1 dia (local)",
+   "etapas": [
+    {
+     "id": "storyboard",
+     "etapa": "Storyboard",
+     "principal": "storyboard-cinematografico",
+     "alternativas": [],
+     "nota": "No app Claude."
+    },
+    {
+     "id": "prompts",
+     "etapa": "Prompts de cena",
+     "principal": "diretor-de-cinema",
+     "alternativas": [
+      "diretor-de-animacao",
+      "da-historia-aos-clipes"
+     ],
+     "nota": "No app Claude."
+    },
+    {
+     "id": "personagem",
+     "etapa": "Personagem fixo",
+     "principal": "skills-personagem",
+     "alternativas": [],
+     "nota": "Character sheet para manter o mesmo rosto."
+    },
+    {
+     "id": "gerador",
+     "etapa": "Geração de vídeo",
+     "principal": "ltx",
+     "alternativas": [
+      "open-higgsfield"
+     ],
+     "nota": "LTX roda local; Higgsfield aberto cobra a geração."
+    },
+    {
+     "id": "montagem",
+     "etapa": "Montagem",
+     "principal": "ffmpeg",
+     "alternativas": [
+      "remotion"
+     ],
+     "nota": ""
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "gpu",
+     "pergunta": "Seu computador tem placa de vídeo NVIDIA (ou é Mac com chip M)?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "sim",
+       "rotulo": "Sim"
+      },
+      {
+       "valor": "nao",
+       "rotulo": "Não / não sei"
+      }
+     ]
+    },
+    {
+     "id": "gerador",
+     "pergunta": "Onde gerar os clipes?",
+     "tipo": "escolha",
+     "padrao": "ltx",
+     "opcoes": [
+      {
+       "valor": "ltx",
+       "rotulo": "LTX 2.5 no meu computador (grátis, precisa GPU)",
+       "escolhe": {
+        "gerador": "ltx"
+       }
+      },
+      {
+       "valor": "higgs",
+       "rotulo": "Open-Higgsfield (geração paga, pede aprovação)",
+       "escolhe": {
+        "gerador": "open-higgsfield"
+       },
+       "pago": true
+      }
+     ]
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "roteiro",
+    "storyboard",
+    "personagens",
+    "clipes",
+    "saida"
+   ],
+   "passos": [
+    "No app Claude: roteiro → storyboard → clipes com prompts (skills já disponíveis).",
+    "Crie o character sheet do personagem para manter o rosto.",
+    "Gere os clipes no LTX (local) ou no gerador escolhido.",
+    "Monte com FFmpeg ou Remotion."
+   ],
+   "prompt": "Transforme esta cena em storyboard e depois em clipes de até 15 s com prompts: um homem acorda às 5h, olha o espelho e decide mudar. Clima de filme, luz prática, câmera na mão.",
+   "fontes": [],
+   "ferramentas": [
+    "storyboard-cinematografico",
+    "diretor-de-cinema",
+    "diretor-de-animacao",
+    "da-historia-aos-clipes",
+    "skills-personagem",
+    "ltx",
+    "open-higgsfield",
+    "ffmpeg",
+    "remotion"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W4"
   },
   {
    "id": "W3",
-   "nome": "Vídeo completo com avatar e voz",
-   "para": "Aulas e vídeos longos sem câmera",
-   "custo": "Grátis local (exige GPU)",
+   "grupo": "video-longo",
+   "recomendado": true,
+   "nome": "Vídeo longo ou aula com avatar e voz",
+   "para": "Aulas e vídeos de YouTube sem câmera: avatar falante, voz clonada e montagem automática.",
+   "resultado": "Vídeo de vários minutos com narração na sua voz, avatar nas partes-chave e cenas de apoio.",
+   "custo": "Grátis local (com GPU) ou grátis no navegador",
    "setup": "1 a 2 dias",
-   "ferramentas": [
-    "openmontage",
-    "longcat-avatar",
-    "ltx",
-    "voicestudio",
-    "elevenlabs",
-    "ffmpeg",
-    "skillspector"
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "orquestra",
+     "etapa": "Produção completa",
+     "principal": "openmontage",
+     "alternativas": [],
+     "nota": "Pesquisa, roteiro, cenas, trilha e montagem com aprovação por etapa."
+    },
+    {
+     "id": "avatar",
+     "etapa": "Avatar falante",
+     "principal": "longcat-avatar",
+     "alternativas": [
+      "ltx"
+     ],
+     "nota": "LongCat testa no site, sem instalar."
+    },
+    {
+     "id": "voz",
+     "etapa": "Voz",
+     "principal": "voicestudio",
+     "alternativas": [
+      "elevenlabs"
+     ],
+     "nota": "Clone da sua voz, local."
+    },
+    {
+     "id": "legenda",
+     "etapa": "Legendas",
+     "principal": "whisper",
+     "alternativas": [],
+     "nota": ""
+    },
+    {
+     "id": "export",
+     "etapa": "Montagem final",
+     "principal": "ffmpeg",
+     "alternativas": [],
+     "nota": ""
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "gpu",
+     "pergunta": "Seu computador tem placa de vídeo NVIDIA (ou é Mac com chip M)?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "sim",
+       "rotulo": "Sim"
+      },
+      {
+       "valor": "nao",
+       "rotulo": "Não / não sei"
+      }
+     ]
+    },
+    {
+     "id": "avatar",
+     "pergunta": "Como fazer o avatar?",
+     "tipo": "escolha",
+     "padrao": "longcat",
+     "opcoes": [
+      {
+       "valor": "longcat",
+       "rotulo": "LongCat no navegador (grátis, sem instalar)",
+       "escolhe": {
+        "avatar": "longcat-avatar"
+       }
+      },
+      {
+       "valor": "ltx",
+       "rotulo": "LTX 2.5 local (precisa GPU)",
+       "escolhe": {
+        "avatar": "ltx"
+       }
+      },
+      {
+       "valor": "sem",
+       "rotulo": "Sem avatar, só voz e imagens",
+       "escolhe": {
+        "avatar": null
+       }
+      }
+     ]
+    },
+    {
+     "id": "voz",
+     "pergunta": "Qual voz?",
+     "tipo": "escolha",
+     "padrao": "local",
+     "opcoes": [
+      {
+       "valor": "local",
+       "rotulo": "Minha voz clonada no VoiceStudio (grátis)",
+       "escolhe": {
+        "voz": "voicestudio"
+       }
+      },
+      {
+       "valor": "elevenlabs",
+       "rotulo": "ElevenLabs (pago, pede aprovação)",
+       "escolhe": {
+        "voz": "elevenlabs"
+       },
+       "pago": true
+      }
+     ]
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "roteiros",
+    "voz",
+    "avatar",
+    "cenas",
+    "saida"
    ],
    "passos": [
-    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
-    "Meça o custo de processamento antes: teste o LongCat Avatar no site com uma foto e 20 s de áudio.",
-    "Se o PC aguentar, teste o LTX 2.5 local; se não, fique no LongCat pelo navegador.",
-    "Clone a sua voz no VoiceStudio (local) para a narração.",
-    "Instale o OpenMontage e escolha um pipeline (explicativo, aula, documentário).",
-    "Aprove cada etapa: pesquisa, roteiro, cenas, trilha e montagem.",
+    "Teste o custo antes: gere 20 s de avatar no LongCat com uma foto e um áudio.",
+    "Grave 1 a 2 minutos da sua voz e clone no VoiceStudio (voz/).",
+    "Abra a pasta OpenMontage no Claude Code e descreva o vídeo; aprove cada etapa.",
     "Junte o avatar nas cenas certas e renderize."
    ],
-   "prompt": "Use o OpenMontage para um vídeo de 3 min sobre crenças limitantes. Narração com a minha voz (voz.wav), avatar só na abertura e no fechamento, o resto com imagens de acervos gratuitos. Mostre o custo estimado antes de gerar qualquer coisa paga.",
+   "prompt": "Use o OpenMontage para um vídeo de 3 min sobre crenças limitantes. Narração com a minha voz (voz/voz.wav), avatar só na abertura e no fechamento, o resto com imagens de acervos gratuitos. Mostre o custo estimado antes de gerar qualquer coisa paga.",
    "fontes": [
     "R3",
     "R7",
     "R11",
     "R14"
-   ]
-  },
-  {
-   "id": "W4",
-   "nome": "Cena cinematográfica com IA",
-   "para": "Aberturas, trailers e trechos com cara de filme",
-   "custo": "Pago (gerador de vídeo) ou local com LTX",
-   "setup": "Imediato",
+   ],
    "ferramentas": [
-    "storyboard-cinematografico",
-    "da-historia-aos-clipes",
-    "diretor-de-cinema",
-    "diretor-de-animacao",
-    "skills-personagem",
+    "skillspector",
+    "openmontage",
+    "longcat-avatar",
     "ltx",
-    "open-higgsfield",
+    "voicestudio",
+    "elevenlabs",
+    "whisper",
     "ffmpeg"
    ],
-   "passos": [
-    "Roteiro → storyboard.",
-    "Storyboard → clipes de até 15 s com prompts.",
-    "Personagem fixo com character sheet para manter o mesmo rosto.",
-    "Gere os clipes (LTX local ou um gerador pago, com aprovação) e monte com FFmpeg ou Remotion."
-   ],
-   "prompt": "Transforme esta cena em storyboard e depois em clipes Seedance: um homem acorda às 5h, olha o espelho e decide mudar. Clima de filme, luz prática, câmera na mão.",
-   "fontes": []
+   "comando": "python scripts/novo_projeto.py --workflow W3"
   },
   {
-   "id": "W5",
-   "nome": "Instagram no piloto automático com aprovação",
-   "para": "Planejar, produzir, agendar e aprender com as métricas",
-   "custo": "Grátis + conta Metricool",
-   "setup": "1 tarde",
-   "ferramentas": [
-    "instagram-agent-skill",
-    "agent-reach",
-    "metricool",
-    "gravity-blueprint",
-    "hyperframes",
-    "skillspector"
+   "id": "W7",
+   "grupo": "imagens",
+   "recomendado": true,
+   "nome": "Carrosséis, thumbnails e posts",
+   "para": "Peças estáticas para Instagram e YouTube com o visual da marca.",
+   "resultado": "Imagens PNG prontas (carrossel 1080×1350, story 1080×1920, thumbnail 1280×720).",
+   "custo": "Grátis",
+   "setup": "1 hora",
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "layout",
+     "etapa": "Layout e render",
+     "principal": "remotion",
+     "alternativas": [
+      "hyperframes"
+     ],
+     "nota": "Remotion exporta imagens com npx remotion still."
+    },
+    {
+     "id": "visual",
+     "etapa": "Qualidade visual",
+     "principal": "impeccable",
+     "alternativas": [
+      "taste-skill"
+     ],
+     "nota": ""
+    },
+    {
+     "id": "ilustra",
+     "etapa": "Ilustração em código (opcional)",
+     "principal": null,
+     "alternativas": [
+      "claude-drawing-skill",
+      "huashu-art-motion"
+     ],
+     "nota": "Sem modelo de imagem, roda na CPU."
+    },
+    {
+     "id": "foto",
+     "etapa": "Fotos e personagens com IA (opcional)",
+     "principal": null,
+     "alternativas": [
+      "skills-personagem"
+     ],
+     "nota": "Gera prompts para um gerador de imagem externo."
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "peca",
+     "pergunta": "Que tipo de peça?",
+     "tipo": "escolha",
+     "padrao": "carrossel",
+     "opcoes": [
+      {
+       "valor": "carrossel",
+       "rotulo": "Carrossel (1080×1350)"
+      },
+      {
+       "valor": "thumb",
+       "rotulo": "Thumbnail do YouTube (1280×720)"
+      },
+      {
+       "valor": "story",
+       "rotulo": "Story / capa de Reels (1080×1920)"
+      },
+      {
+       "valor": "post",
+       "rotulo": "Post único (1080×1080)"
+      }
+     ]
+    },
+    {
+     "id": "ilustra",
+     "pergunta": "Quer ilustrações desenhadas pelo Claude?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só tipografia e formas",
+       "escolhe": {
+        "ilustra": null
+       }
+      },
+      {
+       "valor": "sim",
+       "rotulo": "Sim (claude-drawing-skill, 83 estilos)",
+       "escolhe": {
+        "ilustra": "claude-drawing-skill"
+       }
+      }
+     ]
+    },
+    {
+     "id": "marca",
+     "pergunta": "Cores e fonte da marca (ex.: dourado #D4AE5C sobre preto, fonte Inter)",
+     "tipo": "texto",
+     "padrao": "dourado #D4AE5C sobre preto, logo TR"
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "textos",
+    "marca",
+    "imagens",
+    "saida"
    ],
    "passos": [
-    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
-    "Análise do perfil e dos 20 posts com melhor desempenho, mais pesquisa do que está em alta no nicho (Reddit, YouTube, X) com o Agent Reach.",
-    "Plano da semana: 7 ideias com gancho, ritmo, legenda e CTA.",
-    "Produção dos vídeos pelo W2.",
-    "Você aprova; o Claude agenda no Metricool, um por dia.",
-    "Toda semana: ler as métricas, repetir os ângulos que funcionaram e trocar os que não funcionaram."
+    "Escreva (ou peça) os textos de cada lâmina em textos/.",
+    "Peça o layout com a marca; revise a prévia.",
+    "Exporte os PNGs para saida/."
    ],
-   "prompt": "Analise as métricas dos últimos 30 dias no Metricool, monte 7 roteiros para a próxima semana no estilo dos 3 melhores e deixe tudo pronto para eu aprovar. Não agende nada sem minha confirmação.",
+   "prompt": "Leia o CLAUDE.md e o marca/marca.md. Monte um carrossel de 7 lâminas (1080×1350) sobre \"5 sinais de que você está no piloto automático\": capa forte, uma ideia por lâmina, CTA no final. Mostre a prévia antes de exportar.",
    "fontes": [
-    "R5",
-    "R15"
-   ]
+    "R2",
+    "R6"
+   ],
+   "lacuna": "Ainda não há no catálogo um gerador de imagem grátis e local para fotos realistas. Mande um link de um para preencher esta etapa.",
+   "ferramentas": [
+    "skillspector",
+    "remotion",
+    "hyperframes",
+    "impeccable",
+    "taste-skill",
+    "claude-drawing-skill",
+    "huashu-art-motion",
+    "skills-personagem"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W7"
   },
   {
    "id": "W6",
-   "nome": "Produto digital (app, site, SaaS)",
-   "para": "App do canal, consultoria e clones",
+   "grupo": "sites",
+   "recomendado": true,
+   "nome": "Site, landing page ou app",
+   "para": "App do canal, site da consultoria, landing page ou clone de um produto.",
+   "resultado": "Projeto no ar com design próprio, agenda/atendimento open source e vídeo de lançamento.",
    "custo": "Grátis até o deploy",
    "setup": "Por projeto",
-   "ferramentas": [
-    "replica-skill",
-    "claude-code-setup",
-    "impeccable",
-    "taste-skill",
-    "cal-diy",
-    "chatwoot",
-    "openproject",
-    "appflowy",
-    "omniroute",
-    "headroom",
-    "claude-mem",
-    "product-launch-motion",
-    "ponytail",
-    "freellmapi",
-    "skillspector"
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "setup",
+     "etapa": "Configurar o Claude Code",
+     "principal": "claude-code-setup",
+     "alternativas": [],
+     "nota": "Recomenda hooks, skills e MCP para o projeto."
+    },
+    {
+     "id": "build",
+     "etapa": "Planejar e construir",
+     "principal": "replica-skill",
+     "alternativas": [],
+     "nota": "No app Claude; no Claude Code, o próprio Claude constrói."
+    },
+    {
+     "id": "design",
+     "etapa": "Design",
+     "principal": "impeccable",
+     "alternativas": [
+      "taste-skill",
+      "frontend-design"
+     ],
+     "nota": ""
+    },
+    {
+     "id": "tokens",
+     "etapa": "Economia de tokens",
+     "principal": "ponytail",
+     "alternativas": [
+      "headroom",
+      "claude-mem"
+     ],
+     "nota": ""
+    },
+    {
+     "id": "servicos",
+     "etapa": "Serviços prontos (opcional)",
+     "principal": null,
+     "alternativas": [
+      "cal-diy",
+      "chatwoot",
+      "openproject",
+      "appflowy"
+     ],
+     "nota": "Agenda, atendimento, gestão, notas."
+    },
+    {
+     "id": "lancamento",
+     "etapa": "Vídeo de lançamento (opcional)",
+     "principal": null,
+     "alternativas": [
+      "product-launch-motion"
+     ],
+     "nota": ""
+    },
+    {
+     "id": "reserva",
+     "etapa": "Modelos grátis de reserva (opcional)",
+     "principal": null,
+     "alternativas": [
+      "omniroute",
+      "freellmapi"
+     ],
+     "nota": ""
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "tipo",
+     "pergunta": "O que vai construir?",
+     "tipo": "escolha",
+     "padrao": "landing",
+     "opcoes": [
+      {
+       "valor": "landing",
+       "rotulo": "Landing page"
+      },
+      {
+       "valor": "site",
+       "rotulo": "Site com várias páginas"
+      },
+      {
+       "valor": "app",
+       "rotulo": "App / SaaS"
+      },
+      {
+       "valor": "clone",
+       "rotulo": "Clone de um app existente"
+      }
+     ]
+    },
+    {
+     "id": "tokens",
+     "pergunta": "Quer economizar tokens desde o início?",
+     "tipo": "escolha",
+     "padrao": "ponytail",
+     "opcoes": [
+      {
+       "valor": "ponytail",
+       "rotulo": "Sim, Ponytail (menos código)",
+       "escolhe": {
+        "tokens": "ponytail"
+       }
+      },
+      {
+       "valor": "mem",
+       "rotulo": "Sim, Ponytail + memória (Claude-Mem)",
+       "escolhe": {
+        "tokens": "ponytail",
+        "memoria": "claude-mem"
+       }
+      },
+      {
+       "valor": "nao",
+       "rotulo": "Não agora",
+       "escolhe": {
+        "tokens": null
+       }
+      }
+     ]
+    },
+    {
+     "id": "lancamento",
+     "pergunta": "Vai precisar de vídeo de lançamento?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não",
+       "escolhe": {
+        "lancamento": null
+       }
+      },
+      {
+       "valor": "sim",
+       "rotulo": "Sim (Product Launch Motion)",
+       "escolhe": {
+        "lancamento": "product-launch-motion"
+       }
+      }
+     ]
+    },
+    {
+     "id": "marca",
+     "pergunta": "Cores e fonte da marca (ex.: dourado #D4AE5C sobre preto, fonte Inter)",
+     "tipo": "texto",
+     "padrao": "dourado #D4AE5C sobre preto, logo TR"
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "docs",
+    "design",
+    "src",
+    "videos"
    ],
    "passos": [
-    "Antes de instalar qualquer skill ou plugin de terceiros, passe o SkillSpector nele.",
-    "Recon do app de referência → arquitetura → design → build → backend → testes → marca → lançamento → deploy (replica-skill).",
-    "Design com Impeccable ou Taste Skill para fugir da cara de IA.",
-    "Serviços open source onde precisaria de SaaS: agenda (Cal.diy), atendimento (Chatwoot), gestão (OpenProject).",
-    "Se o consumo de tokens pesar: Ponytail (menos código e menos tokens), Headroom e Claude-Mem; para modelos grátis de reserva, OmniRoute (ou FreeLLMAPI).",
-    "Vídeo de lançamento com Product Launch Motion."
+    "No Claude Code, peça: \"recomende automações para este projeto\" (Claude Code Setup).",
+    "Planeje com o Claude (ou use o pacote replica no app para clones).",
+    "Construa com o Impeccable revisando o visual a cada tela.",
+    "Use Cal.diy/Chatwoot onde precisaria de SaaS pago.",
+    "Publique e, se quiser, faça o vídeo de lançamento."
    ],
-   "prompt": "Novo projeto: app do Tempo de Reprogramar. Monte o portfólio de ferramentas a partir do manual e comece pelo replica-recon.",
+   "prompt": "Leia o CLAUDE.md. Vamos construir a landing page do projeto: proponha estrutura, textos e design com a marca em marca.md, me mostre antes de codar, e use /polish do Impeccable ao final de cada tela.",
    "fontes": [
     "R6",
     "R7",
     "R9",
     "R15"
-   ]
+   ],
+   "ferramentas": [
+    "skillspector",
+    "claude-code-setup",
+    "replica-skill",
+    "impeccable",
+    "taste-skill",
+    "frontend-design",
+    "ponytail",
+    "headroom",
+    "claude-mem",
+    "cal-diy",
+    "chatwoot",
+    "openproject",
+    "appflowy",
+    "product-launch-motion",
+    "omniroute",
+    "freellmapi"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W6"
+  },
+  {
+   "id": "W5",
+   "grupo": "gestao",
+   "recomendado": true,
+   "nome": "Instagram no piloto automático, com aprovação",
+   "para": "Planejar a semana, produzir, agendar e aprender com as métricas, sempre com você aprovando.",
+   "resultado": "7 posts por semana planejados com base em tendências e nas suas métricas, agendados no Metricool.",
+   "custo": "Grátis + plano Metricool",
+   "setup": "1 tarde",
+   "etapas": [
+    {
+     "id": "seguranca",
+     "etapa": "Segurança",
+     "principal": "skillspector",
+     "alternativas": [],
+     "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+    },
+    {
+     "id": "pesquisa",
+     "etapa": "Pesquisa de tendências",
+     "principal": "agent-reach",
+     "alternativas": [],
+     "nota": "Reddit, YouTube e X sem pagar API."
+    },
+    {
+     "id": "estrategia",
+     "etapa": "Estratégia e roteiros",
+     "principal": "instagram-agent-skill",
+     "alternativas": [],
+     "nota": "26 fórmulas de gancho, revisor de legenda."
+    },
+    {
+     "id": "producao",
+     "etapa": "Produção",
+     "principal": "hyperframes",
+     "alternativas": [
+      "remotion"
+     ],
+     "nota": "Usa o workflow W2 para os vídeos."
+    },
+    {
+     "id": "agenda",
+     "etapa": "Agendar e medir",
+     "principal": "metricool",
+     "alternativas": [],
+     "nota": "Conector já ligado."
+    },
+    {
+     "id": "painel",
+     "etapa": "Painel de inteligência",
+     "principal": null,
+     "alternativas": [
+      "gravity-blueprint"
+     ],
+     "nota": "No app Claude."
+    }
+   ],
+   "perguntas": [
+    {
+     "id": "nome",
+     "pergunta": "Nome do projeto (vira o nome da pasta)",
+     "tipo": "texto",
+     "padrao": "meu-projeto"
+    },
+    {
+     "id": "redes",
+     "pergunta": "Quais redes?",
+     "tipo": "escolha",
+     "padrao": "ig",
+     "opcoes": [
+      {
+       "valor": "ig",
+       "rotulo": "Instagram"
+      },
+      {
+       "valor": "ig-yt",
+       "rotulo": "Instagram + YouTube Shorts"
+      },
+      {
+       "valor": "todas",
+       "rotulo": "Instagram + YouTube + TikTok"
+      }
+     ]
+    },
+    {
+     "id": "frequencia",
+     "pergunta": "Quantos posts por semana?",
+     "tipo": "texto",
+     "padrao": "7"
+    },
+    {
+     "id": "pesquisa",
+     "pergunta": "Pesquisar tendências na internet (Agent Reach)?",
+     "tipo": "escolha",
+     "padrao": "sim",
+     "opcoes": [
+      {
+       "valor": "sim",
+       "rotulo": "Sim",
+       "escolhe": {
+        "pesquisa": "agent-reach"
+       }
+      },
+      {
+       "valor": "nao",
+       "rotulo": "Não",
+       "escolhe": {
+        "pesquisa": null
+       }
+      }
+     ]
+    },
+    {
+     "id": "pago",
+     "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+     "tipo": "escolha",
+     "padrao": "nao",
+     "opcoes": [
+      {
+       "valor": "nao",
+       "rotulo": "Não, só grátis"
+      },
+      {
+       "valor": "perguntar",
+       "rotulo": "Só com a minha aprovação, caso a caso"
+      }
+     ]
+    }
+   ],
+   "pastas": [
+    "pesquisa",
+    "roteiros",
+    "videos",
+    "relatorios"
+   ],
+   "passos": [
+    "Peça a análise do perfil e dos 20 melhores posts + tendências do nicho.",
+    "Gere o plano da semana (gancho, ritmo, legenda, CTA).",
+    "Produza os vídeos com o W2.",
+    "Aprove; o Claude agenda no Metricool.",
+    "Toda semana: ler métricas e repetir o que funcionou."
+   ],
+   "prompt": "Leia o CLAUDE.md. Pesquise o que está em alta sobre autodesenvolvimento (Reddit, YouTube, X), analise as métricas dos últimos 30 dias no Metricool e monte 7 roteiros para a próxima semana. Não agende nada sem minha confirmação.",
+   "fontes": [
+    "R5",
+    "R15"
+   ],
+   "ferramentas": [
+    "skillspector",
+    "agent-reach",
+    "instagram-agent-skill",
+    "hyperframes",
+    "remotion",
+    "metricool",
+    "gravity-blueprint"
+   ],
+   "comando": "python scripts/novo_projeto.py --workflow W5"
   }
  ],
+ "prerequisitos": {
+  "python": {
+   "nome": "Python 3",
+   "verificar": "python --version",
+   "cmd": {
+    "windows": [
+     "winget install --id Python.Python.3.12 -e"
+    ],
+    "mac": [
+     "brew install python@3.12"
+    ],
+    "linux": [
+     "sudo apt-get install -y python3 python3-pip"
+    ]
+   }
+  },
+  "node": {
+   "nome": "Node.js (npx)",
+   "verificar": "npx --version",
+   "cmd": {
+    "windows": [
+     "winget install --id OpenJS.NodeJS.LTS -e"
+    ],
+    "mac": [
+     "brew install node"
+    ],
+    "linux": [
+     "sudo apt-get install -y nodejs npm"
+    ]
+   }
+  },
+  "git": {
+   "nome": "Git",
+   "verificar": "git --version",
+   "cmd": {
+    "windows": [
+     "winget install --id Git.Git -e"
+    ],
+    "mac": [
+     "xcode-select --install"
+    ],
+    "linux": [
+     "sudo apt-get install -y git"
+    ]
+   }
+  },
+  "uv": {
+   "nome": "uv (instalador de ferramentas Python)",
+   "verificar": "uv --version",
+   "cmd": {
+    "windows": [
+     "powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\""
+    ],
+    "mac": [
+     "curl -LsSf https://astral.sh/uv/install.sh | sh"
+    ],
+    "linux": [
+     "curl -LsSf https://astral.sh/uv/install.sh | sh"
+    ]
+   }
+  },
+  "claude": {
+   "nome": "Claude Code",
+   "verificar": "claude --version",
+   "cmd": {
+    "all": [
+     "npm install -g @anthropic-ai/claude-code"
+    ]
+   }
+  },
+  "ffmpeg": {
+   "nome": "FFmpeg",
+   "verificar": "ffmpeg -version",
+   "cmd": {
+    "windows": [
+     "winget install --id Gyan.FFmpeg -e"
+    ],
+    "mac": [
+     "brew install ffmpeg"
+    ],
+    "linux": [
+     "sudo apt-get install -y ffmpeg"
+    ]
+   }
+  }
+ },
  "descartados": [
   {
    "id": "escritorio-agentes",

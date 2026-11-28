@@ -620,13 +620,19 @@ footer{color:var(--muted)!important}
 .wf-more{margin-top:14px}
 .wf-more .tabs{margin-top:0;padding-top:0;border-top:0!important}
 @media(max-width:600px){.sn:not(:last-child):after{display:none}.sline{gap:6px}.sn-b{padding:5px 10px 5px 5px}.sn-t b{max-width:120px}}
+
+/* logo C: palavra */
+.wm{display:inline-flex;align-items:center;gap:7px;text-decoration:none!important;color:#000!important;margin-right:auto}
+.wm-t{font:900 24px/1 "Archivo",Inter,Arial,sans-serif;font-variation-settings:"wdth" 125;letter-spacing:-.04em}
+.wm-b{display:inline-grid;place-items:center;height:22px;padding:0 7px;border-radius:6px;background:var(--red);color:#fff;font:800 13px/1 "Archivo",Inter,Arial,sans-serif;letter-spacing:.02em}
+@media(max-width:700px){.wm-t{font-size:21px}}
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2710%27 y=%2744%27 font-family=%27Arial%27 font-weight=%27900%27 font-size=%2730%27 fill=%27%23fff%27%3EE2%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <canvas id="fx"></canvas><div class="bg-grid"></div><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="progress" id="prog"></div><div class="toast" id="toast"></div>
 <header><div class="top">
-  <div class="logo" aria-label="E2Studio IA"><svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 9H7v22h10M7 20h8"/><path stroke="#e3242b" d="M22 13.5a5.5 5.5 0 0 1 11 0c0 5-11 9.5-11 17.5h11"/></svg></div>
-  <div class="brand"><h1>E2Studio IA</h1><p id="sub"></p></div>
+  <a class="wm" href="#inicio" aria-label="E2Studio IA, início"><span class="wm-t">E2Studio</span><span class="wm-b">IA</span></a><p id="sub" hidden></p>
   <nav>
     <button data-v="inicio" class="on"><span class="navi" data-i="sparkles"></span>Início</button>
     <button data-v="catalogo"><span class="navi" data-i="grid-2x2"></span>Catálogo</button>
@@ -960,7 +966,7 @@ function renderHome(){
   $('#h-emp').querySelectorAll('.pl').forEach(b=>b.onclick=()=>goEmp(b.dataset.e));
   $('#h-cat').innerHTML=Object.entries(D.categorias).map(([k,c])=>{const n=T.filter(t=>t.categoria===k).length;return n?`<button class="li" data-c="${k}">${ic(CAT_IC[k],18)}<span>${esc(c.nome)}</span><em>${n}</em></button>`:''}).join('');
   $('#h-cat').querySelectorAll('.li').forEach(b=>b.onclick=()=>goCat(b.dataset.c));
-  document.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.go)});
+  document.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.go)});document.querySelector('.wm').onclick=e=>{e.preventDefault();show('inicio')};
   document.querySelectorAll('[data-i]').forEach(x=>{if(!x.innerHTML)x.innerHTML=ic(x.dataset.i,x.classList.contains('phi')?22:16)});
   // busca global
   const IDX=[...T.map(t=>({k:'f',id:t.id,n:t.nome,s:D.categorias[t.categoria].nome,h:[t.nome,t.descricao,t.tags.join(' '),t.github?.repo||''].join(' ').toLowerCase(),i:CAT_IC[t.categoria]})),

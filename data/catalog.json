@@ -5283,6 +5283,87 @@
         }
       ],
       "empregos": []
+    },
+    {
+      "id": "hypit",
+      "nome": "Hypit",
+      "categoria": "skill",
+      "area": "D",
+      "descricao": "Clona a estrutura de um vídeo viral com o agente: assiste a referência, entende por que prende a atenção e remonta tudo (roteiro, legendas, B-roll, efeitos) para gerar variações. Também cria do zero a partir de modelos.",
+      "custo": "Grátis",
+      "custo_detalhe": "Software grátis (licença Apache 2.0 modificada: uso comercial próprio e para clientes liberado; revender ou oferecer como SaaS exige licença). Modelos de geração (vídeo, imagem, voz) são opcionais e cobrados à parte",
+      "onde_roda": "Claude Code ou Codex + Node 22.15 e pnpm",
+      "status": "Novo",
+      "confianca": "Verificado",
+      "fontes": [
+        "R20"
+      ],
+      "workflows": [
+        "W2",
+        "W1"
+      ],
+      "github": {
+        "repo": "hypit-ai/hypit",
+        "url": "https://github.com/hypit-ai/hypit",
+        "stars": 31782,
+        "forks": 3757,
+        "license": "Hypit Open Source (Apache 2.0 com condições)",
+        "updated": "2026-11-25",
+        "created": "2026-07-29",
+        "owner": "hypit-ai",
+        "owner_url": "https://github.com/hypit-ai",
+        "owner_type": "Organization",
+        "homepage": "https://hypit.ai",
+        "checked": "2026-11-28"
+      },
+      "site": "https://hypit.ai",
+      "criador": {
+        "nome": "hypit-ai",
+        "url": "https://github.com/hypit-ai"
+      },
+      "instalar": "npx skills add hypit-ai/hypit -g",
+      "imagens": [
+        "assets/img/hypit-1.jpg",
+        "https://github.com/user-attachments/assets/981c28e8-ddab-4164-85bc-03b5d71275dc"
+      ],
+      "tags": [
+        "vídeo viral",
+        "clonar formato",
+        "variações",
+        "legendas",
+        "b-roll",
+        "ugc",
+        "podcast"
+      ],
+      "instalacao": {
+        "modo": "terminal",
+        "requer": [
+          "node"
+        ],
+        "cmd": {
+          "all": [
+            "npx skills add hypit-ai/hypit -g"
+          ]
+        },
+        "verificar": null,
+        "scan": "https://github.com/hypit-ai/hypit",
+        "nota": "Na primeira vez, o agente prepara o executável do Hypit. SkillSpector (28/11/2026): risco médio, sem achados críticos. Use só rostos e vozes com autorização; não clone conteúdo protegido de terceiros."
+      },
+      "skills_destaque": [
+        {
+          "nome": "Clonar um viral",
+          "comando": "hypit",
+          "faz": "Recebe um vídeo de referência e remonta a estrutura com o seu tema, sem copiar o conteúdo.",
+          "prompt": "Use a hypit. Referência: [arquivo ou link do vídeo]. Quero a mesma estrutura de gancho e ritmo, mas sobre [tema], com legendas karaokê e sem gerar vídeo pago: só motion graphics e imagens grátis. Mostre o roteiro antes de renderizar.",
+          "dica": "Comece sem modelos de geração pagos; o Hypit monta legendas e motion graphics em código."
+        }
+      ],
+      "empregos": [
+        "marketing",
+        "studio",
+        "criador",
+        "influencer"
+      ]
     }
   ],
   "fontes": [
@@ -5505,6 +5586,18 @@
       "engajamento": "Escola com +35.000 alunos",
       "resumo": "Growth · 14 skills que vendem sem achismo. Pacotes Marketing Skills, Sales e Customer Support: posicionamento, oferta, preço, prospecção, venda e retenção.",
       "imagem": "assets/refs/human-growth.jpg"
+    },
+    {
+      "id": "R20",
+      "data": "2026-11-28",
+      "publicado": "2026-07-29",
+      "autor": "Indicação do usuário (hypit-ai)",
+      "perfil": "https://github.com/hypit-ai",
+      "url": "https://github.com/hypit-ai/hypit",
+      "plataforma": "GitHub",
+      "engajamento": "31,8 mil estrelas",
+      "resumo": "Hypit: skill que clona a estrutura de um vídeo viral (roteiro, legendas, B-roll, efeitos) e gera variações com o agente.",
+      "imagem": "assets/img/hypit-1.jpg"
     }
   ],
   "workflows": [
@@ -5537,9 +5630,10 @@
           "etapa": "Motor de vídeo",
           "principal": "hyperframes",
           "alternativas": [
-            "remotion"
+            "remotion",
+            "hypit"
           ],
-          "nota": "HyperFrames usa HTML: o Claude acerta mais rápido."
+          "nota": "HyperFrames usa HTML: o Claude acerta mais rápido. Para clonar a estrutura de um viral, use o Hypit."
         },
         {
           "id": "estilo",
@@ -5755,21 +5849,22 @@
         "R15"
       ],
       "ferramentas": [
-        "skillspector",
-        "hyperframes",
-        "remotion",
-        "lemo-opuscar",
-        "bang-motion",
-        "motion-graphics-skills",
-        "claude-drawing-skill",
         "animate-cth9191",
-        "lottie-motion-design-skill",
+        "bang-motion",
+        "claude-drawing-skill",
+        "elevenlabs",
+        "ffmpeg",
+        "hyperframes",
+        "hypit",
         "impeccable",
+        "lemo-opuscar",
+        "lottie-motion-design-skill",
+        "motion-graphics-skills",
+        "remotion",
+        "skillspector",
         "taste-skill",
         "voicestudio",
-        "elevenlabs",
-        "whisper",
-        "ffmpeg"
+        "whisper"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W2"
     },
@@ -5805,7 +5900,8 @@
           "etapa": "Motor de vídeo",
           "principal": "hyperframes",
           "alternativas": [
-            "remotion"
+            "remotion",
+            "hypit"
           ],
           "nota": ""
         },
@@ -5952,15 +6048,16 @@
         "R13"
       ],
       "ferramentas": [
-        "skillspector",
+        "claude-remotion-skill",
+        "ffmpeg",
         "herk-edit-kit",
         "human-edit",
-        "claude-remotion-skill",
         "hyperframes",
+        "hypit",
         "remotion",
+        "skillspector",
         "whisper",
-        "yt-dlp",
-        "ffmpeg"
+        "yt-dlp"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W1"
     },
@@ -6100,18 +6197,18 @@
       "prompt": "Transforme esta cena em storyboard e depois em clipes de até 15 s com prompts: um homem acorda às 5h, olha o espelho e decide mudar. Clima de filme, luz prática, câmera na mão.",
       "fontes": [],
       "ferramentas": [
-        "storyboard-cinematografico",
-        "diretor-de-cinema",
-        "diretor-de-animacao",
-        "da-historia-aos-clipes",
         "character-sheet-studio",
-        "personagens-com-cara-de-filme",
+        "da-historia-aos-clipes",
+        "diretor-de-animacao",
+        "diretor-de-cinema",
+        "ffmpeg",
         "gta-scene-director",
-        "wan-scene-director",
         "ltx",
         "open-higgsfield",
-        "ffmpeg",
-        "remotion"
+        "personagens-com-cara-de-filme",
+        "remotion",
+        "storyboard-cinematografico",
+        "wan-scene-director"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W4"
     },
@@ -6285,14 +6382,14 @@
         "R14"
       ],
       "ferramentas": [
-        "skillspector",
-        "openmontage",
+        "elevenlabs",
+        "ffmpeg",
         "longcat-avatar",
         "ltx",
+        "openmontage",
+        "skillspector",
         "voicestudio",
-        "elevenlabs",
-        "whisper",
-        "ffmpeg"
+        "whisper"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W3"
     },
@@ -6467,19 +6564,19 @@
       ],
       "lacuna": "Ainda não há no catálogo um gerador de imagem grátis e local para fotos realistas. Mande um link de um para preencher esta etapa.",
       "ferramentas": [
-        "skillspector",
-        "remotion",
-        "hyperframes",
-        "social-media-skills",
-        "impeccable",
-        "taste-skill",
+        "character-sheet-studio",
         "claude-drawing-skill",
         "huashu-art-motion",
-        "photoshooting",
-        "character-sheet-studio",
+        "hyperframes",
+        "impeccable",
         "personagens-com-cara-de-filme",
-        "trapper-aesthetic",
-        "revisor-de-produto"
+        "photoshooting",
+        "remotion",
+        "revisor-de-produto",
+        "skillspector",
+        "social-media-skills",
+        "taste-skill",
+        "trapper-aesthetic"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W7"
     },
@@ -6727,25 +6824,25 @@
         "R18"
       ],
       "ferramentas": [
-        "skillspector",
-        "claude-code-setup",
-        "kwp-product-management",
-        "ui-craft",
         "agent-skills",
-        "replica-skill",
-        "impeccable",
-        "taste-skill",
-        "kwp-design",
-        "frontend-design",
-        "kwp-engineering",
-        "ponytail",
-        "headroom",
-        "claude-mem",
+        "appflowy",
         "cal-diy",
         "chatwoot",
+        "claude-code-setup",
+        "claude-mem",
+        "frontend-design",
+        "headroom",
+        "impeccable",
+        "kwp-design",
+        "kwp-engineering",
+        "kwp-product-management",
         "openproject",
-        "appflowy",
-        "product-launch-motion"
+        "ponytail",
+        "product-launch-motion",
+        "replica-skill",
+        "skillspector",
+        "taste-skill",
+        "ui-craft"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W6"
     },
@@ -6908,14 +7005,14 @@
         "R17"
       ],
       "ferramentas": [
-        "skillspector",
-        "social-media-skills",
         "agent-reach",
-        "instagram-agent-skill",
+        "gravity-blueprint",
         "hyperframes",
-        "remotion",
+        "instagram-agent-skill",
         "metricool",
-        "gravity-blueprint"
+        "remotion",
+        "skillspector",
+        "social-media-skills"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W5"
     },
@@ -7093,12 +7190,12 @@
         "R19"
       ],
       "ferramentas": [
-        "skillspector",
-        "marketing-skills-ch",
-        "kwp-sales",
         "agent-reach",
+        "kwp-customer-support",
         "kwp-marketing",
-        "kwp-customer-support"
+        "kwp-sales",
+        "marketing-skills-ch",
+        "skillspector"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W8"
     },
@@ -7231,13 +7328,13 @@
         "R16"
       ],
       "ferramentas": [
-        "skillspector",
-        "kwp-productivity",
-        "kwp-operations",
-        "kwp-zapier",
         "agent-skills",
+        "kwp-operations",
         "kwp-plugin-management",
-        "skill-creator"
+        "kwp-productivity",
+        "kwp-zapier",
+        "skill-creator",
+        "skillspector"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W9"
     }
@@ -7397,6 +7494,10 @@
         {
           "id": "cal-diy",
           "papel": "Agenda de reuniões com leads"
+        },
+        {
+          "id": "hypit",
+          "papel": "Testar várias versões de um anúncio em vídeo"
         }
       ],
       "workflows": [
@@ -7664,6 +7765,10 @@
         {
           "id": "kwp-operations",
           "papel": "Processo e rotina do estúdio"
+        },
+        {
+          "id": "hypit",
+          "papel": "Produção de variações a partir de um vídeo de referência"
         }
       ],
       "workflows": [
@@ -7704,6 +7809,10 @@
         {
           "id": "gravity-blueprint",
           "papel": "O que funcionou e por quê"
+        },
+        {
+          "id": "hypit",
+          "papel": "Clona a estrutura de vídeos virais e gera variações"
         }
       ],
       "extras": [
@@ -7853,6 +7962,10 @@
         {
           "id": "kwp-zapier",
           "papel": "Leva propostas para planilha e WhatsApp"
+        },
+        {
+          "id": "hypit",
+          "papel": "Variações de vídeos no formato que já viralizou"
         }
       ],
       "workflows": [

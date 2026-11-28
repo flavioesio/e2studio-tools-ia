@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **86 ferramentas · 9 workflows · 18 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **87 ferramentas · 9 workflows · 19 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -38,6 +38,7 @@ Marketing vive de mensagem, pesquisa e número. Aqui ficam as ferramentas que po
 | Para ir além | Zapier (plugin) | Liga Gmail, Planilhas e WhatsApp |
 | Para ir além | Chatwoot | Atendimento multicanal |
 | Para ir além | Cal.diy | Agenda de reuniões com leads |
+| Para ir além | Hypit | Testar várias versões de um anúncio em vídeo |
 
 ### Programação
 
@@ -136,6 +137,7 @@ Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vári
 | Para ir além | Cap | Gravação de tela |
 | Para ir além | OpenProject | Gestão das entregas |
 | Para ir além | Operations (Anthropic) | Processo e rotina do estúdio |
+| Para ir além | Hypit | Produção de variações a partir de um vídeo de referência |
 
 ### Criador de Conteúdo
 
@@ -153,6 +155,7 @@ O criador publica com frequência e muitas vezes sozinho. Precisa de ideia, rote
 | Essencial | human-edit | Edição do vídeo falado |
 | Essencial | Whisper (OpenAI) | Legendas |
 | Essencial | gravity-blueprint | O que funcionou e por quê |
+| Essencial | Hypit | Clona a estrutura de vídeos virais e gera variações |
 | Para ir além | bang-motion | Aberturas e vinhetas |
 | Para ir além | Herk Edit Kit (Nate Herk) | Cortes guiados pela transcrição |
 | Para ir além | LongCat Video Avatar | Avatar falando a partir de foto |
@@ -203,6 +206,7 @@ O influencer é a própria marca e vive de constância, relacionamento e parceri
 | Para ir além | VoiceStudio | Clone da sua voz, local |
 | Para ir além | Cal.diy | Agenda de publis e reuniões |
 | Para ir além | Zapier (plugin) | Leva propostas para planilha e WhatsApp |
+| Para ir além | Hypit | Variações de vídeos no formato que já viralizou |
 
 ## Workflows por objetivo
 
@@ -215,7 +219,7 @@ Vídeo curto pronto (9:16 e/ou 16:9) com texto animado, visual da marca, legenda
 | --- | --- | --- |
 | Segurança | SkillSpector (NVIDIA) | — |
 | Roteiro | O próprio Claude escreve a partir do tema. | — |
-| Motor de vídeo | HyperFrames (HeyGen) | Remotion |
+| Motor de vídeo | HyperFrames (HeyGen) | Remotion, Hypit |
 | Estilo e animação | Lemo Opuscar | bang-motion, Motion Graphics Skills, claude-drawing-skill, Animate, Lottie Motion Design Skill (LottieFiles) |
 | Qualidade visual | Impeccable | Taste Skill |
 | Narração (opcional) | opcional | VoiceStudio, ElevenLabs (conector) |
@@ -231,7 +235,7 @@ Vídeo editado em 9:16 com o seu estilo salvo como skill para os próximos.
 | --- | --- | --- |
 | Segurança | SkillSpector (NVIDIA) | — |
 | Edição guiada | Herk Edit Kit (Nate Herk) | human-edit, Claude Remotion Skill |
-| Motor de vídeo | HyperFrames (HeyGen) | Remotion |
+| Motor de vídeo | HyperFrames (HeyGen) | Remotion, Hypit |
 | Legendas | Whisper (OpenAI) | — |
 | Baixar referências | yt-dlp | — |
 | Cortar e exportar | FFmpeg | — |
@@ -362,6 +366,7 @@ Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a
 | --- | --- | --- | --- | --- | --- | --- |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Design e qualidade visual | Grátis | 122.6k | 2026-11-26 | Novo | Dá "bom gosto" ao agente: direção de arte, imagens de referência e conferência no navegador, em vez de páginas genéricas de IA. |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Design e qualidade visual | Grátis | 118.4k | 2026-11-28 | Novo | Vocabulário de design para o agente: comandos para polir e ousar, revisão com critique e audit, e regras que barram visual genérico de IA antes de publicar. |
+| [Hypit](https://github.com/hypit-ai/hypit) | Produção completa | Grátis | 31.8k | 2026-11-25 | Novo | Clona a estrutura de um vídeo viral com o agente: assiste a referência, entende por que prende a atenção e remonta tudo (roteiro, legendas, B-roll, efeitos) para gerar variações. Também cria do zero a partir de modelos. |
 | [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Skills de motion e animação | Grátis | 22.4k | 2026-11-26 | Novo | Caixa de estilos de filme feitos em código para o Claude Code: 99 estilos prontos (aquarela, cinema, colagem…) e a opção de criar o seu. Cada estilo é um prompt de estilo + um filme demo feito só com código, sem modelo de vídeo. |
 | [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Instagram e distribuição | Grátis | 10.1k | 2026-09-13 | Novo | Treze skills que tocam uma conta de Instagram: Reels a partir de 26 fórmulas de gancho pontuadas, pesquisa viral, revisor de legenda e humanizador de texto. |
 | [Remotion Skills (oficial)](https://github.com/remotion-dev/skills) | Skills de motion e animação | Grátis | 8.2k | 2026-11-24 | Instalado (parcial) | Skills oficiais de agente do Remotion. O plugin remotion instalado aqui já cobre a maior parte. |
@@ -500,6 +505,7 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R20 | 2026-11-28 | Indicação do usuário (hypit-ai) | [GitHub](https://github.com/hypit-ai/hypit) | Hypit: skill que clona a estrutura de um vídeo viral (roteiro, legendas, B-roll, efeitos) e gera variações com o agente. |
 | R19 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/growth) | Growth · 14 skills que vendem sem achismo. Pacotes Marketing Skills, Sales e Customer Support: posicionamento, oferta, preço, prospecção, venda e retenção. |
 | R18 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/build) | Build · 15 skills que constroem sem código. Pacotes Agent Skills, UI Craft, Product Management, Design e Engineering: especificar, construir, polir, testar e documentar. |
 | R17 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/create) | Create · 12 skills que criam na sua voz. Pacotes Social Media Skills, Marketing e Taste Skill: voz, ideias, texto, roteiro de reels, capa e campanha. |

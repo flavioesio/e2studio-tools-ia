@@ -1,0 +1,2673 @@
+{
+ "atualizado": "2026-11-28",
+ "versao": 1,
+ "categorias": {
+  "A": {
+   "nome": "Motores de vídeo por código",
+   "desc": "A base que transforma código em vídeo."
+  },
+  "B": {
+   "nome": "Skills de motion e animação",
+   "desc": "Ensinam o Claude a animar bem em cima dos motores."
+  },
+  "C": {
+   "nome": "Edição e pós-produção",
+   "desc": "Cortes, legendas, conversão e gravação."
+  },
+  "D": {
+   "nome": "Produção completa",
+   "desc": "Pipelines que vão da ideia ao vídeo final."
+  },
+  "E": {
+   "nome": "Vídeo e avatar com IA",
+   "desc": "Gerar imagem em movimento e falar sem aparecer."
+  },
+  "F": {
+   "nome": "Voz e narração",
+   "desc": "Clonagem, síntese e ditado."
+  },
+  "G": {
+   "nome": "Prompts de vídeo e cinema",
+   "desc": "Direção de cena para geradores como Seedance."
+  },
+  "H": {
+   "nome": "Instagram e distribuição",
+   "desc": "Planejar, publicar e medir."
+  },
+  "I": {
+   "nome": "Design e qualidade visual",
+   "desc": "Evitar a cara de IA genérica."
+  },
+  "J": {
+   "nome": "Produtividade do Claude Code",
+   "desc": "Memória, tokens, custo e skills."
+  },
+  "K": {
+   "nome": "Alternativas open source a SaaS",
+   "desc": "Trocas grátis para ferramentas pagas."
+  },
+  "L": {
+   "nome": "Clonar apps",
+   "desc": "Do mapeamento ao deploy."
+  }
+ },
+ "ferramentas": [
+  {
+   "id": "remotion",
+   "nome": "Remotion",
+   "categoria": "A",
+   "tipo": "Motor / biblioteca",
+   "descricao": "Cria vídeos em React: cenas, textos, gráficos e legendas viram código e são renderizados em MP4. Já instalado aqui como plugin com 13 skills.",
+   "custo": "Grátis",
+   "custo_detalhe": "Grátis para pessoa física e empresas pequenas; licença paga para empresas maiores",
+   "onde_roda": "Claude Code + Node",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "R4",
+    "R6",
+    "R10",
+    "R13"
+   ],
+   "workflows": [
+    "W1",
+    "W2"
+   ],
+   "github": {
+    "repo": "remotion-dev/remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "stars": 76314,
+    "forks": 6550,
+    "license": "Licença própria",
+    "updated": "2026-11-28",
+    "created": "2020-06-23",
+    "owner": "remotion-dev",
+    "owner_url": "https://github.com/remotion-dev",
+    "owner_type": "Organization",
+    "homepage": "https://remotion.dev",
+    "checked": "2026-11-28"
+   },
+   "site": "https://remotion.dev",
+   "criador": {
+    "nome": "remotion-dev",
+    "url": "https://github.com/remotion-dev"
+   },
+   "instalar": "npx create-video@latest",
+   "imagens": [
+    "https://remotion.media/homepage/readme-hero-light-f7ec8ed9562c.webp"
+   ],
+   "tags": []
+  },
+  {
+   "id": "hyperframes",
+   "nome": "HyperFrames (HeyGen)",
+   "categoria": "A",
+   "tipo": "Motor / biblioteca",
+   "descricao": "Editor de vídeo open source feito para agentes: você (ou o Claude) escreve HTML e ele renderiza MP4. Animações GSAP, legendas, narração, visual que reage ao áudio e site que vira vídeo. Tem app Studio grátis.",
+   "custo": "Grátis",
+   "custo_detalhe": "Open source; o plano Pro do Studio adiciona modelos de vídeo, voz e música da HeyGen",
+   "onde_roda": "Claude Code + Node; também plugin e conector do Claude",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R4",
+    "R6",
+    "R8",
+    "R13"
+   ],
+   "workflows": [
+    "W1",
+    "W2"
+   ],
+   "github": {
+    "repo": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "stars": 91941,
+    "forks": 8573,
+    "license": "Apache-2.0",
+    "updated": "2026-11-28",
+    "created": "2026-03-10",
+    "owner": "heygen-com",
+    "owner_url": "https://github.com/heygen-com",
+    "owner_type": "Organization",
+    "homepage": "https://hyperframes.studio",
+    "checked": "2026-11-28"
+   },
+   "site": "https://hyperframes.studio",
+   "criador": {
+    "nome": "heygen-com",
+    "url": "https://github.com/heygen-com"
+   },
+   "instalar": "npx skills add heygen-com/hyperframes",
+   "imagens": [
+    "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+    "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp"
+   ],
+   "tags": []
+  },
+  {
+   "id": "gsap",
+   "nome": "GSAP",
+   "categoria": "A",
+   "tipo": "Motor / biblioteca",
+   "descricao": "Biblioteca de animação para a web. É o motor das animações dentro do HyperFrames.",
+   "custo": "Grátis",
+   "custo_detalhe": "Grátis, inclusive os plugins",
+   "onde_roda": "Navegador / Node",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "greensock/GSAP",
+    "url": "https://github.com/greensock/GSAP",
+    "stars": 31416,
+    "forks": 2482,
+    "license": "Licença própria (grátis)",
+    "updated": "2026-11-04",
+    "created": "2012-09-21",
+    "owner": "greensock",
+    "owner_url": "https://github.com/greensock",
+    "owner_type": "Organization",
+    "homepage": "https://gsap.com",
+    "checked": "2026-11-28"
+   },
+   "site": "https://gsap.com",
+   "criador": {
+    "nome": "greensock",
+    "url": "https://github.com/greensock"
+   },
+   "instalar": null,
+   "imagens": [
+    "https://gsap.com/GSAP-share-image.png"
+   ],
+   "tags": []
+  },
+  {
+   "id": "lottie-web",
+   "nome": "Lottie Web",
+   "categoria": "A",
+   "tipo": "Motor / biblioteca",
+   "descricao": "Toca animações exportadas do After Effects (arquivos JSON) na web, Android, iOS e React Native.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Navegador",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "airbnb/lottie-web",
+    "url": "https://github.com/airbnb/lottie-web",
+    "stars": 32642,
+    "forks": 2996,
+    "license": "MIT",
+    "updated": "2025-09-01",
+    "created": "2015-02-20",
+    "owner": "airbnb",
+    "owner_url": "https://github.com/airbnb",
+    "owner_type": "Organization",
+    "homepage": "http://airbnb.io/lottie/",
+    "checked": "2026-11-28"
+   },
+   "site": "http://airbnb.io/lottie/",
+   "criador": {
+    "nome": "airbnb",
+    "url": "https://github.com/airbnb"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/lottie-web-1.jpg",
+    "assets/img/lottie-web-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "motion",
+   "nome": "Motion (motion.dev)",
+   "categoria": "A",
+   "tipo": "Motor / biblioteca",
+   "descricao": "Biblioteca moderna de animação para React e JavaScript: molas, rolagem e gestos.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Navegador",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "motiondivision/motion",
+    "url": "https://github.com/motiondivision/motion",
+    "stars": 35718,
+    "forks": 1620,
+    "license": "MIT",
+    "updated": "2026-11-26",
+    "created": "2018-11-16",
+    "owner": "motiondivision",
+    "owner_url": "https://github.com/motiondivision",
+    "owner_type": "Organization",
+    "homepage": "https://motion.dev",
+    "checked": "2026-11-28"
+   },
+   "site": "https://motion.dev",
+   "criador": {
+    "nome": "motiondivision",
+    "url": "https://github.com/motiondivision"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/motion-design-skills-1.jpg",
+    "assets/img/motion-graphics-1.jpg",
+    "assets/img/motion-graphics-2.jpg",
+    "assets/img/motion-graphics-skills-1.jpg",
+    "assets/img/motion-graphics-skills-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "bang-motion",
+   "nome": "bang-motion",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Motion graphics no navegador: aberturas, promos, vinhetas, tipografia cinética e cinco estilos de vídeo explicativo que se movem como vídeo, não como slide. Gera um único index.html.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code / Codex / Cursor",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R2"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "bangtutorial/bang-motion",
+    "url": "https://github.com/bangtutorial/bang-motion",
+    "stars": 3143,
+    "forks": 380,
+    "license": "MIT",
+    "updated": "2026-09-15",
+    "created": "2026-09-05",
+    "owner": "bangtutorial",
+    "owner_url": "https://github.com/bangtutorial",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "bangtutorial",
+    "url": "https://github.com/bangtutorial"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/bang-motion-1.jpg",
+    "assets/img/bang-motion-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "vox-director",
+   "nome": "vox-director",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Transforma um tema em vídeo explicativo pronto no estilo colagem de papel da Vox, de ponta a ponta, usando Atlas Cloud + FFmpeg.",
+   "custo": "Freemium",
+   "custo_detalhe": "Skill grátis (MIT); a geração usa Atlas Cloud, que é pago",
+   "onde_roda": "Claude Code",
+   "status": "Avaliar",
+   "confianca": "Verificado",
+   "fontes": [
+    "R2"
+   ],
+   "workflows": [
+    "W2",
+    "W3"
+   ],
+   "github": {
+    "repo": "Alisa0808/vox-director",
+    "url": "https://github.com/Alisa0808/vox-director",
+    "stars": 3254,
+    "forks": 428,
+    "license": "MIT",
+    "updated": "2026-10-05",
+    "created": "2026-07-10",
+    "owner": "Alisa0808",
+    "owner_url": "https://github.com/Alisa0808",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Alisa0808",
+    "url": "https://github.com/Alisa0808"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/vox-director-1.jpg",
+    "assets/img/vox-director-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "huashu-art-motion",
+   "nome": "huashu-art-motion",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Anima obras de arte com código: 35 estilos artísticos e 9 formatos de narração (repositório em chinês).",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R2"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "alchaincyf/huashu-art-motion",
+    "url": "https://github.com/alchaincyf/huashu-art-motion",
+    "stars": 7862,
+    "forks": 758,
+    "license": "MIT",
+    "updated": "2026-11-28",
+    "created": "2026-10-06",
+    "owner": "alchaincyf",
+    "owner_url": "https://github.com/alchaincyf",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "alchaincyf",
+    "url": "https://github.com/alchaincyf"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/huashu-art-motion-1.jpg",
+    "assets/img/huashu-art-motion-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "claude-drawing-skill",
+   "nome": "claude-drawing-skill",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "O Claude pinta com código em 83 estilos (aquarela, nanquim, ukiyo-e, vitral, livro infantil...) e gera GIFs do desenho sendo feito. Não usa modelo de imagem: só CPU.",
+   "custo": "Grátis local",
+   "custo_detalhe": "MIT; roda em CPU com numpy + Pillow",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R2"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "cloveric/claude-drawing-skill",
+    "url": "https://github.com/cloveric/claude-drawing-skill",
+    "stars": 450,
+    "forks": 49,
+    "license": "MIT",
+    "updated": "2026-11-08",
+    "created": "2026-09-26",
+    "owner": "cloveric",
+    "owner_url": "https://github.com/cloveric",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "cloveric",
+    "url": "https://github.com/cloveric"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/claude-drawing-skill-1.jpg",
+    "assets/img/claude-drawing-skill-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "claude-motion-design",
+   "nome": "Claude Motion Design",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Vídeos de motion design só com código: HTML + Playwright + FFmpeg. Sem After Effects e sem licença do Remotion.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Provável (achado pela busca, bate com o vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "howseen-ai/claude-motion-design",
+    "url": "https://github.com/howseen-ai/claude-motion-design",
+    "stars": 905,
+    "forks": 114,
+    "license": "MIT",
+    "updated": "2026-10-04",
+    "created": "2026-09-27",
+    "owner": "howseen-ai",
+    "owner_url": "https://github.com/howseen-ai",
+    "owner_type": "Organization",
+    "homepage": "https://howseen.ai",
+    "checked": "2026-11-28"
+   },
+   "site": "https://howseen.ai",
+   "criador": {
+    "nome": "howseen-ai",
+    "url": "https://github.com/howseen-ai"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/claude-motion-design-1.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "motion-graphics-skills",
+   "nome": "Motion Graphics Skills",
+   "categoria": "B",
+   "tipo": "Pacote de skills",
+   "descricao": "13 skills de motion graphics para lançamentos, em que cada quadro é código. Sem After Effects e sem gerador de vídeo.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (frase igual à do vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "charlie947/motion-graphics-skills",
+    "url": "https://github.com/charlie947/motion-graphics-skills",
+    "stars": 848,
+    "forks": 108,
+    "license": "MIT",
+    "updated": "2026-10-11",
+    "created": "2026-09-26",
+    "owner": "charlie947",
+    "owner_url": "https://github.com/charlie947",
+    "owner_type": "User",
+    "homepage": "https://charliehills.substack.com",
+    "checked": "2026-11-28"
+   },
+   "site": "https://charliehills.substack.com",
+   "criador": {
+    "nome": "charlie947",
+    "url": "https://github.com/charlie947"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/motion-graphics-skills-1.jpg",
+    "assets/img/motion-graphics-skills-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "claude-remotion-skill",
+   "nome": "Claude Remotion Skill",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Ensina o Claude a criar e editar vídeos de motion graphics no Remotion: B-roll, legendas e design de som a partir de um prompt.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code / Claude",
+   "status": "Novo",
+   "confianca": "Verificado (URL no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W1",
+    "W2"
+   ],
+   "github": {
+    "repo": "haidrrrry/claude-remotion-skill",
+    "url": "https://github.com/haidrrrry/claude-remotion-skill",
+    "stars": 1412,
+    "forks": 192,
+    "license": "MIT",
+    "updated": "2026-08-12",
+    "created": "2026-06-13",
+    "owner": "haidrrrry",
+    "owner_url": "https://github.com/haidrrrry",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "haidrrrry",
+    "url": "https://github.com/haidrrrry"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/claude-remotion-skill-1.jpg",
+    "assets/img/claude-remotion-skill-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "klik-anim",
+   "nome": "Klik Anim",
+   "categoria": "B",
+   "tipo": "Pacote de skills",
+   "descricao": "Duas skills para motion graphics no Remotion: as leis de animação (klik-anim-bible) e o pipeline de produção de ponta a ponta (klik-remotion-method).",
+   "custo": "Grátis",
+   "custo_detalhe": "Sem licença declarada",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (URL no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "t3knobox/klik-anim-skill-creation",
+    "url": "https://github.com/t3knobox/klik-anim-skill-creation",
+    "stars": 109,
+    "forks": 20,
+    "license": "Não declarada",
+    "updated": "2026-08-06",
+    "created": "2026-08-03",
+    "owner": "t3knobox",
+    "owner_url": "https://github.com/t3knobox",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "t3knobox",
+    "url": "https://github.com/t3knobox"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "hyperframes-motion-reel",
+   "nome": "HyperFrames Motion Reel",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Reels de motion com cara de showreel e sincronizados com a batida (120 BPM / 60 FPS), feitos no HyperFrames.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (URL no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "Sunwood-ai-labs/hyperframes-motion-reel-skill",
+    "url": "https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill",
+    "stars": 213,
+    "forks": 29,
+    "license": "MIT",
+    "updated": "2026-09-29",
+    "created": "2026-09-29",
+    "owner": "Sunwood-ai-labs",
+    "owner_url": "https://github.com/Sunwood-ai-labs",
+    "owner_type": "User",
+    "homepage": "https://sunwood-ai-labs.github.io/hyperframes-motion-reel-skill/",
+    "checked": "2026-11-28"
+   },
+   "site": "https://sunwood-ai-labs.github.io/hyperframes-motion-reel-skill/",
+   "criador": {
+    "nome": "Sunwood-ai-labs",
+    "url": "https://github.com/Sunwood-ai-labs"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "product-launch-motion",
+   "nome": "Product Launch Motion",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Vídeos de lançamento de produto nível Dribbble, feitos em código: uma forma que nunca corta, molas, um cursor guiando cada mudança e efeitos sonoros na batida.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (URL no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2",
+    "W6"
+   ],
+   "github": {
+    "repo": "AbubakrChan/product-launch-motion",
+    "url": "https://github.com/AbubakrChan/product-launch-motion",
+    "stars": 551,
+    "forks": 71,
+    "license": "MIT",
+    "updated": "2026-10-21",
+    "created": "2026-07-27",
+    "owner": "AbubakrChan",
+    "owner_url": "https://github.com/AbubakrChan",
+    "owner_type": "User",
+    "homepage": "https://launchvideos.app",
+    "checked": "2026-11-28"
+   },
+   "site": "https://launchvideos.app",
+   "criador": {
+    "nome": "AbubakrChan",
+    "url": "https://github.com/AbubakrChan"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/product-launch-motion-1.jpg",
+    "assets/img/product-launch-motion-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "motion-design-skills",
+   "nome": "Motion Design Skills",
+   "categoria": "B",
+   "tipo": "Pacote de skills",
+   "descricao": "Fundamentos de motion design como skills: ritmo, tipografia, cor, composição, After Effects, Remotion, logos e fundos.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (frase igual à do vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "iart-ai/motion-design-skills",
+    "url": "https://github.com/iart-ai/motion-design-skills",
+    "stars": 285,
+    "forks": 51,
+    "license": "MIT",
+    "updated": "2026-11-11",
+    "created": "2026-06-22",
+    "owner": "iart-ai",
+    "owner_url": "https://github.com/iart-ai",
+    "owner_type": "Organization",
+    "homepage": "https://www.iart.ai/skills#motion-design-skills",
+    "checked": "2026-11-28"
+   },
+   "site": "https://www.iart.ai/skills#motion-design-skills",
+   "criador": {
+    "nome": "iart-ai",
+    "url": "https://github.com/iart-ai"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/motion-design-skills-1.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "herk-edit-kit",
+   "nome": "Herk Edit Kit (Nate Herk)",
+   "categoria": "B",
+   "tipo": "Pacote de skills",
+   "descricao": "Edita vídeos, Reels e Shorts com Claude Code ou Codex: 15 skills, cortes guiados pela transcrição, storytelling, 406 cards de motion graphics e templates de HyperFrames.",
+   "custo": "Grátis",
+   "custo_detalhe": "Licença própria",
+   "onde_roda": "Claude Code / Codex",
+   "status": "Novo",
+   "confianca": "Verificado (busca)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W1"
+   ],
+   "github": {
+    "repo": "nateherkai/herk-edit-kit",
+    "url": "https://github.com/nateherkai/herk-edit-kit",
+    "stars": 3234,
+    "forks": 750,
+    "license": "Licença própria",
+    "updated": "2026-10-14",
+    "created": "2026-04-18",
+    "owner": "nateherkai",
+    "owner_url": "https://github.com/nateherkai",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "nateherkai",
+    "url": "https://github.com/nateherkai"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "remotion-skills",
+   "nome": "Remotion Skills (oficial)",
+   "categoria": "B",
+   "tipo": "Pacote de skills",
+   "descricao": "Skills oficiais de agente do Remotion. O plugin remotion instalado aqui já cobre a maior parte.",
+   "custo": "Grátis",
+   "custo_detalhe": "Grátis",
+   "onde_roda": "Claude Code / Claude",
+   "status": "Instalado (parcial)",
+   "confianca": "Verificado",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W1",
+    "W2"
+   ],
+   "github": {
+    "repo": "remotion-dev/skills",
+    "url": "https://github.com/remotion-dev/skills",
+    "stars": 8247,
+    "forks": 917,
+    "license": "Não declarada",
+    "updated": "2026-11-24",
+    "created": "2026-01-19",
+    "owner": "remotion-dev",
+    "owner_url": "https://github.com/remotion-dev",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "remotion-dev",
+    "url": "https://github.com/remotion-dev"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "motion-graphics-bb",
+   "nome": "Motion Graphics (Barty-Bart)",
+   "categoria": "B",
+   "tipo": "Pacote de skills",
+   "descricao": "Skills de motion graphics para Claude Code e Codex, com imagens de apoio.",
+   "custo": "Grátis",
+   "custo_detalhe": "Licença própria",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (busca)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "Barty-Bart/motion-graphics",
+    "url": "https://github.com/Barty-Bart/motion-graphics",
+    "stars": 1570,
+    "forks": 204,
+    "license": "Licença própria",
+    "updated": "2026-10-13",
+    "created": "2026-09-25",
+    "owner": "Barty-Bart",
+    "owner_url": "https://github.com/Barty-Bart",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Barty-Bart",
+    "url": "https://github.com/Barty-Bart"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/motion-graphics-1.jpg",
+    "assets/img/motion-graphics-2.jpg",
+    "assets/img/motion-graphics-skills-1.jpg",
+    "assets/img/motion-graphics-skills-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "motion-dev-animations",
+   "nome": "Motion Dev Animations",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Skill para a biblioteca Motion.dev: animações a 120 fps, física de mola, efeitos de rolagem e gestos.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (URL no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2",
+    "W6"
+   ],
+   "github": {
+    "repo": "199-biotechnologies/motion-dev-animations-skill",
+    "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
+    "stars": 247,
+    "forks": 37,
+    "license": "MIT",
+    "updated": "2026-03-30",
+    "created": "2025-11-07",
+    "owner": "199-biotechnologies",
+    "owner_url": "https://github.com/199-biotechnologies",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "199-biotechnologies",
+    "url": "https://github.com/199-biotechnologies"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "awesome-motion-design",
+   "nome": "Awesome Motion Design Agent Skills",
+   "categoria": "B",
+   "tipo": "Catálogo",
+   "descricao": "Lista curada de skills de motion design (GSAP, Motion, Remotion, Lottie, Rive), boa para descobrir novas.",
+   "custo": "Grátis",
+   "custo_detalhe": "CC0",
+   "onde_roda": "GitHub",
+   "status": "Referência",
+   "confianca": "Verificado (URL no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "frankxai/awesome-motion-design-agent-skills",
+    "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+    "stars": 295,
+    "forks": 55,
+    "license": "CC0-1.0",
+    "updated": "2026-11-28",
+    "created": "2026-06-18",
+    "owner": "frankxai",
+    "owner_url": "https://github.com/frankxai",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "frankxai",
+    "url": "https://github.com/frankxai"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/awesome-motion-design-agent-skills-1.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "lottie-motion-skill",
+   "nome": "Lottie Motion Design Skill",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Skill para gerar animações Lottie. Repositório não identificado: ver o catálogo Awesome Motion Design.",
+   "custo": "Grátis",
+   "custo_detalhe": "—",
+   "onde_roda": "Claude Code",
+   "status": "Avaliar",
+   "confianca": "Só no vídeo",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "video-making",
+   "nome": "video-making",
+   "categoria": "B",
+   "tipo": "Skill instalada",
+   "descricao": "Skill instalada para criar um vídeo novo do zero.",
+   "custo": "Grátis",
+   "custo_detalhe": "Já disponível",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "humanblender-camera",
+   "nome": "humanblender-camera",
+   "categoria": "B",
+   "tipo": "Skill instalada",
+   "descricao": "Movimento de câmera e blocagem no Blender, depois prompt para Seedance.",
+   "custo": "Grátis",
+   "custo_detalhe": "Já disponível",
+   "onde_roda": "Claude + Blender",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "human-edit",
+   "nome": "human-edit",
+   "categoria": "C",
+   "tipo": "Skill instalada",
+   "descricao": "Edita vídeo falado em 9:16: decupagem, gancho, cortes de pausa, zoom, inserts, legendas, CTA e áudio.",
+   "custo": "Grátis",
+   "custo_detalhe": "Já disponível",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W1"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "ffmpeg",
+   "nome": "FFmpeg",
+   "categoria": "C",
+   "tipo": "Aplicativo",
+   "descricao": "Canivete suíço do vídeo: corta, junta, converte, comprime e exporta. Base de qualquer edição automática.",
+   "custo": "Grátis local",
+   "custo_detalhe": "LGPL/GPL",
+   "onde_roda": "PC",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R4",
+    "R6",
+    "R10",
+    "R13"
+   ],
+   "workflows": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+   ],
+   "github": {
+    "repo": "FFmpeg/FFmpeg",
+    "url": "https://github.com/FFmpeg/FFmpeg",
+    "stars": 68307,
+    "forks": 14764,
+    "license": "LGPL/GPL",
+    "updated": "2026-11-28",
+    "created": "2011-04-14",
+    "owner": "FFmpeg",
+    "owner_url": "https://github.com/FFmpeg",
+    "owner_type": "Organization",
+    "homepage": "https://ffmpeg.org/",
+    "checked": "2026-11-28"
+   },
+   "site": "https://ffmpeg.org/",
+   "criador": {
+    "nome": "FFmpeg",
+    "url": "https://github.com/FFmpeg"
+   },
+   "instalar": "winget install ffmpeg  |  brew install ffmpeg",
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "whisper",
+   "nome": "Whisper (OpenAI)",
+   "categoria": "C",
+   "tipo": "Modelo de IA",
+   "descricao": "Transcreve a fala (inclusive em português) e gera legendas sincronizadas. Roda no seu computador.",
+   "custo": "Grátis local",
+   "custo_detalhe": "MIT",
+   "onde_roda": "PC",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R4",
+    "R6",
+    "R10",
+    "R13"
+   ],
+   "workflows": [
+    "W1",
+    "W2",
+    "W3"
+   ],
+   "github": {
+    "repo": "openai/whisper",
+    "url": "https://github.com/openai/whisper",
+    "stars": 113640,
+    "forks": 13765,
+    "license": "MIT",
+    "updated": "2026-08-31",
+    "created": "2022-09-16",
+    "owner": "openai",
+    "owner_url": "https://github.com/openai",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "openai",
+    "url": "https://github.com/openai"
+   },
+   "instalar": "pip install -U openai-whisper",
+   "imagens": [
+    "assets/img/whisper-1.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "yt-dlp",
+   "nome": "yt-dlp",
+   "categoria": "C",
+   "tipo": "Aplicativo",
+   "descricao": "Baixa vídeos e áudios de referência pela linha de comando (só quando o download é permitido).",
+   "custo": "Grátis local",
+   "custo_detalhe": "Unlicense",
+   "onde_roda": "PC",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R4",
+    "R13"
+   ],
+   "workflows": [
+    "W1"
+   ],
+   "github": {
+    "repo": "yt-dlp/yt-dlp",
+    "url": "https://github.com/yt-dlp/yt-dlp",
+    "stars": 211345,
+    "forks": 18726,
+    "license": "Unlicense",
+    "updated": "2026-11-24",
+    "created": "2020-10-26",
+    "owner": "yt-dlp",
+    "owner_url": "https://github.com/yt-dlp",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "yt-dlp",
+    "url": "https://github.com/yt-dlp"
+   },
+   "instalar": "winget install yt-dlp  |  brew install yt-dlp",
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "cap",
+   "nome": "Cap",
+   "categoria": "C",
+   "tipo": "Aplicativo",
+   "descricao": "Gravador de tela open source, alternativa ao Loom (US$ 18/mês). Gravações bonitas e fáceis de compartilhar.",
+   "custo": "Grátis",
+   "custo_detalhe": "Open source; tem plano pago na nuvem",
+   "onde_roda": "PC",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W1"
+   ],
+   "github": {
+    "repo": "CapSoftware/Cap",
+    "url": "https://github.com/CapSoftware/Cap",
+    "stars": 25731,
+    "forks": 2457,
+    "license": "Licença própria",
+    "updated": "2026-11-27",
+    "created": "2023-11-17",
+    "owner": "CapSoftware",
+    "owner_url": "https://github.com/CapSoftware",
+    "owner_type": "Organization",
+    "homepage": "https://cap.so",
+    "checked": "2026-11-28"
+   },
+   "site": "https://cap.so",
+   "criador": {
+    "nome": "CapSoftware",
+    "url": "https://github.com/CapSoftware"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/cap-1.jpg"
+   ],
+   "tags": [
+    "substitui Loom"
+   ]
+  },
+  {
+   "id": "openmontage",
+   "nome": "OpenMontage",
+   "categoria": "D",
+   "tipo": "Pipeline",
+   "descricao": "Estúdio de vídeo completo dentro do Claude Code: pesquisa, roteiro, imagens, som, montagem e renderização. São 12 pipelines, mais de 100 ferramentas e mais de 700 arquivos de skill. Tem um caminho 100% grátis com acervos abertos.",
+   "custo": "Freemium",
+   "custo_detalhe": "Código grátis (AGPL-3.0); geradores externos podem cobrar",
+   "onde_roda": "Claude Code + Python + FFmpeg + Node",
+   "status": "Avaliar",
+   "confianca": "Verificado",
+   "fontes": [
+    "R3"
+   ],
+   "workflows": [
+    "W3"
+   ],
+   "github": {
+    "repo": "OpenMontageInc/OpenMontage",
+    "url": "https://github.com/OpenMontageInc/OpenMontage",
+    "stars": 84016,
+    "forks": 11453,
+    "license": "AGPL-3.0",
+    "updated": "2026-11-16",
+    "created": "2026-03-29",
+    "owner": "OpenMontageInc",
+    "owner_url": "https://github.com/OpenMontageInc",
+    "owner_type": "Organization",
+    "homepage": "https://www.openmontage.video/",
+    "checked": "2026-11-28"
+   },
+   "site": "https://www.openmontage.video/",
+   "criador": {
+    "nome": "OpenMontageInc",
+    "url": "https://github.com/OpenMontageInc"
+   },
+   "instalar": "git clone https://github.com/OpenMontageInc/OpenMontage.git && cd OpenMontage && make setup",
+   "imagens": [
+    "assets/img/openmontage-1.jpg",
+    "assets/img/openmontage-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ltx",
+   "nome": "LTX 2.5 (Lightricks)",
+   "categoria": "E",
+   "tipo": "Modelo de IA",
+   "descricao": "Gera vídeo em 4K com som no seu computador e mantém personagem, luz e voz entre cortes. Pesos abertos; roda em placa de vídeo e em Mac.",
+   "custo": "Grátis local",
+   "custo_detalhe": "Uso livre até US$ 10 milhões de faturamento por ano",
+   "onde_roda": "PC com GPU / Mac",
+   "status": "Avaliar",
+   "confianca": "Verificado (repo oficial)",
+   "fontes": [
+    "R11"
+   ],
+   "workflows": [
+    "W3",
+    "W4"
+   ],
+   "github": {
+    "repo": "Lightricks/LTX-Video",
+    "url": "https://github.com/Lightricks/LTX-Video",
+    "stars": 11522,
+    "forks": 1261,
+    "license": "Apache-2.0",
+    "updated": "2026-11-02",
+    "created": "2024-11-20",
+    "owner": "Lightricks",
+    "owner_url": "https://github.com/Lightricks",
+    "owner_type": "Organization",
+    "homepage": "https://ltx.io/model",
+    "checked": "2026-11-28"
+   },
+   "site": "https://ltx.io/model",
+   "criador": {
+    "nome": "Lightricks",
+    "url": "https://github.com/Lightricks"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "longcat-avatar",
+   "nome": "LongCat Video Avatar",
+   "categoria": "E",
+   "tipo": "Modelo de IA",
+   "descricao": "Foto + áudio viram um vídeo seu falando, com boca sincronizada, expressão no rosto e movimento do corpo. Dá para testar no site sem instalar.",
+   "custo": "Grátis",
+   "custo_detalhe": "Teste grátis no site; pesos abertos",
+   "onde_roda": "Navegador / ComfyUI",
+   "status": "Avaliar",
+   "confianca": "Verificado (busca)",
+   "fontes": [
+    "R14"
+   ],
+   "workflows": [
+    "W3"
+   ],
+   "github": {
+    "repo": "MeiGen-AI/LongCat-Video-Avatar",
+    "url": "https://github.com/MeiGen-AI/LongCat-Video-Avatar",
+    "stars": 494,
+    "forks": null,
+    "license": "—",
+    "updated": null,
+    "created": null,
+    "owner": "MeiGen-AI",
+    "owner_url": "https://github.com/MeiGen-AI",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "MeiGen-AI",
+    "url": "https://github.com/MeiGen-AI"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "avatar",
+    "sem aparecer"
+   ]
+  },
+  {
+   "id": "open-higgsfield",
+   "nome": "Open-Higgsfield-AI",
+   "categoria": "E",
+   "tipo": "Aplicativo",
+   "descricao": "Alternativa open source ao Higgsfield (US$ 19/mês): estúdio de imagem e cinema com mais de 20 modelos. O estúdio é grátis; a geração pela API é paga.",
+   "custo": "Freemium",
+   "custo_detalhe": "Estúdio grátis; geração paga (muapi)",
+   "onde_roda": "Local (self-hosted)",
+   "status": "Avaliar",
+   "confianca": "Verificado (busca)",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": {
+    "repo": "ClabstreamTeam/Open-Higgsfield-AI",
+    "url": "https://github.com/ClabstreamTeam/Open-Higgsfield-AI",
+    "stars": 479,
+    "forks": 122,
+    "license": "Não declarada",
+    "updated": "2026-04-19",
+    "created": "2026-04-10",
+    "owner": "ClabstreamTeam",
+    "owner_url": "https://github.com/ClabstreamTeam",
+    "owner_type": "User",
+    "homepage": "https://muapi.ai/open-higgsfield-ai",
+    "checked": "2026-11-28"
+   },
+   "site": "https://muapi.ai/open-higgsfield-ai",
+   "criador": {
+    "nome": "ClabstreamTeam",
+    "url": "https://github.com/ClabstreamTeam"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "substitui Higgsfield"
+   ]
+  },
+  {
+   "id": "skills-personagem",
+   "nome": "Skills de personagem e cena (instaladas)",
+   "categoria": "E",
+   "tipo": "Skill instalada",
+   "descricao": "gta-scene-director, wan-scene-director, character-sheet-studio, photoshooting e personagens-com-cara-de-filme: personagens, referências e cenas consistentes para vídeo com IA.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skills grátis; geradores à parte",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "voicestudio",
+   "nome": "VoiceStudio",
+   "categoria": "F",
+   "tipo": "Aplicativo",
+   "descricao": "Alternativa 100% local e open source ao ElevenLabs: clonagem e design de voz, dublagem, ditado, transcrição e audiolivros em 646 idiomas.",
+   "custo": "Grátis local",
+   "custo_detalhe": "AGPL-3.0",
+   "onde_roda": "PC (GPU recomendada) ou Colab",
+   "status": "Avaliar",
+   "confianca": "Verificado",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W2",
+    "W3"
+   ],
+   "github": {
+    "repo": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "stars": 119695,
+    "forks": 13366,
+    "license": "AGPL-3.0",
+    "updated": "2026-11-28",
+    "created": "2026-04-09",
+    "owner": "debpalash",
+    "owner_url": "https://github.com/debpalash",
+    "owner_type": "User",
+    "homepage": "https://voicestudio.sh",
+    "checked": "2026-11-28"
+   },
+   "site": "https://voicestudio.sh",
+   "criador": {
+    "nome": "debpalash",
+    "url": "https://github.com/debpalash"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/voicestudio-1.jpg",
+    "assets/img/voicestudio-2.jpg"
+   ],
+   "tags": [
+    "substitui ElevenLabs"
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "nome": "ElevenLabs (conector)",
+   "categoria": "F",
+   "tipo": "Conector",
+   "descricao": "Voz, clonagem, imagem e vídeo pelo conector já ligado. Gasta créditos: sempre pedir antes.",
+   "custo": "Pago",
+   "custo_detalhe": "Créditos da conta",
+   "onde_roda": "Conector do Claude",
+   "status": "Conectado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W3"
+   ],
+   "github": null,
+   "site": "https://elevenlabs.io",
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "openwhispr",
+   "nome": "OpenWhispr",
+   "categoria": "F",
+   "tipo": "Aplicativo",
+   "descricao": "Ditado por voz que transforma fala em texto com modelos locais (Parakeet/Whisper) ou na nuvem. Alternativa ao Wispr Flow (US$ 15/mês).",
+   "custo": "Grátis local",
+   "custo_detalhe": "MIT",
+   "onde_roda": "PC",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [],
+   "github": {
+    "repo": "OpenWhispr/openwhispr",
+    "url": "https://github.com/OpenWhispr/openwhispr",
+    "stars": 12358,
+    "forks": 1649,
+    "license": "MIT",
+    "updated": "2026-11-27",
+    "created": "2025-06-19",
+    "owner": "OpenWhispr",
+    "owner_url": "https://github.com/OpenWhispr",
+    "owner_type": "Organization",
+    "homepage": "https://openwhispr.com",
+    "checked": "2026-11-28"
+   },
+   "site": "https://openwhispr.com",
+   "criador": {
+    "nome": "OpenWhispr",
+    "url": "https://github.com/OpenWhispr"
+   },
+   "instalar": null,
+   "imagens": [],
+   "tags": [
+    "substitui Wispr Flow"
+   ]
+  },
+  {
+   "id": "diretor-de-cinema",
+   "nome": "diretor-de-cinema",
+   "categoria": "G",
+   "tipo": "Skill instalada",
+   "descricao": "Transforma uma ideia em prompt Seedance com cara de filmado: câmera na mão, luz prática, continuidade.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "diretor-de-animacao",
+   "nome": "diretor-de-animacao",
+   "categoria": "G",
+   "tipo": "Skill instalada",
+   "descricao": "Prompts de animação para Seedance 2.0/2.5, com catálogo de falhas para corrigir.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "da-historia-aos-clipes",
+   "nome": "da-historia-aos-clipes",
+   "categoria": "G",
+   "tipo": "Skill instalada",
+   "descricao": "Transforma roteiro ou história em clipes de até 15 s com prompts prontos.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "storyboard-cinematografico",
+   "nome": "storyboard-cinematografico",
+   "categoria": "G",
+   "tipo": "Skill instalada",
+   "descricao": "Transforma roteiro em storyboard desenhado, com continuidade de personagens e câmera.",
+   "custo": "Grátis",
+   "custo_detalhe": "Skill grátis; o gerador de vídeo é à parte",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W4"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "instagram-agent-skill",
+   "nome": "instagram-agent-skill",
+   "categoria": "H",
+   "tipo": "Pacote de skills",
+   "descricao": "Treze skills que tocam uma conta de Instagram: Reels a partir de 26 fórmulas de gancho pontuadas, pesquisa viral, revisor de legenda e humanizador de texto.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R5"
+   ],
+   "workflows": [
+    "W5"
+   ],
+   "github": {
+    "repo": "Jakeschincariol/instagram-agent-skill",
+    "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "stars": 10068,
+    "forks": 1670,
+    "license": "MIT",
+    "updated": "2026-09-13",
+    "created": "2026-09-13",
+    "owner": "Jakeschincariol",
+    "owner_url": "https://github.com/Jakeschincariol",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "Jakeschincariol",
+    "url": "https://github.com/Jakeschincariol"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r05-instagram-agent-skill.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "metricool",
+   "nome": "Metricool (conector)",
+   "categoria": "H",
+   "tipo": "Conector",
+   "descricao": "Agenda posts e lê métricas de Instagram, TikTok e YouTube pelo conector já ligado. Faz o papel do conector do sistema R12.",
+   "custo": "Freemium",
+   "custo_detalhe": "Plano da conta Metricool",
+   "onde_roda": "Conector do Claude",
+   "status": "Conectado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha",
+    "R12"
+   ],
+   "workflows": [
+    "W5"
+   ],
+   "github": null,
+   "site": "https://metricool.com",
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "gravity-blueprint",
+   "nome": "gravity-blueprint",
+   "categoria": "H",
+   "tipo": "Skill instalada",
+   "descricao": "Painel de inteligência de conteúdo: linhas editoriais, métricas, conteúdos líderes e comentários.",
+   "custo": "Grátis",
+   "custo_detalhe": "Já disponível",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W5"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "sistema-video-diario",
+   "nome": "Sistema \"um vídeo por dia\"",
+   "categoria": "H",
+   "tipo": "Workflow de terceiro",
+   "descricao": "Skill de vídeo + conector de redes + prompt de agente que planeja 7 vídeos por semana e aprende com as métricas. Os nomes não aparecem no vídeo; o W5 reproduz o sistema com ferramentas conhecidas.",
+   "custo": "Desconhecido",
+   "custo_detalhe": "Entregue por DM pelo autor",
+   "onde_roda": "Claude",
+   "status": "Referência",
+   "confianca": "Só no vídeo",
+   "fontes": [
+    "R12"
+   ],
+   "workflows": [
+    "W5"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r12-sistema-video-diario.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "impeccable",
+   "nome": "Impeccable",
+   "categoria": "I",
+   "tipo": "Skill",
+   "descricao": "Vocabulário de design para o agente: comandos para polir e ousar, revisão com critique e audit, e regras que barram visual genérico de IA antes de publicar.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Cursor / Codex",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R6"
+   ],
+   "workflows": [
+    "W2",
+    "W6"
+   ],
+   "github": {
+    "repo": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "stars": 118394,
+    "forks": 7087,
+    "license": "Apache-2.0",
+    "updated": "2026-11-28",
+    "created": "2025-11-16",
+    "owner": "pbakaus",
+    "owner_url": "https://github.com/pbakaus",
+    "owner_type": "User",
+    "homepage": "https://impeccable.style",
+    "checked": "2026-11-28"
+   },
+   "site": "https://impeccable.style",
+   "criador": {
+    "nome": "pbakaus",
+    "url": "https://github.com/pbakaus"
+   },
+   "instalar": "npx skills add pbakaus/impeccable",
+   "imagens": [
+    "assets/img/impeccable-1.jpg",
+    "assets/img/impeccable-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "taste-skill",
+   "nome": "Taste Skill",
+   "categoria": "I",
+   "tipo": "Pacote de skills",
+   "descricao": "Dá \"bom gosto\" ao agente: direção de arte, imagens de referência e conferência no navegador, em vez de páginas genéricas de IA.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R6"
+   ],
+   "workflows": [
+    "W2",
+    "W6"
+   ],
+   "github": {
+    "repo": "Leonxlnx/taste-skill",
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "stars": 122564,
+    "forks": 8263,
+    "license": "MIT",
+    "updated": "2026-11-26",
+    "created": "2026-02-19",
+    "owner": "Leonxlnx",
+    "owner_url": "https://github.com/Leonxlnx",
+    "owner_type": "User",
+    "homepage": "https://tasteskill.dev",
+    "checked": "2026-11-28"
+   },
+   "site": "https://tasteskill.dev",
+   "criador": {
+    "nome": "Leonxlnx",
+    "url": "https://github.com/Leonxlnx"
+   },
+   "instalar": "npx -y skills add leonxlnx/taste-skill --skill design-taste-frontend-v1 --agent claude-code",
+   "imagens": [
+    "assets/img/taste-skill-1.jpg",
+    "assets/img/taste-skill-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "frontend-design",
+   "nome": "frontend-design",
+   "categoria": "I",
+   "tipo": "Skill instalada",
+   "descricao": "Direção estética e tipografia para interfaces.",
+   "custo": "Grátis",
+   "custo_detalhe": "Já disponível",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "omniroute",
+   "nome": "OmniRoute",
+   "categoria": "J",
+   "tipo": "Gateway / proxy",
+   "descricao": "Gateway de IA: um endpoint para 375 provedores (mais de 150 grátis) e 1.400+ modelos. Quando a cota acaba, passa para outro modelo sozinho, e a compressão economiza de 15% a 95% dos tokens.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Local (porta 20128)",
+   "status": "Avaliar",
+   "confianca": "Verificado",
+   "fontes": [
+    "R9"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "cheaper-inference/OmniRoute",
+    "url": "https://github.com/cheaper-inference/OmniRoute",
+    "stars": 90896,
+    "forks": 14187,
+    "license": "MIT",
+    "updated": "2026-11-28",
+    "created": "2026-02-13",
+    "owner": "cheaper-inference",
+    "owner_url": "https://github.com/cheaper-inference",
+    "owner_type": "Organization",
+    "homepage": "https://omniroute.online",
+    "checked": "2026-11-28"
+   },
+   "site": "https://omniroute.online",
+   "criador": {
+    "nome": "cheaper-inference",
+    "url": "https://github.com/cheaper-inference"
+   },
+   "instalar": "npm i -g omniroute",
+   "imagens": [
+    "assets/img/omniroute-1.jpg",
+    "assets/img/omniroute-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "claude-mem",
+   "nome": "Claude-Mem",
+   "categoria": "J",
+   "tipo": "Plugin",
+   "descricao": "Memória entre sessões: registra o que o agente fez, comprime com IA e devolve o contexto certo na próxima sessão.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Claude Code / Codex / outros",
+   "status": "Avaliar",
+   "confianca": "Verificado",
+   "fontes": [
+    "R9"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem",
+    "stars": 120350,
+    "forks": 10470,
+    "license": "Apache-2.0",
+    "updated": "2026-11-28",
+    "created": "2025-08-31",
+    "owner": "thedotmack",
+    "owner_url": "https://github.com/thedotmack",
+    "owner_type": "User",
+    "homepage": "https://claude-mem.ai",
+    "checked": "2026-11-28"
+   },
+   "site": "https://claude-mem.ai",
+   "criador": {
+    "nome": "thedotmack",
+    "url": "https://github.com/thedotmack"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/claude-mem-1.jpg",
+    "assets/img/claude-mem-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "headroom",
+   "nome": "Headroom",
+   "categoria": "J",
+   "tipo": "Gateway / proxy",
+   "descricao": "Comprime saídas de ferramentas, logs, arquivos e trechos de RAG antes de chegarem ao modelo: cerca de 20% menos tokens em código e de 60% a 95% em JSON, com as mesmas respostas.",
+   "custo": "Grátis",
+   "custo_detalhe": "Apache-2.0",
+   "onde_roda": "Local",
+   "status": "Avaliar",
+   "confianca": "Verificado",
+   "fontes": [
+    "R9"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "headroomlabs-ai/headroom",
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "stars": 81056,
+    "forks": 6366,
+    "license": "Apache-2.0",
+    "updated": "2026-11-28",
+    "created": "2026-01-07",
+    "owner": "headroomlabs-ai",
+    "owner_url": "https://github.com/headroomlabs-ai",
+    "owner_type": "Organization",
+    "homepage": "https://docs.headroomlabs.ai/docs",
+    "checked": "2026-11-28"
+   },
+   "site": "https://docs.headroomlabs.ai/docs",
+   "criador": {
+    "nome": "headroomlabs-ai",
+    "url": "https://github.com/headroomlabs-ai"
+   },
+   "instalar": "pip install \"headroom-ai[all]\" && headroom wrap claude",
+   "imagens": [
+    "assets/img/headroom-1.jpg",
+    "assets/img/headroom-2.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "task-observer",
+   "nome": "Task Observer",
+   "categoria": "J",
+   "tipo": "Skill",
+   "descricao": "Meta-skill que observa as sessões e transforma correções e fluxos repetidos em propostas de skill, cada uma com evidência. Nada muda sem a sua aprovação.",
+   "custo": "Grátis",
+   "custo_detalhe": "CC BY 4.0",
+   "onde_roda": "Claude Code / Claude",
+   "status": "Avaliar",
+   "confianca": "Verificado",
+   "fontes": [
+    "R9"
+   ],
+   "workflows": [],
+   "github": {
+    "repo": "rebelytics/one-skill-to-rule-them-all",
+    "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+    "stars": 4058,
+    "forks": 404,
+    "license": "CC-BY-4.0",
+    "updated": "2026-11-27",
+    "created": "2026-02-15",
+    "owner": "rebelytics",
+    "owner_url": "https://github.com/rebelytics",
+    "owner_type": "User",
+    "homepage": "https://www.rebelytics.com/task-observer/",
+    "checked": "2026-11-28"
+   },
+   "site": "https://www.rebelytics.com/task-observer/",
+   "criador": {
+    "nome": "rebelytics",
+    "url": "https://github.com/rebelytics"
+   },
+   "instalar": "npx skills add rebelytics/one-skill-to-rule-them-all --skill task-observer",
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "claude-code-setup",
+   "nome": "Claude Code Setup",
+   "categoria": "J",
+   "tipo": "Plugin",
+   "descricao": "Organiza a pasta .claude do projeto: hooks, skills, subagentes e MCP. Repositório exato não identificado.",
+   "custo": "Grátis",
+   "custo_detalhe": "—",
+   "onde_roda": "Claude Code",
+   "status": "Avaliar",
+   "confianca": "Só no vídeo",
+   "fontes": [
+    "R9"
+   ],
+   "workflows": [],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r09-plugins-claude-code.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "escritorio-agentes",
+   "nome": "Escritório dos Agentes (GTA VI)",
+   "categoria": "J",
+   "tipo": "Skill",
+   "descricao": "Painel 3D estilo Vice City em que cada agente do Claude Code aparece trabalhando numa mesa, com o status ao lado. O autor entrega por DM.",
+   "custo": "Desconhecido",
+   "custo_detalhe": "Por DM",
+   "onde_roda": "Navegador",
+   "status": "Referência",
+   "confianca": "Só no vídeo",
+   "fontes": [
+    "R1"
+   ],
+   "workflows": [],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r01-escritorio-agentes.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "skill-creator",
+   "nome": "skill-creator",
+   "categoria": "J",
+   "tipo": "Skill instalada",
+   "descricao": "Cria, testa e melhora skills.",
+   "custo": "Grátis",
+   "custo_detalhe": "Já disponível",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  },
+  {
+   "id": "openseo",
+   "nome": "OpenSEO",
+   "categoria": "K",
+   "tipo": "Aplicativo",
+   "descricao": "Alternativa open source a Semrush e Ahrefs (US$ 139/mês) para SEO. O vídeo mostra openseo.so; o repositório oficial ainda não foi confirmado.",
+   "custo": "Grátis",
+   "custo_detalhe": "Open source",
+   "onde_roda": "Self-hosted",
+   "status": "Avaliar",
+   "confianca": "Só no vídeo",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": null,
+   "site": "https://openseo.so",
+   "criador": null,
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r07-trocas-open-source.jpg"
+   ],
+   "tags": [
+    "substitui Semrush"
+   ]
+  },
+  {
+   "id": "appflowy",
+   "nome": "AppFlowy",
+   "categoria": "K",
+   "tipo": "Aplicativo",
+   "descricao": "Alternativa open source ao Notion (US$ 12/mês): projetos, wikis e times com IA, sem perder o controle dos dados.",
+   "custo": "Grátis",
+   "custo_detalhe": "AGPL-3.0",
+   "onde_roda": "PC / self-hosted",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "AppFlowy-IO/AppFlowy",
+    "url": "https://github.com/AppFlowy-IO/AppFlowy",
+    "stars": 79705,
+    "forks": 6395,
+    "license": "AGPL-3.0",
+    "updated": "2026-11-15",
+    "created": "2021-06-16",
+    "owner": "AppFlowy-IO",
+    "owner_url": "https://github.com/AppFlowy-IO",
+    "owner_type": "Organization",
+    "homepage": "https://appflowy.com",
+    "checked": "2026-11-28"
+   },
+   "site": "https://appflowy.com",
+   "criador": {
+    "nome": "AppFlowy-IO",
+    "url": "https://github.com/AppFlowy-IO"
+   },
+   "instalar": null,
+   "imagens": [
+    "https://github.com/user-attachments/assets/1c12d629-40a0-4f35-9451-97498cf31a25"
+   ],
+   "tags": [
+    "substitui Notion"
+   ]
+  },
+  {
+   "id": "openproject",
+   "nome": "OpenProject",
+   "categoria": "K",
+   "tipo": "Aplicativo",
+   "descricao": "Gestão de projetos open source, alternativa ao Asana (US$ 13/mês) e ao Jira: agile, Gantt, roadmap e apontamento de horas.",
+   "custo": "Grátis",
+   "custo_detalhe": "GPL-3.0",
+   "onde_roda": "Self-hosted / nuvem",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "opf/openproject",
+    "url": "https://github.com/opf/openproject",
+    "stars": 17821,
+    "forks": 3853,
+    "license": "GPL-3.0",
+    "updated": "2026-11-28",
+    "created": "2012-11-28",
+    "owner": "opf",
+    "owner_url": "https://github.com/opf",
+    "owner_type": "Organization",
+    "homepage": "https://www.openproject.org",
+    "checked": "2026-11-28"
+   },
+   "site": "https://www.openproject.org",
+   "criador": {
+    "nome": "opf",
+    "url": "https://github.com/opf"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/openproject-1.jpg"
+   ],
+   "tags": [
+    "substitui Asana"
+   ]
+  },
+  {
+   "id": "cal-diy",
+   "nome": "Cal.diy",
+   "categoria": "K",
+   "tipo": "Aplicativo",
+   "descricao": "Agendamento open source, alternativa ao Calendly (US$ 12/mês). Bom para a agenda da consultoria.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Self-hosted",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "calcom/cal.diy",
+    "url": "https://github.com/calcom/cal.diy",
+    "stars": 50456,
+    "forks": 15787,
+    "license": "MIT",
+    "updated": "2026-11-13",
+    "created": "2021-03-22",
+    "owner": "calcom",
+    "owner_url": "https://github.com/calcom",
+    "owner_type": "Organization",
+    "homepage": "https://cal.diy",
+    "checked": "2026-11-28"
+   },
+   "site": "https://cal.diy",
+   "criador": {
+    "nome": "calcom",
+    "url": "https://github.com/calcom"
+   },
+   "instalar": null,
+   "imagens": [
+    "https://user-images.githubusercontent.com/39329182/236612291-51d87f69-6dc1-4a23-bf4d-1ca1754e0a35.png"
+   ],
+   "tags": [
+    "substitui Calendly"
+   ]
+  },
+  {
+   "id": "chatwoot",
+   "nome": "Chatwoot",
+   "categoria": "K",
+   "tipo": "Aplicativo",
+   "descricao": "Central de atendimento open source (chat ao vivo, e-mail, vários canais), alternativa ao Intercom (US$ 39/mês) e ao Zendesk.",
+   "custo": "Grátis",
+   "custo_detalhe": "Licença própria (MIT + enterprise)",
+   "onde_roda": "Self-hosted",
+   "status": "Novo",
+   "confianca": "Verificado",
+   "fontes": [
+    "R7"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "chatwoot/chatwoot",
+    "url": "https://github.com/chatwoot/chatwoot",
+    "stars": 40723,
+    "forks": 9917,
+    "license": "MIT + enterprise",
+    "updated": "2026-11-28",
+    "created": "2019-08-14",
+    "owner": "chatwoot",
+    "owner_url": "https://github.com/chatwoot",
+    "owner_type": "Organization",
+    "homepage": "https://www.chatwoot.com",
+    "checked": "2026-11-28"
+   },
+   "site": "https://www.chatwoot.com",
+   "criador": {
+    "nome": "chatwoot",
+    "url": "https://github.com/chatwoot"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/refs/r07-chatwoot.jpg"
+   ],
+   "tags": [
+    "substitui Intercom"
+   ]
+  },
+  {
+   "id": "replica-skill",
+   "nome": "replica-skill (pacote)",
+   "categoria": "L",
+   "tipo": "Skill instalada",
+   "descricao": "Onze skills, do mapeamento do app original ao deploy do clone com marca própria: recon, architect, design, build, backend, test, diff, entrepreneur, brand, launch e deploy.",
+   "custo": "Grátis",
+   "custo_detalhe": "Já disponível",
+   "onde_roda": "Claude",
+   "status": "Instalado",
+   "confianca": "Verificado",
+   "fontes": [
+    "Já tinha"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": null,
+   "site": null,
+   "criador": null,
+   "instalar": null,
+   "imagens": [],
+   "tags": []
+  }
+ ],
+ "fontes": [
+  {
+   "id": "R1",
+   "data": "2026-11-28",
+   "publicado": "2026-11-19",
+   "autor": "@manodoscriativos",
+   "perfil": "https://www.instagram.com/manodoscriativos/",
+   "url": "https://www.instagram.com/reel/Df8Bbt1Brc3/",
+   "plataforma": "Instagram",
+   "engajamento": "892 curtidas · 1.136 comentários",
+   "resumo": "Claude Code + GTA 6: escritório 3D dos agentes.",
+   "imagem": "assets/refs/r01-escritorio-agentes.jpg"
+  },
+  {
+   "id": "R2",
+   "data": "2026-11-28",
+   "publicado": "2026-11-26",
+   "autor": "@yanbrauer_",
+   "perfil": "https://www.instagram.com/yanbrauer_/",
+   "url": "https://www.instagram.com/reel/DgNYNNvTlmd/",
+   "plataforma": "Instagram",
+   "engajamento": "—",
+   "resumo": "4 repositórios para vídeos sem cara de IA: bang-motion, vox-director, huashu-art-motion, claude-drawing-skill.",
+   "imagem": null
+  },
+  {
+   "id": "R3",
+   "data": "2026-11-28",
+   "publicado": "2026-10-15",
+   "autor": "@guivilas.ia",
+   "perfil": "https://www.instagram.com/guivilas.ia/",
+   "url": "https://www.instagram.com/reel/DemDwS1kdSZ/",
+   "plataforma": "Instagram",
+   "engajamento": "4.744 curtidas · 4.568 comentários",
+   "resumo": "OpenMontage: ideia vira roteiro, imagens, som e montagem.",
+   "imagem": null
+  },
+  {
+   "id": "R4",
+   "data": "2026-11-28",
+   "publicado": null,
+   "autor": "Igor Henrique",
+   "perfil": null,
+   "url": "https://www.facebook.com/share/r/1DvAQu9r8t/",
+   "plataforma": "Facebook",
+   "engajamento": "1,9 mil reações · 2,7 mil comentários",
+   "resumo": "Máquina de Reels: Remotion + HyperFrames, FFmpeg, Whisper e yt-dlp, com estilo aprendido de referências.",
+   "imagem": null
+  },
+  {
+   "id": "R5",
+   "data": "2026-11-28",
+   "publicado": "2026-10-28",
+   "autor": "@matheusfonseca.ia",
+   "perfil": "https://www.instagram.com/matheusfonseca.ia/",
+   "url": "https://www.instagram.com/reel/DfCN3-8PsV_/",
+   "plataforma": "Instagram",
+   "engajamento": "22 mil curtidas · 38 mil comentários",
+   "resumo": "instagram-agent-skill: skills para tocar um perfil de Instagram.",
+   "imagem": "assets/refs/r05-instagram-agent-skill.jpg"
+  },
+  {
+   "id": "R6",
+   "data": "2026-11-28",
+   "publicado": "2026-11-26",
+   "autor": "@falandonerd",
+   "perfil": "https://www.instagram.com/falandonerd/",
+   "url": "https://www.instagram.com/reel/DgONdfoBTwz/",
+   "plataforma": "Instagram",
+   "engajamento": "2.610 curtidas · 2.501 comentários",
+   "resumo": "5 skills: HyperFrames, Impeccable, Taste Skill, Remotion, Whisper + FFmpeg 8.0.",
+   "imagem": null
+  },
+  {
+   "id": "R7",
+   "data": "2026-11-28",
+   "publicado": "2026-11-04",
+   "autor": "@jotabusinessbr",
+   "perfil": "https://www.instagram.com/jotabusinessbr/",
+   "url": "https://www.instagram.com/reel/DfU15waS65m/",
+   "plataforma": "Instagram",
+   "engajamento": "5.897 curtidas · 4.433 comentários",
+   "resumo": "9 trocas de SaaS pago por open source.",
+   "imagem": "assets/refs/r07-trocas-open-source.jpg"
+  },
+  {
+   "id": "R8",
+   "data": "2026-11-28",
+   "publicado": "2026-11-20",
+   "autor": "@marcolang.com.br",
+   "perfil": "https://www.instagram.com/marcolang.com.br/",
+   "url": "https://www.instagram.com/reel/Df9eiy2SVNF/",
+   "plataforma": "Instagram",
+   "engajamento": "844 curtidas",
+   "resumo": "20 repositórios de animação: skills, motores e complementos.",
+   "imagem": "assets/refs/r08-titulos.jpg"
+  },
+  {
+   "id": "R9",
+   "data": "2026-11-28",
+   "publicado": "2026-11-16",
+   "autor": "@nicola.om",
+   "perfil": "https://www.instagram.com/nicola.om/",
+   "url": "https://www.instagram.com/reel/DfzahusDkzN/",
+   "plataforma": "Instagram",
+   "engajamento": "3.170 curtidas · 3.652 comentários",
+   "resumo": "5 plugins: OmniRoute, Claude-Mem, Headroom, Claude Code Setup, Task Observer.",
+   "imagem": "assets/refs/r09-plugins-claude-code.jpg"
+  },
+  {
+   "id": "R10",
+   "data": "2026-11-28",
+   "publicado": "2026-11-23",
+   "autor": "@rawdot.shop",
+   "perfil": "https://www.instagram.com/rawdot.shop/",
+   "url": "https://www.instagram.com/reel/DgGiVk6BGSX/",
+   "plataforma": "Instagram",
+   "engajamento": "4.252 curtidas",
+   "resumo": "Setup de edição: Claude Pro, VS Code, Node, Git, FFmpeg, Remotion, Whisper e CLAUDE.md.",
+   "imagem": null
+  },
+  {
+   "id": "R11",
+   "data": "2026-11-28",
+   "publicado": "2026-09-29",
+   "autor": "@rodcoppi.ai",
+   "perfil": "https://www.instagram.com/rodcoppi.ai/",
+   "url": "https://www.instagram.com/reel/Dd37_HKld7v/",
+   "plataforma": "Instagram",
+   "engajamento": "19 mil curtidas · 1.121 comentários",
+   "resumo": "LTX 2.5: vídeo 4K com som, local.",
+   "imagem": null
+  },
+  {
+   "id": "R12",
+   "data": "2026-11-28",
+   "publicado": "2026-11-23",
+   "autor": "@iacomjota",
+   "perfil": "https://www.instagram.com/iacomjota/",
+   "url": "https://www.instagram.com/reel/DgG7I24IMDb/",
+   "plataforma": "Instagram",
+   "engajamento": "30 mil curtidas · 30 mil comentários",
+   "resumo": "Sistema para o Claude postar um vídeo por dia.",
+   "imagem": "assets/refs/r12-sistema-video-diario.jpg"
+  },
+  {
+   "id": "R13",
+   "data": "2026-11-28",
+   "publicado": "2026-11-23",
+   "autor": "@larissagomes.ia",
+   "perfil": "https://www.instagram.com/larissagomes.ia/",
+   "url": "https://www.instagram.com/reel/DgFOtpOhgLT/",
+   "plataforma": "Instagram",
+   "engajamento": "3.966 curtidas · 6.248 comentários",
+   "resumo": "Edição com Claude Code em 8 passos, terminando numa skill.",
+   "imagem": "assets/refs/r13-ferramentas-edicao.jpg"
+  },
+  {
+   "id": "R14",
+   "data": "2026-11-28",
+   "publicado": "2026-11-11",
+   "autor": "@ohenriquedaia",
+   "perfil": "https://www.instagram.com/ohenriquedaia/",
+   "url": "https://www.instagram.com/reel/DfmU6Q-k4q3/",
+   "plataforma": "Instagram",
+   "engajamento": "2.540 curtidas · 10 mil comentários",
+   "resumo": "LongCat Avatar: avatar falante grátis.",
+   "imagem": null
+  }
+ ],
+ "workflows": [
+  {
+   "id": "W1",
+   "nome": "Edição automática de vídeo gravado",
+   "para": "Reels e Shorts a partir de uma gravação bruta",
+   "custo": "Grátis",
+   "setup": "1 tarde",
+   "ferramentas": [
+    "human-edit",
+    "ffmpeg",
+    "whisper",
+    "yt-dlp",
+    "remotion",
+    "hyperframes",
+    "herk-edit-kit"
+   ],
+   "passos": [
+    "Crie a pasta do projeto com BRUTO, REFERENCIAS e IMAGENS.",
+    "Instale FFmpeg, Whisper e yt-dlp (guia de instalação).",
+    "Coloque de 3 a 5 vídeos de referência e peça a análise de cortes, legendas, animações e ritmo.",
+    "Salve o resultado como estilo.md: ele vira a sua skill de edição.",
+    "Coloque a gravação em BRUTO e peça a edição.",
+    "Ajuste por comandos (gancho, cena, legenda) e exporte em 9:16."
+   ],
+   "prompt": "Use o human-edit e o meu estilo.md. Edite BRUTO/video01.mp4 para Reels de 45 s: gancho nos 3 primeiros segundos, corte de pausas, legenda amarela palavra a palavra, zoom nas frases fortes e CTA para o canal no final.",
+   "fontes": [
+    "R4",
+    "R10",
+    "R13"
+   ]
+  },
+  {
+   "id": "W2",
+   "nome": "Vídeo animado sem aparecer",
+   "para": "Explicativos, listas, frases e motion graphics para o canal",
+   "custo": "Grátis",
+   "setup": "1 tarde",
+   "ferramentas": [
+    "hyperframes",
+    "remotion",
+    "bang-motion",
+    "motion-graphics-skills",
+    "claude-drawing-skill",
+    "impeccable",
+    "taste-skill",
+    "whisper",
+    "voicestudio"
+   ],
+   "passos": [
+    "Escreva o roteiro (ou peça ao Claude a partir de um tema do canal).",
+    "Escolha o estilo: tipografia cinética (bang-motion), desenho à mão (claude-drawing-skill) ou colagem documental (vox-director).",
+    "Defina a identidade uma vez (dourado sobre preto, fonte, logo TR) e salve como marca.md.",
+    "Gere cena a cena no HyperFrames ou no Remotion e revise o preview.",
+    "Narração opcional: VoiceStudio (grátis, local) ou ElevenLabs (com aprovação).",
+    "Renderize em 9:16 para Reels/Shorts e em 16:9 para o YouTube."
+   ],
+   "prompt": "Com HyperFrames e o marca.md, faça um vídeo de 40 s em 9:16 sobre 3 hábitos para reprogramar a mente. Texto animado palavra a palavra, fundo preto, destaques dourados, transição a cada frase e logo TR no final.",
+   "fontes": [
+    "R2",
+    "R6",
+    "R8",
+    "R12"
+   ]
+  },
+  {
+   "id": "W3",
+   "nome": "Vídeo completo com avatar e voz",
+   "para": "Aulas e vídeos longos sem câmera",
+   "custo": "Grátis local (exige GPU)",
+   "setup": "1 a 2 dias",
+   "ferramentas": [
+    "openmontage",
+    "longcat-avatar",
+    "ltx",
+    "voicestudio",
+    "elevenlabs",
+    "ffmpeg"
+   ],
+   "passos": [
+    "Meça o custo de processamento antes: teste o LongCat Avatar no site com uma foto e 20 s de áudio.",
+    "Se o PC aguentar, teste o LTX 2.5 local; se não, fique no LongCat pelo navegador.",
+    "Clone a sua voz no VoiceStudio (local) para a narração.",
+    "Instale o OpenMontage e escolha um pipeline (explicativo, aula, documentário).",
+    "Aprove cada etapa: pesquisa, roteiro, cenas, trilha e montagem.",
+    "Junte o avatar nas cenas certas e renderize."
+   ],
+   "prompt": "Use o OpenMontage para um vídeo de 3 min sobre crenças limitantes. Narração com a minha voz (voz.wav), avatar só na abertura e no fechamento, o resto com imagens de acervos gratuitos. Mostre o custo estimado antes de gerar qualquer coisa paga.",
+   "fontes": [
+    "R3",
+    "R7",
+    "R11",
+    "R14"
+   ]
+  },
+  {
+   "id": "W4",
+   "nome": "Cena cinematográfica com IA",
+   "para": "Aberturas, trailers e trechos com cara de filme",
+   "custo": "Pago (gerador de vídeo) ou local com LTX",
+   "setup": "Imediato",
+   "ferramentas": [
+    "storyboard-cinematografico",
+    "da-historia-aos-clipes",
+    "diretor-de-cinema",
+    "diretor-de-animacao",
+    "skills-personagem",
+    "ltx",
+    "open-higgsfield",
+    "ffmpeg"
+   ],
+   "passos": [
+    "Roteiro → storyboard.",
+    "Storyboard → clipes de até 15 s com prompts.",
+    "Personagem fixo com character sheet para manter o mesmo rosto.",
+    "Gere os clipes (LTX local ou um gerador pago, com aprovação) e monte com FFmpeg ou Remotion."
+   ],
+   "prompt": "Transforme esta cena em storyboard e depois em clipes Seedance: um homem acorda às 5h, olha o espelho e decide mudar. Clima de filme, luz prática, câmera na mão.",
+   "fontes": []
+  },
+  {
+   "id": "W5",
+   "nome": "Instagram no piloto automático com aprovação",
+   "para": "Planejar, produzir, agendar e aprender com as métricas",
+   "custo": "Grátis + conta Metricool",
+   "setup": "1 tarde",
+   "ferramentas": [
+    "instagram-agent-skill",
+    "metricool",
+    "gravity-blueprint",
+    "hyperframes",
+    "sistema-video-diario"
+   ],
+   "passos": [
+    "Análise do perfil e dos 20 posts com melhor desempenho.",
+    "Plano da semana: 7 ideias com gancho, ritmo, legenda e CTA.",
+    "Produção dos vídeos pelo W2.",
+    "Você aprova; o Claude agenda no Metricool, um por dia.",
+    "Toda semana: ler as métricas, repetir os ângulos que funcionaram e trocar os que não funcionaram."
+   ],
+   "prompt": "Analise as métricas dos últimos 30 dias no Metricool, monte 7 roteiros para a próxima semana no estilo dos 3 melhores e deixe tudo pronto para eu aprovar. Não agende nada sem minha confirmação.",
+   "fontes": [
+    "R5",
+    "R12"
+   ]
+  },
+  {
+   "id": "W6",
+   "nome": "Produto digital (app, site, SaaS)",
+   "para": "App do canal, consultoria e clones",
+   "custo": "Grátis até o deploy",
+   "setup": "Por projeto",
+   "ferramentas": [
+    "replica-skill",
+    "impeccable",
+    "taste-skill",
+    "cal-diy",
+    "chatwoot",
+    "openproject",
+    "appflowy",
+    "omniroute",
+    "headroom",
+    "claude-mem",
+    "product-launch-motion"
+   ],
+   "passos": [
+    "Recon do app de referência → arquitetura → design → build → backend → testes → marca → lançamento → deploy (replica-skill).",
+    "Design com Impeccable ou Taste Skill para fugir da cara de IA.",
+    "Serviços open source onde precisaria de SaaS: agenda (Cal.diy), atendimento (Chatwoot), gestão (OpenProject).",
+    "Se o consumo de tokens pesar: Headroom, Claude-Mem e OmniRoute.",
+    "Vídeo de lançamento com Product Launch Motion."
+   ],
+   "prompt": "Novo projeto: app do Tempo de Reprogramar. Monte o portfólio de ferramentas a partir do manual e comece pelo replica-recon.",
+   "fontes": [
+    "R6",
+    "R7",
+    "R9"
+   ]
+  }
+ ]
+}

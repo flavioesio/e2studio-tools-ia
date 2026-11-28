@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Gera o site (docs/index.html) e o README.md a partir de data/catalog.json.
+
+Uso:  python scripts/build.py
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data" / "catalog.json"
+TEMPLATE = ROOT / "site" / "template.html"
+OUT_HTML = ROOT / "docs" / "index.html"
+OUT_README = ROOT / "README.md"
+
+
+def validate(d):
+    ids = [t["id"] for t in d["ferramentas"]]
+    dup = {i for i in ids if ids.count(i) > 1}
+    assert not dup, f"IDs repetidos: {dup}"
+    idset, fontes, wfs = set(ids), {f["id"] for f in d["fontes"]}, {w["id"] for w in d["workflows"]}
+    for t in d["ferramentas"]:
+        assert t["categoria"] in d["categorias"], f"{t['id']}: categoria {t['categoria']} não existe"
+        for f in t["fontes"]:
+            assert f in fontes or f == "Já tinha", f"{t['id']}: fonte {f} não existe"
+        for w in t["workflows"]:
+            assert w in wfs, f"{t['id']}: workflow {w} não existe"
+        for img in t["imagens"]:
+            if not img.startswith("http"):
+                assert (ROOT / "docs" / img).exists(), f"{t['id']}: imagem {img} não encontrada"
+    for w in d["workflows"]:
+        for f in w["ferramentas"]:
+            assert f in idset, f"{w['id']}: ferramenta {f} não existe"
+
+
+def fmt_stars(n):
+    if n is None:
+        return "—"
+    return f"{n/1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+
+
+def readme(d):
+    L = []
+    L.append("# Manual de Ferramentas & Workflows — Tempo de Reprogramar\n")
+    L.append(f"Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. "
+             f"**{len(d['ferramentas'])} ferramentas · {len(d['workflows'])} workflows · "
+             f"{len(d['fontes'])} URLs analisadas** · atualizado em {d['atualizado']}.\n")
+    L.append("**Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.\n")
+    L.append("**Atualizar:** cole uma URL no Claude e escreva \"adiciona ao manual\". Veja `CLAUDE.md`.\n")
+    L.append("## Workflows\n")
+    L.append("| ID | Workflow | Para quê | Custo | Ferramentas |")
+    L.append("| --- | --- | --- | --- | --- |")
+    byid = {t["id"]: t for t in d["ferramentas"]}
+    for w in d["workflows"]:
+        tools = ", ".join(byid[i]["nome"] for i in w["ferramentas"])
+        L.append(f"| {w['id']} | {w['nome']} | {w['para']} | {w['custo']} | {tools} |")
+    L.append("")
+    for k, c in d["categorias"].items():
+        items = [t for t in d["ferramentas"] if t["categoria"] == k]
+        if not items:
+            continue
+        items.sort(key=lambda t: -((t.get("github") or {}).get("stars") or 0))
+        L.append(f"## {k}. {c['nome']}\n")
+        L.append(f"{c['desc']}\n")
+        L.append("| Ferramenta | Tipo | Custo | ★ | Atualizado | Status | Descrição |")
+        L.append("| --- | --- | --- | --- | --- | --- | --- |")
+        for t in items:
+            g = t.get("github") or {}
+            name = f"[{t['nome']}]({g['url']})" if g.get("url") else (f"[{t['nome']}]({t['site']})" if t.get("site") else t["nome"])
+            L.append(f"| {name} | {t['tipo']} | {t['custo']} | {fmt_stars(g.get('stars'))} | {g.get('updated') or '—'} | {t['status']} | {t['descricao']} |")
+        L.append("")
+    L.append("## Fontes analisadas\n")
+    L.append("| ID | Data | Autor | Link | O que trouxe |")
+    L.append("| --- | --- | --- | --- | --- |")
+    for f in reversed(d["fontes"]):
+        L.append(f"| {f['id']} | {f['data']} | {f['autor']} | [{f['plataforma']}]({f['url']}) | {f['resumo']} |")
+    L.append("\n---\nGerado por `scripts/build.py` a partir de `data/catalog.json`. Não edite este arquivo à mão.\n")
+    return "\n".join(L)
+
+
+def main():
+    d = json.loads(DATA.read_text(encoding="utf-8"))
+    validate(d)
+    payload = json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
+    html = TEMPLATE.read_text(encoding="utf-8").replace("__CATALOG__", payload)
+    OUT_HTML.parent.mkdir(parents=True, exist_ok=True)
+    OUT_HTML.write_text(html, encoding="utf-8")
+    OUT_README.write_text(readme(d), encoding="utf-8")
+    print(f"ok: {len(d['ferramentas'])} ferramentas → {OUT_HTML.relative_to(ROOT)} e README.md")
+
+
+if __name__ == "__main__":
+    main()

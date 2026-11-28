@@ -1,0 +1,51 @@
+# Manual de Ferramentas & Workflows — instruções para o Claude
+
+Este repositório é o catálogo vivo de ferramentas, skills e modelos de IA do canal Tempo de Reprogramar.
+Responda sempre em português.
+
+- **Fonte única:** `data/catalog.json`. Nunca edite `docs/index.html` nem `README.md` à mão: eles são gerados.
+- **Gerar:** `python scripts/build.py` (valida os dados e regera o site e o README).
+- **Estrelas:** `python scripts/update_github_stats.py` (a Action `update-stats` roda toda segunda).
+- **Ficha a partir de um repo:** `python scripts/add_repo.py dono/repo --cat B --tipo Skill --fonte R15 --write`.
+
+## Regras de escolha
+1. Grátis e local primeiro; pago só com o custo escrito.
+2. O que já está instalado vem antes de instalar algo novo.
+3. Nunca instale, conecte ou gaste créditos (ElevenLabs, Higgsfield etc.) sem aprovação.
+4. Nunca invente descrição, estrelas ou repositório. O que não foi conferido fica com `"confianca": "Só no vídeo"`.
+
+## Quando o usuário mandar uma URL nova ("adiciona ao manual")
+1. Leia `data/catalog.json` para saber o que já existe e qual é o próximo ID de fonte (R15, R16…).
+2. Abra a URL:
+   - **Repositório do GitHub:** rode `scripts/add_repo.py` (estrelas, licença, datas, criador, imagens do README).
+   - **Reel ou vídeo (Instagram, TikTok, Facebook, YouTube):** use o navegador integrado. Legenda: `meta[property="og:description"]`
+     (no Instagram, `fetch('/reel/<id>/')` numa aba do instagram.com traz várias de uma vez). Se a legenda não nomeia as
+     ferramentas, extraia quadros do `<video>` (pause, mude `currentTime`, desenhe num canvas em grade, mostre e tire screenshot;
+     recorte a área do texto quando for pequeno). Depois, ache o repositório oficial de cada ferramenta (busca do GitHub) e trate
+     como no item anterior. Salve 1 quadro útil (sem rosto de pessoas) em `docs/assets/refs/rNN-<assunto>.jpg`.
+   - **Site ou post:** WebFetch; confirme no site oficial.
+3. Registre a fonte em `fontes` (id, data, autor, perfil, url, plataforma, engajamento, resumo, imagem).
+4. Para cada ferramenta: se já existe, acrescente o ID da fonte em `fontes` e atualize os dados; se é nova, crie a ficha (esquema abaixo).
+5. **Reestruture o cenário:** releia os workflows. Se a ferramenta nova for melhor numa etapa (mais grátis, mais estrelas,
+   mais ativa, já instalada), troque-a no workflow e mencione a antiga nos passos como alternativa. Crie categoria ou workflow
+   novo se nenhum servir. Atualize `status` de ferramentas que mudaram.
+6. Rode `scripts/build.py`, confira o site, faça o commit (`Adiciona RNN: <resumo>`) e o push.
+7. Responda em poucas linhas: o que entrou, o que mudou nos workflows, o que ficou "Só no vídeo".
+
+## Quando o usuário disser "novo projeto: <objetivo>"
+Leia o catálogo e devolva o portfólio: objetivo, entregável, workflow base (W1–W6) e adaptações, ferramentas por etapa
+(com estrelas, custo e status), alternativas descartadas, o que instalar/aprovar, custo estimado e o primeiro passo com prompt pronto.
+
+## Esquema de uma ficha (`ferramentas[]`)
+```json
+{
+ "id": "slug-unico", "nome": "Nome", "categoria": "A-L", "tipo": "Skill | Pacote de skills | Motor / biblioteca | Pipeline | Modelo de IA | Aplicativo | Gateway / proxy | Plugin | Conector | Catálogo | Skill instalada",
+ "descricao": "1–2 frases em português, do que faz e para quê",
+ "custo": "Grátis | Grátis local | Freemium | Pago | Desconhecido", "custo_detalhe": "licença ou preço",
+ "onde_roda": "Claude Code | Claude | PC | Navegador | Conector…", "status": "Instalado | Conectado | Novo | Avaliar | Referência | Descartado",
+ "confianca": "Verificado | Provável | Só no vídeo", "fontes": ["R1"], "workflows": ["W2"],
+ "github": {"repo": "dono/repo", "url": "…", "stars": 0, "forks": 0, "license": "MIT", "updated": "AAAA-MM-DD", "created": "AAAA-MM-DD",
+            "owner": "dono", "owner_url": "…", "owner_type": "User | Organization", "homepage": "…", "checked": "AAAA-MM-DD"},
+ "site": "…", "criador": {"nome": "…", "url": "…"}, "instalar": "comando", "imagens": ["assets/img/x-1.jpg"], "tags": []
+}
+```

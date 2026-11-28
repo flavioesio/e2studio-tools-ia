@@ -67,3 +67,9 @@ Se um item não tem repositório nem site, mas temos o arquivo (skill ou plugin 
 - empacote a pasta em `docs/assets/downloads/<id>.zip` (a pasta da skill na raiz do zip, com o SKILL.md dentro);
 - preencha `download{arquivo, tipo: skill|plugin, pasta, arquivos, tamanho, como}` na ficha;
 - o build recusa ficha sem URL e sem arquivo. Se não houver nem URL nem arquivo, o item vai para `descartados`.
+
+## Empregos
+`empregos` liga as ferramentas às profissões atendidas pelo estúdio (Marketing, Programação, Arquitetura, Fashion, Studio, Criador de Conteúdo, Marca, Influencer). Cada emprego tem `porque`, `rotina`, `nucleo` (kit essencial), `extras`, `workflows`, `primeiro_passo` e `lacuna`.
+- Ao adicionar uma ferramenta nova, veja em quais empregos ela entra e escreva o `papel` dela ali (uma linha).
+- Se uma URL nova cobre uma `lacuna`, atualize ou remova a lacuna.
+- O campo `empregos` de cada ferramenta é recalculado pelo script; não edite à mão.

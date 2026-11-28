@@ -194,7 +194,10 @@
         "scan": "https://github.com/remotion-dev/skills",
         "nota": "Para criar o projeto de vídeo: npx create-video@latest --skills (na pasta do projeto)."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio"
+      ]
     },
     {
       "id": "hyperframes",
@@ -258,7 +261,11 @@
         "scan": "https://github.com/heygen-com/hyperframes",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio",
+        "criador"
+      ]
     },
     {
       "id": "gsap",
@@ -300,7 +307,8 @@
       ],
       "tags": [],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "lottie-web",
@@ -343,7 +351,10 @@
       ],
       "tags": [],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marca"
+      ]
     },
     {
       "id": "motion",
@@ -389,7 +400,8 @@
       ],
       "tags": [],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "bang-motion",
@@ -448,7 +460,10 @@
         "scan": "https://github.com/bangtutorial/bang-motion",
         "nota": "Dentro do Claude Code também funciona: /plugin marketplace add bangtutorial/bang-motion e /plugin install bang-motion@bang-motion"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "criador"
+      ]
     },
     {
       "id": "vox-director",
@@ -504,7 +519,10 @@
         "scan": "https://github.com/Alisa0808/vox-director",
         "nota": "A geração usa Atlas Cloud, que é pago."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "criador"
+      ]
     },
     {
       "id": "huashu-art-motion",
@@ -562,7 +580,8 @@
         "scan": "https://github.com/alchaincyf/huashu-art-motion",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "claude-drawing-skill",
@@ -623,7 +642,11 @@
         "scan": "https://github.com/cloveric/claude-drawing-skill",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "arquitetura",
+        "marca"
+      ]
     },
     {
       "id": "claude-motion-design",
@@ -665,7 +688,8 @@
       ],
       "tags": [],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "motion-graphics-skills",
@@ -725,7 +749,8 @@
         "scan": "https://github.com/charlie947/motion-graphics-skills",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "claude-remotion-skill",
@@ -783,7 +808,8 @@
         "scan": "https://github.com/haidrrrry/claude-remotion-skill",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "klik-anim",
@@ -825,7 +851,8 @@
         "pacote"
       ],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "hyperframes-motion-reel",
@@ -865,7 +892,8 @@
       "imagens": [],
       "tags": [],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "product-launch-motion",
@@ -923,7 +951,10 @@
         "scan": "https://github.com/AbubakrChan/product-launch-motion",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marca"
+      ]
     },
     {
       "id": "motion-design-skills",
@@ -967,7 +998,10 @@
         "pacote"
       ],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marca"
+      ]
     },
     {
       "id": "herk-edit-kit",
@@ -1025,7 +1059,11 @@
         "scan": "https://github.com/nateherkai/herk-edit-kit",
         "nota": "Abra a pasta herk-edit-kit no Claude Code e siga o README. Prévia: npx hyperframes preview"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio",
+        "criador"
+      ]
     },
     {
       "id": "remotion-skills",
@@ -1080,7 +1118,8 @@
         "scan": "https://github.com/remotion-dev/skills",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "motion-graphics-bb",
@@ -1127,7 +1166,8 @@
         "pacote"
       ],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "motion-dev-animations",
@@ -1167,7 +1207,8 @@
       "imagens": [],
       "tags": [],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "awesome-motion-design",
@@ -1211,7 +1252,8 @@
         "catálogo"
       ],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "video-making",
@@ -1251,7 +1293,8 @@
         "tamanho": "2 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/video-making/SKILL.md).",
         "blob": "/_blob/4bfe71ef2234700d9b6b0a16e25a31cd"
-      }
+      },
+      "empregos": []
     },
     {
       "id": "humanblender-camera",
@@ -1291,7 +1334,10 @@
         "tamanho": "10 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/humanblender-camera/SKILL.md).",
         "blob": "/_blob/08df8f6816c4992eeacc1ca42415af5d"
-      }
+      },
+      "empregos": [
+        "arquitetura"
+      ]
     },
     {
       "id": "human-edit",
@@ -1333,7 +1379,12 @@
         "tamanho": "113 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/human-edit/SKILL.md).",
         "blob": "/_blob/29b2176895254148f36ce5befd52f789"
-      }
+      },
+      "empregos": [
+        "studio",
+        "criador",
+        "influencer"
+      ]
     },
     {
       "id": "ffmpeg",
@@ -1398,7 +1449,10 @@
         "scan": null,
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio"
+      ]
     },
     {
       "id": "whisper",
@@ -1461,7 +1515,11 @@
         "scan": null,
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio",
+        "criador"
+      ]
     },
     {
       "id": "yt-dlp",
@@ -1521,7 +1579,8 @@
         "scan": null,
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "cap",
@@ -1565,7 +1624,10 @@
         "substitui Loom"
       ],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio"
+      ]
     },
     {
       "id": "openmontage",
@@ -1627,7 +1689,10 @@
         "scan": "https://github.com/OpenMontageInc/OpenMontage",
         "nota": "Abra a pasta OpenMontage no Claude Code e descreva o vídeo."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio"
+      ]
     },
     {
       "id": "ltx",
@@ -1685,7 +1750,11 @@
         "scan": "https://github.com/Lightricks/LTX-Video",
         "nota": "Precisa de placa de vídeo (ou Mac com Apple Silicon). Teste 5 s em 1080p antes de 4K."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "arquitetura",
+        "studio"
+      ]
     },
     {
       "id": "longcat-avatar",
@@ -1737,7 +1806,11 @@
         "scan": null,
         "nota": "Usa no navegador, sem instalar: https://github.com/MeiGen-AI/LongCat-Video-Avatar"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "criador",
+        "influencer"
+      ]
     },
     {
       "id": "open-higgsfield",
@@ -1788,7 +1861,11 @@
         "scan": null,
         "nota": "Usa no navegador, sem instalar: https://muapi.ai/open-higgsfield-ai"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "arquitetura",
+        "fashion"
+      ]
     },
     {
       "id": "voicestudio",
@@ -1854,7 +1931,12 @@
         "scan": "https://github.com/debpalash/VoiceStudio",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "studio",
+        "criador",
+        "influencer"
+      ]
     },
     {
       "id": "elevenlabs",
@@ -1888,7 +1970,8 @@
         "scan": null,
         "nota": "Conector já ligado na sua conta. Gasta créditos/plano: o Claude pede permissão antes de usar."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "openwhispr",
@@ -1930,7 +2013,8 @@
         "substitui Wispr Flow"
       ],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "diretor-de-cinema",
@@ -1972,7 +2056,11 @@
         "tamanho": "588 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/diretor-de-cinema/SKILL.md).",
         "blob": "/_blob/d6767ba0aa816dca359106dcbb4e596e"
-      }
+      },
+      "empregos": [
+        "fashion",
+        "studio"
+      ]
     },
     {
       "id": "diretor-de-animacao",
@@ -2014,7 +2102,10 @@
         "tamanho": "674 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/diretor-de-animacao/SKILL.md).",
         "blob": "/_blob/488f126028df7bd3f56a79860dda0bb1"
-      }
+      },
+      "empregos": [
+        "studio"
+      ]
     },
     {
       "id": "da-historia-aos-clipes",
@@ -2056,7 +2147,10 @@
         "tamanho": "592 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/da-historia-aos-clipes/SKILL.md).",
         "blob": "/_blob/4322227cfc40078a6448645761cfbc1d"
-      }
+      },
+      "empregos": [
+        "studio"
+      ]
     },
     {
       "id": "storyboard-cinematografico",
@@ -2098,7 +2192,11 @@
         "tamanho": "12 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/storyboard-cinematografico/SKILL.md).",
         "blob": "/_blob/cca4b4bc27134529c7af33a5d097ba23"
-      }
+      },
+      "empregos": [
+        "arquitetura",
+        "studio"
+      ]
     },
     {
       "id": "instagram-agent-skill",
@@ -2158,7 +2256,11 @@
         "scan": "https://github.com/Jakeschincariol/instagram-agent-skill",
         "nota": "Dentro do Claude Code também funciona: /plugin marketplace add Jakeschincariol/instagram-agent-skill e /plugin install instagram-agent"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "fashion",
+        "influencer"
+      ]
     },
     {
       "id": "metricool",
@@ -2191,7 +2293,13 @@
         "scan": null,
         "nota": "Conector já ligado na sua conta. Gasta créditos/plano: o Claude pede permissão antes de usar."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marketing",
+        "fashion",
+        "criador",
+        "influencer"
+      ]
     },
     {
       "id": "gravity-blueprint",
@@ -2233,7 +2341,12 @@
         "tamanho": "28 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/gravity-blueprint/SKILL.md).",
         "blob": "/_blob/3cf54739f60543de90a78c22a012a2c2"
-      }
+      },
+      "empregos": [
+        "marketing",
+        "criador",
+        "influencer"
+      ]
     },
     {
       "id": "impeccable",
@@ -2293,7 +2406,10 @@
         "scan": "https://github.com/pbakaus/impeccable",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marca"
+      ]
     },
     {
       "id": "taste-skill",
@@ -2365,6 +2481,9 @@
           "prompt": "Rode a brandkit para [marca], que [faz x]. Metáfora: [y]. Direção visual: [z] e o que NÃO quero. Grade 3x3, 16:10.",
           "dica": "O padrão é escuro e cinematográfico: diga se quiser o oposto."
         }
+      ],
+      "empregos": [
+        "marca"
       ]
     },
     {
@@ -2408,7 +2527,10 @@
         "tamanho": "8 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/frontend-design/SKILL.md).",
         "blob": "/_blob/682ce3ab200b3a850a052f391dba950b"
-      }
+      },
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "omniroute",
@@ -2464,7 +2586,10 @@
         "scan": "https://github.com/cheaper-inference/OmniRoute",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "claude-mem",
@@ -2523,7 +2648,10 @@
         "scan": "https://github.com/thedotmack/claude-mem",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "headroom",
@@ -2581,7 +2709,10 @@
         "scan": "https://github.com/headroomlabs-ai/headroom",
         "nota": "Para usar: headroom wrap claude"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "task-observer",
@@ -2621,7 +2752,10 @@
       "imagens": [],
       "tags": [],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "skill-creator",
@@ -2665,7 +2799,8 @@
         "tamanho": "80 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/skill-creator/SKILL.md).",
         "blob": "/_blob/8427f88be65e74b891607f581445aefa"
-      }
+      },
+      "empregos": []
     },
     {
       "id": "openseo",
@@ -2693,7 +2828,10 @@
         "substitui Semrush"
       ],
       "instalacao": null,
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marketing"
+      ]
     },
     {
       "id": "appflowy",
@@ -2746,7 +2884,8 @@
         "scan": null,
         "nota": "Usa no navegador, sem instalar: https://appflowy.com"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "openproject",
@@ -2799,7 +2938,11 @@
         "scan": null,
         "nota": "Usa no navegador, sem instalar: https://www.openproject.org"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "arquitetura",
+        "studio"
+      ]
     },
     {
       "id": "cal-diy",
@@ -2852,7 +2995,12 @@
         "scan": null,
         "nota": "Usa no navegador, sem instalar: https://cal.diy (self-hosted: ver README)"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marketing",
+        "arquitetura",
+        "influencer"
+      ]
     },
     {
       "id": "chatwoot",
@@ -2905,7 +3053,11 @@
         "scan": null,
         "nota": "Usa no navegador, sem instalar: https://www.chatwoot.com (self-hosted: ver README)"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marketing",
+        "arquitetura"
+      ]
     },
     {
       "id": "replica-skill",
@@ -2947,7 +3099,10 @@
         "tamanho": "69 KB",
         "como": "Claude Code: descompacte em ~/.claude/plugins/ e ative com /plugin. No app Claude: Configurações → Capacidades → enviar o plugin.",
         "blob": "/_blob/67eee7e154ec91089eea561b2f0973c3"
-      }
+      },
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "lottie-motion-design-skill",
@@ -3004,7 +3159,8 @@
         "scan": "https://github.com/LottieFiles/motion-design-skill",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "animate-cth9191",
@@ -3065,7 +3221,8 @@
         "scan": "https://github.com/cth9191/animate",
         "nota": "Dentro do Claude Code também funciona: /plugin marketplace add cth9191/animate e /plugin install animate@animate"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "claude-code-setup",
@@ -3122,7 +3279,10 @@
         "scan": null,
         "nota": "Plugin oficial da Anthropic. Depois peça: \"recomende automações para este projeto\"."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "pixel-agents",
@@ -3181,7 +3341,10 @@
         "scan": "https://github.com/pixel-agents-hq/pixel-agents",
         "nota": null
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "freellmapi",
@@ -3240,7 +3403,10 @@
         "scan": "https://github.com/tashfeenahmed/freellmapi",
         "nota": "Só para uso pessoal/experimental (aviso do autor)."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "agent-reach",
@@ -3302,7 +3468,11 @@
         "scan": "https://github.com/Panniantong/Agent-Reach",
         "nota": "Não instale o pacote 'agent-reach' do PyPI: não é este projeto."
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "marketing",
+        "criador"
+      ]
     },
     {
       "id": "skillspector",
@@ -3369,7 +3539,10 @@
         "scan": null,
         "nota": "Uso: skillspector scan <url-do-repositório> --no-llm"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "lemo-opuscar",
@@ -3431,7 +3604,8 @@
         "scan": "https://github.com/lemomo-ai/lemo-opuscar",
         "nota": "Dentro do Claude Code também funciona: /plugin marketplace add lemomo-ai/lemo-opuscar e /plugin install lemo-opuscar@lemolab"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": []
     },
     {
       "id": "ponytail",
@@ -3492,7 +3666,10 @@
         "scan": "https://github.com/DietrichGebert/ponytail",
         "nota": "Dentro do Claude Code também funciona: /plugin marketplace add DietrichGebert/ponytail e /plugin install ponytail@ponytail"
       },
-      "skills_destaque": []
+      "skills_destaque": [],
+      "empregos": [
+        "programacao"
+      ]
     },
     {
       "id": "character-sheet-studio",
@@ -3537,7 +3714,11 @@
         "tamanho": "27 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/character-sheet-studio/SKILL.md).",
         "blob": "/_blob/6aa2f06d2a2f25e7289d0860c033762b"
-      }
+      },
+      "empregos": [
+        "fashion",
+        "influencer"
+      ]
     },
     {
       "id": "revisor-de-produto",
@@ -3581,7 +3762,11 @@
         "tamanho": "446 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/revisor-de-produto/SKILL.md).",
         "blob": "/_blob/62bb59f9f89bf503b8caaee515f9da7b"
-      }
+      },
+      "empregos": [
+        "fashion",
+        "marca"
+      ]
     },
     {
       "id": "personagens-com-cara-de-filme",
@@ -3626,7 +3811,11 @@
         "tamanho": "595 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/personagens-com-cara-de-filme/SKILL.md).",
         "blob": "/_blob/b415372d080dae06111e639d723ea237"
-      }
+      },
+      "empregos": [
+        "arquitetura",
+        "fashion"
+      ]
     },
     {
       "id": "photoshooting",
@@ -3670,7 +3859,11 @@
         "tamanho": "12 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/photoshooting/SKILL.md).",
         "blob": "/_blob/36886e05316aaa122f20e32bed8ba819"
-      }
+      },
+      "empregos": [
+        "fashion",
+        "influencer"
+      ]
     },
     {
       "id": "gta-scene-director",
@@ -3714,7 +3907,8 @@
         "tamanho": "10 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/gta-scene-director/SKILL.md).",
         "blob": "/_blob/c2ed53b360e245c1f0f19c6e1ee1915f"
-      }
+      },
+      "empregos": []
     },
     {
       "id": "wan-scene-director",
@@ -3758,7 +3952,10 @@
         "tamanho": "9 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/wan-scene-director/SKILL.md).",
         "blob": "/_blob/e9cb6d175ccaf1acee2b2fbd5070363d"
-      }
+      },
+      "empregos": [
+        "fashion"
+      ]
     },
     {
       "id": "trapper-aesthetic",
@@ -3802,7 +3999,10 @@
         "tamanho": "5 KB",
         "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/trapper-aesthetic-idea-generator/SKILL.md).",
         "blob": "/_blob/db21d22fe341db2e45e1badb39595201"
-      }
+      },
+      "empregos": [
+        "fashion"
+      ]
     },
     {
       "id": "kwp-productivity",
@@ -3878,7 +4078,8 @@
           "prompt": "/productivity:update — Antes de mudar algo, liste o que está parado ou vencido e me pergunte o que fazer com cada item.",
           "dica": "Rode sempre no mesmo dia da semana."
         }
-      ]
+      ],
+      "empregos": []
     },
     {
       "id": "kwp-operations",
@@ -3973,6 +4174,9 @@
           "prompt": "/operations:vendor-review — Ferramenta: [nome], pago [valor/período]. O que uso de verdade: [x]. Em reais.",
           "dica": "Rode um mês antes da renovação."
         }
+      ],
+      "empregos": [
+        "studio"
       ]
     },
     {
@@ -4062,6 +4266,10 @@
           "prompt": "Audite meu Zapier e diga o que desligar.",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "marketing",
+        "influencer"
       ]
     },
     {
@@ -4135,7 +4343,8 @@
           "prompt": "Crie um plugin meu para [quem], com as skills [liste] e as regras da casa [x].",
           "dica": "Monte 2 ou 3 skills antes de empacotar."
         }
-      ]
+      ],
+      "empregos": []
     },
     {
       "id": "agent-skills",
@@ -4240,7 +4449,8 @@
           "prompt": "Use a mcp-builder para ligar [serviço + link da API]. Comece pelas ações de leitura.",
           "dica": ""
         }
-      ]
+      ],
+      "empregos": []
     },
     {
       "id": "social-media-skills",
@@ -4354,6 +4564,10 @@
           "prompt": "Rode a youtube-thumbnail para o título [x], foto [caminho], tom [curiosidade], até 4 palavras em português.",
           "dica": "Use sempre a mesma foto de referência."
         }
+      ],
+      "empregos": [
+        "criador",
+        "influencer"
       ]
     },
     {
@@ -4442,6 +4656,10 @@
           "prompt": "/marketing:email-sequence — Tipo [boas-vindas...], objetivo, quem recebe, oferta, ciclo de compra de [x] dias.",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "marketing",
+        "marca"
       ]
     },
     {
@@ -4540,6 +4758,11 @@
           "prompt": "/ui-craft:redesign [url] — Não pode mudar: [logo, cor, endereços]. Mostre o inventário antes de mexer.",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "programacao",
+        "arquitetura",
+        "marca"
       ]
     },
     {
@@ -4613,6 +4836,9 @@
           "prompt": "Use a product-brainstorming como sócio crítico: ideia [x], para quem [y], por que agora [z]. Comece pelo problema.",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "programacao"
       ]
     },
     {
@@ -4687,6 +4913,9 @@
           "prompt": "/design:accessibility-review — Página [x]. Separe o que conserto hoje do que exige refazer. Comece por contraste e tamanho dos botões.",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "marca"
       ]
     },
     {
@@ -4761,6 +4990,9 @@
           "prompt": "/engineering:documentation — Construí [x]; quem vai mexer: [y]; onde fica: [z]; o que costuma dar errado: [w].",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "programacao"
       ]
     },
     {
@@ -4880,6 +5112,10 @@
           "prompt": "Rode a churn-prevention: cobro [x] de [n] clientes, perco [m]/mês; motivos [liste]; posso oferecer [pausa, troca...].",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "marketing",
+        "marca"
       ]
     },
     {
@@ -4968,6 +5204,9 @@
           "prompt": "/sales:pipeline-review — Negócios: [nome, valor, etapa, data, último contato]. Meta do mês [R$].",
           "dica": ""
         }
+      ],
+      "empregos": [
+        "marketing"
       ]
     },
     {
@@ -5042,7 +5281,8 @@
           "prompt": "/customer-support:kb-article — [cole 2 a 3 atendimentos com a mesma dúvida e a resposta].",
           "dica": ""
         }
-      ]
+      ],
+      "empregos": []
     }
   ],
   "fontes": [
@@ -7107,5 +7347,521 @@
       "motivo": "Fonte sem ferramenta compartilhada (tudo por DM)",
       "data": "2026-11-28"
     }
-  ]
+  ],
+  "empregos_intro": "O catálogo é organizado pelo que cada coisa é (skill, plugin, modelo…) e os workflows pelo que você quer entregar. Esta seção cruza as duas coisas com quem faz o trabalho. A mesma ferramenta muda de papel conforme a profissão: o Photoshooting é lookbook para a moda, ensaio de produto para a marca e foto de perfil para o influencer. Separar por emprego serve para três coisas: mostrar só o que importa para aquela rotina, em vez de 86 opções; dar um kit inicial pronto para cada cliente ou vaga que o estúdio atender; e deixar claro onde o catálogo ainda não cobre a área.",
+  "empregos": {
+    "marketing": {
+      "nome": "Marketing",
+      "sigla": "MK",
+      "porque": "Marketing vive de mensagem, pesquisa e número. Aqui ficam as ferramentas que posicionam a oferta, escrevem no formato certo, pesquisam o público e medem o resultado, sem as de produção pesada de vídeo.",
+      "rotina": "Posicionamento, campanhas, SEO, funil, conversão e relatório.",
+      "nucleo": [
+        {
+          "id": "marketing-skills-ch",
+          "papel": "Arquivo do negócio, pesquisa de cliente, CRO e copy"
+        },
+        {
+          "id": "kwp-marketing",
+          "papel": "Plano de campanha, conteúdo por formato e revisão de marca"
+        },
+        {
+          "id": "openseo",
+          "papel": "SEO sem pagar Semrush/Ahrefs"
+        },
+        {
+          "id": "agent-reach",
+          "papel": "Pesquisa de público no Reddit, YouTube e X"
+        },
+        {
+          "id": "metricool",
+          "papel": "Agenda e métricas das redes"
+        },
+        {
+          "id": "gravity-blueprint",
+          "papel": "Painel de linhas editoriais e conteúdos líderes"
+        }
+      ],
+      "extras": [
+        {
+          "id": "kwp-sales",
+          "papel": "Concorrentes e preparo de reunião"
+        },
+        {
+          "id": "kwp-zapier",
+          "papel": "Liga Gmail, Planilhas e WhatsApp"
+        },
+        {
+          "id": "chatwoot",
+          "papel": "Atendimento multicanal"
+        },
+        {
+          "id": "cal-diy",
+          "papel": "Agenda de reuniões com leads"
+        }
+      ],
+      "workflows": [
+        "W8",
+        "W5",
+        "W7"
+      ],
+      "primeiro_passo": "Rode a product-marketing do marketing-skills-ch para criar o arquivo do negócio. Todo o resto usa esse arquivo.",
+      "lacuna": null
+    },
+    "programacao": {
+      "nome": "Programação",
+      "sigla": "</>",
+      "porque": "Quem programa precisa de um agente que escreva menos código e erre menos, memória entre sessões, custo de modelo baixo e segurança antes de instalar qualquer coisa. Por isso essa área junta produtividade do Claude Code, infraestrutura e construção de apps.",
+      "rotina": "Construir sites e apps, clonar produtos, corrigir bugs e automatizar o próprio fluxo.",
+      "nucleo": [
+        {
+          "id": "replica-skill",
+          "papel": "Do mapeamento do app original ao deploy do clone"
+        },
+        {
+          "id": "kwp-engineering",
+          "papel": "Conserto guiado e documentação"
+        },
+        {
+          "id": "kwp-product-management",
+          "papel": "Especificação antes de construir"
+        },
+        {
+          "id": "ponytail",
+          "papel": "Código só do tamanho necessário"
+        },
+        {
+          "id": "claude-mem",
+          "papel": "Memória entre sessões"
+        },
+        {
+          "id": "skillspector",
+          "papel": "Scanner de segurança antes de instalar"
+        }
+      ],
+      "extras": [
+        {
+          "id": "frontend-design",
+          "papel": "Direção visual da interface"
+        },
+        {
+          "id": "ui-craft",
+          "papel": "Telas sem cara de IA"
+        },
+        {
+          "id": "headroom",
+          "papel": "Comprime contexto e economiza tokens"
+        },
+        {
+          "id": "freellmapi",
+          "papel": "Modelos grátis atrás de um endereço"
+        },
+        {
+          "id": "omniroute",
+          "papel": "Gateway para centenas de provedores"
+        },
+        {
+          "id": "claude-code-setup",
+          "papel": "Recomenda automações para o projeto"
+        },
+        {
+          "id": "task-observer",
+          "papel": "Transforma correções repetidas em skills"
+        },
+        {
+          "id": "pixel-agents",
+          "papel": "Vê os terminais trabalhando"
+        }
+      ],
+      "workflows": [
+        "W6",
+        "W9"
+      ],
+      "primeiro_passo": "Instale o SkillSpector e o claude-mem, depois rode /novo-projeto W6.",
+      "lacuna": null
+    },
+    "arquitetura": {
+      "nome": "Arquitetura",
+      "sigla": "AR",
+      "porque": "Arquitetura e interiores vendem pelo visual do espaço: croqui, perspectiva, passeio de câmera e portfólio. O catálogo ainda não tem CAD nem BIM, então essa área reúne o que ajuda a apresentar e vender o projeto.",
+      "rotina": "Apresentação de projeto, moodboard, passeio animado, portfólio e gestão de obra.",
+      "nucleo": [
+        {
+          "id": "humanblender-camera",
+          "papel": "Passeio de câmera no Blender e prompt de vídeo"
+        },
+        {
+          "id": "claude-drawing-skill",
+          "papel": "Croqui em aquarela, nanquim e outros estilos"
+        },
+        {
+          "id": "personagens-com-cara-de-filme",
+          "papel": "Prompts de locação e ambiente com luz de cinema"
+        },
+        {
+          "id": "ltx",
+          "papel": "Vídeo do ambiente gerado localmente"
+        },
+        {
+          "id": "openproject",
+          "papel": "Cronograma de obra em Gantt"
+        },
+        {
+          "id": "ui-craft",
+          "papel": "Site de portfólio"
+        }
+      ],
+      "extras": [
+        {
+          "id": "storyboard-cinematografico",
+          "papel": "Sequência de apresentação do projeto"
+        },
+        {
+          "id": "open-higgsfield",
+          "papel": "Estúdio de imagem e vídeo"
+        },
+        {
+          "id": "cal-diy",
+          "papel": "Agenda de visitas e reuniões"
+        },
+        {
+          "id": "chatwoot",
+          "papel": "Atendimento de clientes"
+        }
+      ],
+      "workflows": [
+        "W6",
+        "W4",
+        "W7"
+      ],
+      "primeiro_passo": "Comece pelo humanblender-camera com um modelo do Blender para gerar o passeio do ambiente.",
+      "lacuna": "Faltam ferramentas de CAD/BIM e render arquitetônico. Mande URLs dessa área para entrar no manual."
+    },
+    "fashion": {
+      "nome": "Fashion",
+      "sigla": "FS",
+      "porque": "Moda depende de consistência: o mesmo modelo, a mesma peça e o mesmo visual em várias fotos e vídeos. Essa área junta o que mantém rosto, roupa e produto fiéis e o que transforma isso em campanha.",
+      "rotina": "Lookbook, campanha, ficha de modelo, conferência de peça e redes da marca.",
+      "nucleo": [
+        {
+          "id": "photoshooting",
+          "papel": "Ensaio e lookbook com visual travado"
+        },
+        {
+          "id": "character-sheet-studio",
+          "papel": "Ficha do modelo com o rosto real"
+        },
+        {
+          "id": "revisor-de-produto",
+          "papel": "Confere se a peça da arte bate com a oficial"
+        },
+        {
+          "id": "wan-scene-director",
+          "papel": "Recria vídeo com novos modelos e figurinos"
+        },
+        {
+          "id": "diretor-de-cinema",
+          "papel": "Filme de campanha com cara de filmado"
+        },
+        {
+          "id": "trapper-aesthetic",
+          "papel": "Conceitos de estética urbana e luxo de rua"
+        }
+      ],
+      "extras": [
+        {
+          "id": "personagens-com-cara-de-filme",
+          "papel": "Key art e pôster"
+        },
+        {
+          "id": "open-higgsfield",
+          "papel": "Estúdio de imagem e cinema"
+        },
+        {
+          "id": "instagram-agent-skill",
+          "papel": "Operação do Instagram"
+        },
+        {
+          "id": "metricool",
+          "papel": "Agenda e métricas"
+        }
+      ],
+      "workflows": [
+        "W7",
+        "W4",
+        "W5"
+      ],
+      "primeiro_passo": "Faça a ficha do modelo no character-sheet-studio e use no Photoshooting.",
+      "lacuna": "Faltam provador virtual e modelagem de roupa (molde). Mande URLs dessa área."
+    },
+    "studio": {
+      "nome": "Studio",
+      "sigla": "ST",
+      "porque": "Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vários clientes ao mesmo tempo. Aqui fica a esteira completa: roteiro, storyboard, geração, edição, voz, legenda e gestão das entregas.",
+      "rotina": "Produção de vídeo para clientes: comerciais, aulas, Reels, trailers e animação.",
+      "nucleo": [
+        {
+          "id": "openmontage",
+          "papel": "Estúdio completo dentro do Claude Code"
+        },
+        {
+          "id": "storyboard-cinematografico",
+          "papel": "Roteiro vira storyboard"
+        },
+        {
+          "id": "da-historia-aos-clipes",
+          "papel": "Roteiro vira clipes com prompt"
+        },
+        {
+          "id": "diretor-de-cinema",
+          "papel": "Cena com cara de filmado"
+        },
+        {
+          "id": "human-edit",
+          "papel": "Edição de vídeo falado em 9:16"
+        },
+        {
+          "id": "ffmpeg",
+          "papel": "Corte, conversão e exportação"
+        },
+        {
+          "id": "whisper",
+          "papel": "Transcrição e legenda local"
+        },
+        {
+          "id": "voicestudio",
+          "papel": "Voz e dublagem local"
+        }
+      ],
+      "extras": [
+        {
+          "id": "diretor-de-animacao",
+          "papel": "Animação 2D"
+        },
+        {
+          "id": "herk-edit-kit",
+          "papel": "Edição guiada pela transcrição"
+        },
+        {
+          "id": "remotion",
+          "papel": "Vídeo em código"
+        },
+        {
+          "id": "hyperframes",
+          "papel": "Vídeo em HTML"
+        },
+        {
+          "id": "ltx",
+          "papel": "Vídeo 4K local"
+        },
+        {
+          "id": "cap",
+          "papel": "Gravação de tela"
+        },
+        {
+          "id": "openproject",
+          "papel": "Gestão das entregas"
+        },
+        {
+          "id": "kwp-operations",
+          "papel": "Processo e rotina do estúdio"
+        }
+      ],
+      "workflows": [
+        "W1",
+        "W3",
+        "W4",
+        "W2"
+      ],
+      "primeiro_passo": "Monte a esteira com /novo-projeto W4 e padronize as entregas no openproject.",
+      "lacuna": null
+    },
+    "criador": {
+      "nome": "Criador de Conteúdo",
+      "sigla": "CC",
+      "porque": "O criador publica com frequência e muitas vezes sozinho. Precisa de ideia, roteiro, vídeo rápido (com ou sem aparecer), legenda e saber o que funcionou. Aqui o foco é volume com qualidade e pouco custo.",
+      "rotina": "Ideias, roteiros, Reels, Shorts, vídeos longos e análise do que funcionou.",
+      "nucleo": [
+        {
+          "id": "social-media-skills",
+          "papel": "Ganchos, roteiros e posts na sua voz"
+        },
+        {
+          "id": "hyperframes",
+          "papel": "Vídeo animado sem aparecer"
+        },
+        {
+          "id": "vox-director",
+          "papel": "Explicativo em colagem"
+        },
+        {
+          "id": "human-edit",
+          "papel": "Edição do vídeo falado"
+        },
+        {
+          "id": "whisper",
+          "papel": "Legendas"
+        },
+        {
+          "id": "gravity-blueprint",
+          "papel": "O que funcionou e por quê"
+        }
+      ],
+      "extras": [
+        {
+          "id": "bang-motion",
+          "papel": "Aberturas e vinhetas"
+        },
+        {
+          "id": "herk-edit-kit",
+          "papel": "Cortes guiados pela transcrição"
+        },
+        {
+          "id": "longcat-avatar",
+          "papel": "Avatar falando a partir de foto"
+        },
+        {
+          "id": "voicestudio",
+          "papel": "Narração local"
+        },
+        {
+          "id": "agent-reach",
+          "papel": "Pesquisa do que está em alta"
+        },
+        {
+          "id": "metricool",
+          "papel": "Agenda e métricas"
+        }
+      ],
+      "workflows": [
+        "W2",
+        "W1",
+        "W3",
+        "W7"
+      ],
+      "primeiro_passo": "Crie o arquivo de voz no social-media-skills e rode /novo-projeto W2.",
+      "lacuna": null
+    },
+    "marca": {
+      "nome": "Marca",
+      "sigla": "MC",
+      "porque": "Marca é identidade: posicionamento, voz, visual e coerência em tudo que sai. Essa área reúne o que define e protege a identidade, separada do marketing, que cuida da distribuição e da venda.",
+      "rotina": "Posicionamento, identidade visual, guia de marca, lançamento e revisão de peças.",
+      "nucleo": [
+        {
+          "id": "marketing-skills-ch",
+          "papel": "Posicionamento e arquivo do negócio"
+        },
+        {
+          "id": "kwp-marketing",
+          "papel": "Revisão de marca nas peças"
+        },
+        {
+          "id": "impeccable",
+          "papel": "Vocabulário e revisão de design"
+        },
+        {
+          "id": "taste-skill",
+          "papel": "Direção de arte e referências"
+        },
+        {
+          "id": "kwp-design",
+          "papel": "Textos da interface e acessibilidade"
+        },
+        {
+          "id": "revisor-de-produto",
+          "papel": "Produto fiel nas artes"
+        }
+      ],
+      "extras": [
+        {
+          "id": "ui-craft",
+          "papel": "Brief, tokens e páginas da marca"
+        },
+        {
+          "id": "product-launch-motion",
+          "papel": "Vídeo de lançamento"
+        },
+        {
+          "id": "motion-design-skills",
+          "papel": "Fundamentos de motion da marca"
+        },
+        {
+          "id": "lottie-web",
+          "papel": "Animações leves do logo e ícones"
+        },
+        {
+          "id": "claude-drawing-skill",
+          "papel": "Ilustrações em estilo próprio"
+        }
+      ],
+      "workflows": [
+        "W8",
+        "W7",
+        "W6"
+      ],
+      "primeiro_passo": "Defina posicionamento e voz com o marketing-skills-ch e grave as cores e fontes em marca.md no projeto.",
+      "lacuna": null
+    },
+    "influencer": {
+      "nome": "Influencer",
+      "sigla": "IN",
+      "porque": "O influencer é a própria marca e vive de constância, relacionamento e parcerias. Diferente do criador, o centro aqui é a conta: agenda, imagem pessoal consistente, respostas e métricas para mostrar às marcas.",
+      "rotina": "Operação diária do perfil, imagem pessoal, publis, parcerias e relatório para marcas.",
+      "nucleo": [
+        {
+          "id": "instagram-agent-skill",
+          "papel": "Reels, ganchos e operação da conta"
+        },
+        {
+          "id": "social-media-skills",
+          "papel": "Posts na sua voz"
+        },
+        {
+          "id": "metricool",
+          "papel": "Agenda e relatório de métricas"
+        },
+        {
+          "id": "photoshooting",
+          "papel": "Fotos consistentes de perfil e publi"
+        },
+        {
+          "id": "human-edit",
+          "papel": "Edição do vídeo falado"
+        },
+        {
+          "id": "gravity-blueprint",
+          "papel": "Comentários e perfis que mais interagem"
+        }
+      ],
+      "extras": [
+        {
+          "id": "character-sheet-studio",
+          "papel": "Sua ficha para gerar imagens fiéis"
+        },
+        {
+          "id": "longcat-avatar",
+          "papel": "Vídeo seu a partir de foto e áudio"
+        },
+        {
+          "id": "voicestudio",
+          "papel": "Clone da sua voz, local"
+        },
+        {
+          "id": "cal-diy",
+          "papel": "Agenda de publis e reuniões"
+        },
+        {
+          "id": "kwp-zapier",
+          "papel": "Leva propostas para planilha e WhatsApp"
+        }
+      ],
+      "workflows": [
+        "W5",
+        "W1",
+        "W7"
+      ],
+      "primeiro_passo": "Ligue o Metricool e rode /novo-projeto W5 para colocar o perfil em piloto automático com aprovação.",
+      "lacuna": null
+    }
+  }
 }

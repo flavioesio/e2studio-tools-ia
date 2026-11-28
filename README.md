@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **86 ferramentas · 9 workflows · 18 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **86 ferramentas · 9 workflows · 18 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -13,6 +13,196 @@ python scripts/novo_projeto.py            # pergunta o objetivo
 python scripts/novo_projeto.py --workflow W2
 ```
 No Claude Code, aberto nesta pasta: `/novo-projeto` (ou `/novo-projeto W2`).
+
+## Ferramentas por emprego
+
+O catálogo é organizado pelo que cada coisa é (skill, plugin, modelo…) e os workflows pelo que você quer entregar. Esta seção cruza as duas coisas com quem faz o trabalho. A mesma ferramenta muda de papel conforme a profissão: o Photoshooting é lookbook para a moda, ensaio de produto para a marca e foto de perfil para o influencer. Separar por emprego serve para três coisas: mostrar só o que importa para aquela rotina, em vez de 86 opções; dar um kit inicial pronto para cada cliente ou vaga que o estúdio atender; e deixar claro onde o catálogo ainda não cobre a área.
+
+### Marketing
+
+Marketing vive de mensagem, pesquisa e número. Aqui ficam as ferramentas que posicionam a oferta, escrevem no formato certo, pesquisam o público e medem o resultado, sem as de produção pesada de vídeo.
+
+**Rotina:** Posicionamento, campanhas, SEO, funil, conversão e relatório.  
+**Workflows:** W8, W5, W7  
+**Primeiro passo:** Rode a product-marketing do marketing-skills-ch para criar o arquivo do negócio. Todo o resto usa esse arquivo.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | Marketing Skills (Corey Haines) | Arquivo do negócio, pesquisa de cliente, CRO e copy |
+| Essencial | Marketing (Anthropic) | Plano de campanha, conteúdo por formato e revisão de marca |
+| Essencial | OpenSEO | SEO sem pagar Semrush/Ahrefs |
+| Essencial | Agent Reach | Pesquisa de público no Reddit, YouTube e X |
+| Essencial | Metricool (conector) | Agenda e métricas das redes |
+| Essencial | gravity-blueprint | Painel de linhas editoriais e conteúdos líderes |
+| Para ir além | Sales (Anthropic) | Concorrentes e preparo de reunião |
+| Para ir além | Zapier (plugin) | Liga Gmail, Planilhas e WhatsApp |
+| Para ir além | Chatwoot | Atendimento multicanal |
+| Para ir além | Cal.diy | Agenda de reuniões com leads |
+
+### Programação
+
+Quem programa precisa de um agente que escreva menos código e erre menos, memória entre sessões, custo de modelo baixo e segurança antes de instalar qualquer coisa. Por isso essa área junta produtividade do Claude Code, infraestrutura e construção de apps.
+
+**Rotina:** Construir sites e apps, clonar produtos, corrigir bugs e automatizar o próprio fluxo.  
+**Workflows:** W6, W9  
+**Primeiro passo:** Instale o SkillSpector e o claude-mem, depois rode /novo-projeto W6.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | replica-skill (pacote) | Do mapeamento do app original ao deploy do clone |
+| Essencial | Engineering (Anthropic) | Conserto guiado e documentação |
+| Essencial | Product Management (Anthropic) | Especificação antes de construir |
+| Essencial | Ponytail | Código só do tamanho necessário |
+| Essencial | Claude-Mem | Memória entre sessões |
+| Essencial | SkillSpector (NVIDIA) | Scanner de segurança antes de instalar |
+| Para ir além | frontend-design | Direção visual da interface |
+| Para ir além | UI Craft (Eduardo Calvo) | Telas sem cara de IA |
+| Para ir além | Headroom | Comprime contexto e economiza tokens |
+| Para ir além | FreeLLMAPI | Modelos grátis atrás de um endereço |
+| Para ir além | OmniRoute | Gateway para centenas de provedores |
+| Para ir além | Claude Code Setup (plugin oficial) | Recomenda automações para o projeto |
+| Para ir além | Task Observer | Transforma correções repetidas em skills |
+| Para ir além | Pixel Agents | Vê os terminais trabalhando |
+
+### Arquitetura
+
+Arquitetura e interiores vendem pelo visual do espaço: croqui, perspectiva, passeio de câmera e portfólio. O catálogo ainda não tem CAD nem BIM, então essa área reúne o que ajuda a apresentar e vender o projeto.
+
+**Rotina:** Apresentação de projeto, moodboard, passeio animado, portfólio e gestão de obra.  
+**Workflows:** W6, W4, W7  
+**Primeiro passo:** Comece pelo humanblender-camera com um modelo do Blender para gerar o passeio do ambiente.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | humanblender-camera | Passeio de câmera no Blender e prompt de vídeo |
+| Essencial | claude-drawing-skill | Croqui em aquarela, nanquim e outros estilos |
+| Essencial | Personagens com cara de filme | Prompts de locação e ambiente com luz de cinema |
+| Essencial | LTX 2.5 (Lightricks) | Vídeo do ambiente gerado localmente |
+| Essencial | OpenProject | Cronograma de obra em Gantt |
+| Essencial | UI Craft (Eduardo Calvo) | Site de portfólio |
+| Para ir além | storyboard-cinematografico | Sequência de apresentação do projeto |
+| Para ir além | Open-Higgsfield-AI | Estúdio de imagem e vídeo |
+| Para ir além | Cal.diy | Agenda de visitas e reuniões |
+| Para ir além | Chatwoot | Atendimento de clientes |
+
+> Falta: Faltam ferramentas de CAD/BIM e render arquitetônico. Mande URLs dessa área para entrar no manual.
+
+### Fashion
+
+Moda depende de consistência: o mesmo modelo, a mesma peça e o mesmo visual em várias fotos e vídeos. Essa área junta o que mantém rosto, roupa e produto fiéis e o que transforma isso em campanha.
+
+**Rotina:** Lookbook, campanha, ficha de modelo, conferência de peça e redes da marca.  
+**Workflows:** W7, W4, W5  
+**Primeiro passo:** Faça a ficha do modelo no character-sheet-studio e use no Photoshooting.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | Photoshooting | Ensaio e lookbook com visual travado |
+| Essencial | Character Sheet Studio | Ficha do modelo com o rosto real |
+| Essencial | Revisor de Produto (ficha de produto) | Confere se a peça da arte bate com a oficial |
+| Essencial | Wan Scene Director | Recria vídeo com novos modelos e figurinos |
+| Essencial | diretor-de-cinema | Filme de campanha com cara de filmado |
+| Essencial | Trapper Aesthetic (ideias visuais) | Conceitos de estética urbana e luxo de rua |
+| Para ir além | Personagens com cara de filme | Key art e pôster |
+| Para ir além | Open-Higgsfield-AI | Estúdio de imagem e cinema |
+| Para ir além | instagram-agent-skill | Operação do Instagram |
+| Para ir além | Metricool (conector) | Agenda e métricas |
+
+> Falta: Faltam provador virtual e modelagem de roupa (molde). Mande URLs dessa área.
+
+### Studio
+
+Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vários clientes ao mesmo tempo. Aqui fica a esteira completa: roteiro, storyboard, geração, edição, voz, legenda e gestão das entregas.
+
+**Rotina:** Produção de vídeo para clientes: comerciais, aulas, Reels, trailers e animação.  
+**Workflows:** W1, W3, W4, W2  
+**Primeiro passo:** Monte a esteira com /novo-projeto W4 e padronize as entregas no openproject.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | OpenMontage | Estúdio completo dentro do Claude Code |
+| Essencial | storyboard-cinematografico | Roteiro vira storyboard |
+| Essencial | da-historia-aos-clipes | Roteiro vira clipes com prompt |
+| Essencial | diretor-de-cinema | Cena com cara de filmado |
+| Essencial | human-edit | Edição de vídeo falado em 9:16 |
+| Essencial | FFmpeg | Corte, conversão e exportação |
+| Essencial | Whisper (OpenAI) | Transcrição e legenda local |
+| Essencial | VoiceStudio | Voz e dublagem local |
+| Para ir além | diretor-de-animacao | Animação 2D |
+| Para ir além | Herk Edit Kit (Nate Herk) | Edição guiada pela transcrição |
+| Para ir além | Remotion | Vídeo em código |
+| Para ir além | HyperFrames (HeyGen) | Vídeo em HTML |
+| Para ir além | LTX 2.5 (Lightricks) | Vídeo 4K local |
+| Para ir além | Cap | Gravação de tela |
+| Para ir além | OpenProject | Gestão das entregas |
+| Para ir além | Operations (Anthropic) | Processo e rotina do estúdio |
+
+### Criador de Conteúdo
+
+O criador publica com frequência e muitas vezes sozinho. Precisa de ideia, roteiro, vídeo rápido (com ou sem aparecer), legenda e saber o que funcionou. Aqui o foco é volume com qualidade e pouco custo.
+
+**Rotina:** Ideias, roteiros, Reels, Shorts, vídeos longos e análise do que funcionou.  
+**Workflows:** W2, W1, W3, W7  
+**Primeiro passo:** Crie o arquivo de voz no social-media-skills e rode /novo-projeto W2.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | Social Media Skills (Charlie Hills) | Ganchos, roteiros e posts na sua voz |
+| Essencial | HyperFrames (HeyGen) | Vídeo animado sem aparecer |
+| Essencial | vox-director | Explicativo em colagem |
+| Essencial | human-edit | Edição do vídeo falado |
+| Essencial | Whisper (OpenAI) | Legendas |
+| Essencial | gravity-blueprint | O que funcionou e por quê |
+| Para ir além | bang-motion | Aberturas e vinhetas |
+| Para ir além | Herk Edit Kit (Nate Herk) | Cortes guiados pela transcrição |
+| Para ir além | LongCat Video Avatar | Avatar falando a partir de foto |
+| Para ir além | VoiceStudio | Narração local |
+| Para ir além | Agent Reach | Pesquisa do que está em alta |
+| Para ir além | Metricool (conector) | Agenda e métricas |
+
+### Marca
+
+Marca é identidade: posicionamento, voz, visual e coerência em tudo que sai. Essa área reúne o que define e protege a identidade, separada do marketing, que cuida da distribuição e da venda.
+
+**Rotina:** Posicionamento, identidade visual, guia de marca, lançamento e revisão de peças.  
+**Workflows:** W8, W7, W6  
+**Primeiro passo:** Defina posicionamento e voz com o marketing-skills-ch e grave as cores e fontes em marca.md no projeto.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | Marketing Skills (Corey Haines) | Posicionamento e arquivo do negócio |
+| Essencial | Marketing (Anthropic) | Revisão de marca nas peças |
+| Essencial | Impeccable | Vocabulário e revisão de design |
+| Essencial | Taste Skill | Direção de arte e referências |
+| Essencial | Design (Anthropic) | Textos da interface e acessibilidade |
+| Essencial | Revisor de Produto (ficha de produto) | Produto fiel nas artes |
+| Para ir além | UI Craft (Eduardo Calvo) | Brief, tokens e páginas da marca |
+| Para ir além | Product Launch Motion | Vídeo de lançamento |
+| Para ir além | Motion Design Skills | Fundamentos de motion da marca |
+| Para ir além | Lottie Web | Animações leves do logo e ícones |
+| Para ir além | claude-drawing-skill | Ilustrações em estilo próprio |
+
+### Influencer
+
+O influencer é a própria marca e vive de constância, relacionamento e parcerias. Diferente do criador, o centro aqui é a conta: agenda, imagem pessoal consistente, respostas e métricas para mostrar às marcas.
+
+**Rotina:** Operação diária do perfil, imagem pessoal, publis, parcerias e relatório para marcas.  
+**Workflows:** W5, W1, W7  
+**Primeiro passo:** Ligue o Metricool e rode /novo-projeto W5 para colocar o perfil em piloto automático com aprovação.
+
+| Kit | Ferramenta | Papel |
+|---|---|---|
+| Essencial | instagram-agent-skill | Reels, ganchos e operação da conta |
+| Essencial | Social Media Skills (Charlie Hills) | Posts na sua voz |
+| Essencial | Metricool (conector) | Agenda e relatório de métricas |
+| Essencial | Photoshooting | Fotos consistentes de perfil e publi |
+| Essencial | human-edit | Edição do vídeo falado |
+| Essencial | gravity-blueprint | Comentários e perfis que mais interagem |
+| Para ir além | Character Sheet Studio | Sua ficha para gerar imagens fiéis |
+| Para ir além | LongCat Video Avatar | Vídeo seu a partir de foto e áudio |
+| Para ir além | VoiceStudio | Clone da sua voz, local |
+| Para ir além | Cal.diy | Agenda de publis e reuniões |
+| Para ir além | Zapier (plugin) | Leva propostas para planilha e WhatsApp |
 
 ## Workflows por objetivo
 

@@ -270,6 +270,21 @@ pre.cmd{background:rgba(5,5,7,.8);border-color:rgba(227,36,43,.18);box-shadow:in
 .dlbtn .ic{font-size:20px}.dlbtn b{display:block;font-size:14.5px}.dlbtn small{display:block;font-size:12px;opacity:.75}
 .logo{box-shadow:0 0 0 1px rgba(243,201,105,.6),0 0 24px rgba(227,36,43,.4)!important}
 .b.dl{background:rgba(227,36,43,.16)!important;color:#ff8a90!important;border-color:rgba(227,36,43,.5)!important}
+
+.why{max-width:980px;margin:6px 0 18px;padding:16px 20px;border-radius:14px;background:linear-gradient(135deg,rgba(227,36,43,.10),rgba(243,201,105,.06));border:1px solid rgba(227,36,43,.25)}
+.why h4{margin:0 0 6px;font:600 12px "JetBrains Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--neon)}.why p{margin:0;line-height:1.6}
+.emps .goal{display:flex;flex-direction:column;gap:2px}
+.sig{display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 6px;border-radius:7px;margin-bottom:6px;font:700 12px "JetBrains Mono",monospace;color:#ff8a90;border:1px solid rgba(227,36,43,.5);background:rgba(227,36,43,.1);width:max-content}
+.sig.big{min-width:54px;height:54px;font-size:17px;border-radius:12px;margin:0;color:var(--gold2);border-color:rgba(243,201,105,.5);background:rgba(243,201,105,.08)}
+.empc{margin-top:22px;padding:22px}.emph{display:flex;gap:16px;align-items:center}.emph h3{margin:0 0 3px;font-size:22px}
+.empwhy{margin:16px 0 4px;padding:12px 16px;border-left:2px solid var(--red);background:rgba(227,36,43,.06);border-radius:0 10px 10px 0}.empwhy p{margin:4px 0 0;line-height:1.55}
+.eh{margin:18px 0 8px;font:600 11.5px "JetBrains Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.etg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.et{padding:11px 13px;border-radius:11px;border:1px solid rgba(255,255,255,.08);background:var(--glass2);cursor:pointer;transition:all .2s;font-size:13px}
+.et.core{border-color:rgba(243,201,105,.3)}.et:hover{transform:translateY(-2px);border-color:var(--red);box-shadow:0 0 22px -8px rgba(227,36,43,.6)}
+.eth{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:3px}.eth b{font-size:14px}
+.empfoot{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:800px){.empfoot{grid-template-columns:1fr}}
+.lac{margin-top:10px;padding:10px 12px;border-radius:10px;border:1px dashed rgba(227,36,43,.55);color:#ffb3b7;font-size:13px}
 </style>
 </head>
 <body>
@@ -280,6 +295,7 @@ pre.cmd{background:rgba(5,5,7,.8);border-color:rgba(227,36,43,.18);box-shadow:in
   <nav>
     <button data-v="catalogo" class="on">Catálogo</button>
     <button data-v="workflows">Workflows</button>
+    <button data-v="empregos">Empregos</button>
     <button data-v="fontes">Fontes</button>
     <button data-v="como">Como usar</button>
   </nav>
@@ -304,6 +320,7 @@ pre.cmd{background:rgba(5,5,7,.8);border-color:rgba(227,36,43,.18);box-shadow:in
         <div class="fgroup"><h4>Categoria</h4><div class="chips" id="f-cat"></div></div>
         <div class="fgroup"><h4>Custo</h4><div class="chips" id="f-custo"></div></div>
         <div class="fgroup"><h4>Status</h4><div class="chips" id="f-status"></div></div>
+        <div class="fgroup"><h4>Emprego</h4><div class="chips" id="f-emp"></div></div>
         <div class="fgroup"><h4>Workflow</h4><div class="chips" id="f-wf"></div></div>
         <div class="fgroup"><h4>Área de uso</h4><div class="chips" id="f-area"></div></div>
         <button class="reset" id="reset">Limpar filtros</button></div></details>
@@ -316,6 +333,12 @@ pre.cmd{background:rgba(5,5,7,.8);border-color:rgba(227,36,43,.18);box-shadow:in
     <p class="muted" style="max-width:860px;margin:4px 0 14px">Escolha o objetivo e o tipo de trabalho. Cada workflow traz a melhor combinação de ferramentas por etapa, as alternativas, as perguntas iniciais e um comando que instala e monta o projeto passo a passo.</p>
     <div class="goals" id="goals"></div>
     <div id="wfs"></div>
+  </section>
+  <section id="v-empregos" hidden>
+    <h2 class="wfh">Ferramentas por emprego</h2>
+    <div class="why" id="emp-why"></div>
+    <div class="goals emps" id="emps"></div>
+    <div id="emp"></div>
   </section>
   <section id="v-fontes" hidden>
     <p class="muted">Cada URL analisada recebe um ID (R1, R2…). As fichas mostram de qual fonte cada ferramenta veio.</p>
@@ -342,7 +365,7 @@ const fmtD = d=> d? d.split('-').reverse().join('/') : '—';
 const custoCls = c=> /^Grátis/.test(c)?'free': c==='Pago'?'paid':'mix';
 const custoGrp = c=> /^Grátis/.test(c)?'Grátis': c==='Pago'?'Pago':'Misto / desconhecido';
 const statusGrp = s=> /^Instalado/.test(s)||s==='Conectado'?'Já tenho': s;
-const state = {q:'',custo:new Set(),status:new Set(),wf:new Set(),area:new Set(),cat:new Set(),sort:'cat'};
+const state = {q:'',custo:new Set(),status:new Set(),wf:new Set(),area:new Set(),cat:new Set(),emp:new Set(),sort:'cat'};
 
 $('#sub').textContent = `Ferramentas & Workflows · ${T.length} ferramentas · ${D.workflows.length} workflows · atualizado em ${fmtD(D.atualizado)}`;
 $('#foot').innerHTML = `Dados em <code>data/catalog.json</code> · estrelas conferidas em ${fmtD(D.atualizado)} · gerado por <code>scripts/build.py</code>`;
@@ -356,7 +379,7 @@ function stats(){
 }
 function chips(el,key,values,label=x=>x){
   const counts={}; values.forEach(v=>counts[v]=(counts[v]||0)+1);
-  const order=key==='cat'?Object.keys(D.categorias):key==='area'?Object.keys(D.areas):null;
+  const order=key==='emp'?Object.keys(D.empregos):key==='cat'?Object.keys(D.categorias):key==='area'?Object.keys(D.areas):null;
   const keys=Object.keys(counts).sort((a,b)=>order?order.indexOf(a)-order.indexOf(b):key==='wf'?a.localeCompare(b):counts[b]-counts[a]);
   $(el).innerHTML=keys.map(k=>`<span class="chip" data-k="${key}" data-v="${esc(k)}">${esc(label(k))}<small>${counts[k]}</small></span>`).join('');
 }
@@ -364,6 +387,7 @@ function buildFilters(){
   chips('#f-custo','custo',T.map(t=>custoGrp(t.custo)));
   chips('#f-status','status',T.map(t=>statusGrp(t.status)));
   chips('#f-wf','wf',T.flatMap(t=>t.workflows),k=>`${k} · ${WF[k].nome.split(' ').slice(0,3).join(' ')}`);
+  chips('#f-emp','emp',T.flatMap(t=>t.empregos||[]),k=>D.empregos[k].nome);
   chips('#f-cat','cat',T.map(t=>t.categoria),k=>D.categorias[k].nome);
   chips('#f-area','area',T.map(t=>t.area),k=>D.areas[k].nome);
   document.querySelectorAll('.side .chip').forEach(c=>c.onclick=()=>{
@@ -378,6 +402,7 @@ function match(t){
   if(state.wf.size && !t.workflows.some(w=>state.wf.has(w))) return false;
   if(state.area.size && !state.area.has(t.area)) return false;
   if(state.cat.size && !state.cat.has(t.categoria)) return false;
+  if(state.emp.size && !(t.empregos||[]).some(e=>state.emp.has(e))) return false;
   return true;
 }
 function card(t){
@@ -427,6 +452,7 @@ function open(id){
    ${links.length?`<div class="dsec"><h4>Links originais</h4>${links.map(l=>`<div style="margin:4px 0">${l}</div>`).join('')}</div>`:''}
    ${(t.skills_destaque||[]).length?`<div class="dsec"><h4>Skills em destaque (${t.skills_destaque.length}) — como usar</h4>${t.skills_destaque.map(k=>`<div class="sk"><div class="skh"><b>${esc(k.nome)}</b> <code>${esc(k.comando)}</code></div><div class="muted" style="font-size:13px;margin:3px 0 6px">${esc(k.faz)}</div>${k.dica?`<div class="skd">Dica: ${esc(k.dica)}</div>`:''}<div class="prompt" style="font-size:12.8px">${esc(k.prompt)}${copyBtn(k.prompt)}</div></div>`).join('')}</div>`:''}
    ${t.instalar?`<div class="dsec"><h4>Instalar</h4><pre class="cmd">${esc(t.instalar)}${copyBtn(t.instalar)}</pre><p class="muted" style="font-size:12.5px;margin:8px 0 0">Antes de instalar, passe o SkillSpector (NVIDIA) e peça ao Claude para ler o repositório e confirmar o que ele instala.</p></div>`:''}
+   ${(t.empregos||[]).length?`<div class="dsec"><h4>Empregos que usam</h4>${t.empregos.map(k=>{const e=D.empregos[k];const x=[...e.nucleo,...e.extras].find(y=>y.id===t.id);return `<div style="margin:6px 0"><a href="#" data-emp="${k}"><b>${esc(e.nome)}</b></a> <span class="muted">— ${esc(x.papel)}</span></div>`}).join('')}</div>`:''}
    ${t.workflows.length?`<div class="dsec"><h4>Workflows sugeridos</h4>${t.workflows.map(w=>`<div style="margin:6px 0"><span class="b gold">${w}</span> <b>${esc(WF[w].nome)}</b> <span class="muted">— ${esc(WF[w].para)}</span><br><a href="#" data-wf="${w}">ver passo a passo →</a></div>`).join('')}</div>`:''}
    <div class="dsec"><h4>De onde veio (quem divulgou)</h4>${t.fontes.map(f=>{const s=FT[f]; if(!s) return `<div class="src"><span class="id">—</span><div>${esc(f)} (skill/conector que você já tinha)</div></div>`;
       return `<div class="src"><span class="id">${s.id}</span><div><a href="${s.url}" target="_blank" rel="noopener">${esc(s.autor)} · ${esc(s.plataforma)}</a>${s.perfil?` · <a href="${s.perfil}" target="_blank" rel="noopener">perfil</a>`:''}${s.url_entrega?` · <a href="${s.url_entrega}" target="_blank" rel="noopener">página de entrega</a>`:''}<br><span class="muted">${esc(s.resumo)} ${s.engajamento&&s.engajamento!=='—'?'· '+esc(s.engajamento):''}</span></div></div>`}).join('')}</div>`;
@@ -441,6 +467,7 @@ function bindCommon(root){
   root.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{$('#lb img').src=i.src;$('#lb').classList.add('on')});
   root.querySelectorAll('[data-wf]').forEach(a=>a.onclick=e=>{e.preventDefault();close();goalSel='todos';renderGoals();renderWfs();show('workflows');setTimeout(()=>document.getElementById('wf-'+a.dataset.wf)?.scrollIntoView({behavior:'smooth'}),50)});
   root.querySelectorAll('[data-tool]').forEach(a=>a.onclick=()=>open(a.dataset.tool));
+  root.querySelectorAll('[data-emp]').forEach(a=>a.onclick=e=>{e.preventDefault();close();empSel=a.dataset.emp;renderEmps();show('empregos')});
 }
 $('#lb').onclick=()=>$('#lb').classList.remove('on');
 let goalSel='todos';
@@ -527,17 +554,35 @@ function renderComo(){
   <h3>Atualizar estrelas</h3>
   <p>No repositório, a GitHub Action <code>update-stats</code> roda toda segunda-feira, atualiza as estrelas e datas e regera o site. Para rodar à mão: <code>python scripts/update_github_stats.py &amp;&amp; python scripts/build.py</code>.</p>`;
 }
+
+let empSel=Object.keys(D.empregos||{})[0];
+function empTool(x,core){const t=byId[x.id];return `<div class="et ${core?'core':''}" data-tool="${x.id}"><div class="eth"><b>${esc(t.nome)}</b><span class="b ${custoCls(t.custo)}">${esc(t.custo)}</span>${t.github?.stars!=null?`<span class="muted" style="font-size:12px">★${fmtN(t.github.stars)}</span>`:''}${t.download?'<span class="b dl">⬇</span>':''}</div><div class="muted">${esc(x.papel)}</div></div>`}
+function renderEmps(){
+  $('#emp-why').innerHTML=`<h4>Por que separar por emprego</h4><p>${esc(D.empregos_intro||'')}</p>`;
+  $('#emps').innerHTML=Object.entries(D.empregos).map(([k,e])=>`<button class="goal ${empSel===k?'on':''}" data-e="${k}"><span class="sig">${esc(e.sigla)}</span><b>${esc(e.nome)}</b><span>${e.nucleo.length+e.extras.length} ferramentas</span></button>`).join('');
+  document.querySelectorAll('#emps .goal').forEach(b=>b.onclick=()=>{empSel=b.dataset.e;renderEmps();$('#emp').scrollIntoView({behavior:'smooth',block:'start'})});
+  const e=D.empregos[empSel];
+  $('#emp').innerHTML=`<div class="wfc empc"><div class="emph"><span class="sig big">${esc(e.sigla)}</span><div><h3>${esc(e.nome)}</h3><div class="muted">${esc(e.rotina)}</div></div></div>
+   <div class="empwhy"><b>Por que esta área tem um kit próprio</b><p>${esc(e.porque)}</p></div>
+   <h4 class="eh">Kit essencial</h4><div class="etg">${e.nucleo.map(x=>empTool(x,true)).join('')}</div>
+   <h4 class="eh">Para ir além</h4><div class="etg">${e.extras.map(x=>empTool(x)).join('')}</div>
+   <div class="empfoot"><div><h4 class="eh">Workflows indicados</h4>${e.workflows.map(w=>`<div style="margin:6px 0"><span class="b gold">${w}</span> <a href="#" data-wf="${w}">${esc(WF[w].nome)}</a></div>`).join('')}</div>
+   <div><h4 class="eh">Primeiro passo</h4><p>${esc(e.primeiro_passo)}</p>${e.lacuna?`<div class="lac"><b>O que ainda falta</b><br>${esc(e.lacuna)}</div>`:''}</div></div>
+   <p style="margin:14px 0 0"><a href="#" id="emp-cat">Ver estas ferramentas no catálogo →</a></p></div>`;
+  bindCommon($('#emp'));
+  $('#emp-cat').onclick=ev=>{ev.preventDefault();state.emp.clear();state.emp.add(empSel);document.querySelectorAll('#f-emp .chip').forEach(c=>c.classList.toggle('on',c.dataset.v===empSel));render();show('catalogo')};
+}
 function show(v){
   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
-  ['catalogo','workflows','fontes','como'].forEach(x=>$('#v-'+x).hidden=x!==v);
+  ['catalogo','workflows','empregos','fontes','como'].forEach(x=>$('#v-'+x).hidden=x!==v);
   window.scrollTo(0,0);
 }
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 $('#q').oninput=e=>{state.q=e.target.value;render()};
 $('#sort').onchange=e=>{state.sort=e.target.value;render()};
-$('#reset').onclick=()=>{['custo','status','wf','area','cat'].forEach(k=>state[k].clear());state.q='';$('#q').value='';document.querySelectorAll('.side .chip.on').forEach(c=>c.classList.remove('on'));render()};
+$('#reset').onclick=()=>{['custo','status','wf','area','cat','emp'].forEach(k=>state[k].clear());state.q='';$('#q').value='';document.querySelectorAll('.side .chip.on').forEach(c=>c.classList.remove('on'));render()};
 if(innerWidth<901) $('#fbox').removeAttribute('open');
-stats();buildFilters();render();renderGoals();renderWfs();renderFontes();renderComo();
+stats();buildFilters();render();renderGoals();renderWfs();renderEmps();renderFontes();renderComo();
 </script>
 
 <script>
@@ -577,7 +622,7 @@ contar();
 // revelar ao rolar + luz e inclinação nos cartões
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -40px 0px'});
 function prepara(root){
-  root.querySelectorAll('.card:not(.rv), .wfc:not(.rv), .goal:not(.rv), .cathead:not(.rv)').forEach((c, i) => {
+  root.querySelectorAll('.card:not(.rv), .wfc:not(.rv), .goal:not(.rv), .cathead:not(.rv), .et:not(.rv)').forEach((c, i) => {
     c.classList.add('rv'); c.style.transitionDelay = Math.min(i % 9, 8) * 35 + 'ms'; io.observe(c);
     if (c.classList.contains('card') && !reduce) {
       c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;

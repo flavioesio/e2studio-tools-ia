@@ -31,6 +31,11 @@ def validate(d):
         for img in t["imagens"]:
             if not img.startswith("http"):
                 assert (ROOT / "docs" / img).exists(), f"{t['id']}: imagem {img} não encontrada"
+    for k, e in d.get("empregos", {}).items():
+        for x in e["nucleo"] + e["extras"]:
+            assert x["id"] in idset, f"emprego {k}: ferramenta {x['id']} não existe"
+        for w in e["workflows"]:
+            assert w in wfs, f"emprego {k}: workflow {w} não existe"
     for w in d["workflows"]:
         assert w["grupo"] in d["grupos"], f"{w['id']}: grupo {w['grupo']} não existe"
         for f in w["ferramentas"]:
@@ -53,7 +58,7 @@ def fmt_stars(n):
 def readme(d):
     L = []
     L.append("# E2Studio IA — Ferramentas & Workflows\n")
-    L.append(f"Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. "
+    L.append(f"Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. "
              f"**{len(d['ferramentas'])} ferramentas · {len(d['workflows'])} workflows · "
              f"{len(d['fontes'])} URLs analisadas** · atualizado em {d['atualizado']}.\n")
     L.append("**Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.\n")
@@ -61,8 +66,22 @@ def readme(d):
     L.append("## Começar um projeto (um comando)\n")
     L.append("```bash\npython scripts/novo_projeto.py            # pergunta o objetivo\npython scripts/novo_projeto.py --workflow W2\n```")
     L.append("No Claude Code, aberto nesta pasta: `/novo-projeto` (ou `/novo-projeto W2`).\n")
-    L.append("## Workflows por objetivo\n")
     byid = {t["id"]: t for t in d["ferramentas"]}
+    if d.get("empregos"):
+        L.append("## Ferramentas por emprego\n")
+        L.append(d.get("empregos_intro", "") + "\n")
+        for k, e in d["empregos"].items():
+            L.append(f"### {e['nome']}\n")
+            L.append(f"{e['porque']}\n")
+            L.append(f"**Rotina:** {e['rotina']}  \n**Workflows:** {', '.join(e['workflows'])}  \n**Primeiro passo:** {e['primeiro_passo']}\n")
+            L.append("| Kit | Ferramenta | Papel |\n|---|---|---|")
+            for tag, lst in (("Essencial", e["nucleo"]), ("Para ir além", e["extras"])):
+                for x in lst:
+                    L.append(f"| {tag} | {byid[x['id']]['nome']} | {x['papel']} |")
+            if e.get("lacuna"):
+                L.append(f"\n> Falta: {e['lacuna']}")
+            L.append("")
+        L.append("## Workflows por objetivo\n")
     for gk, g in d["grupos"].items():
         ws = [w for w in d["workflows"] if w["grupo"] == gk]
         if not ws:

@@ -61,3 +61,9 @@ A **área de uso** (`areas`, A–M: vídeo, voz, Instagram, design…) diz para 
  "site": "…", "criador": {"nome": "…", "url": "…"}, "instalar": "comando", "imagens": ["assets/img/x-1.jpg"], "tags": []
 }
 ```
+
+## Itens sem URL de referência
+Se um item não tem repositório nem site, mas temos o arquivo (skill ou plugin instalado na conta, arquivo enviado pelo usuário), ele entra com download direto:
+- empacote a pasta em `docs/assets/downloads/<id>.zip` (a pasta da skill na raiz do zip, com o SKILL.md dentro);
+- preencha `download{arquivo, tipo: skill|plugin, pasta, arquivos, tamanho, como}` na ficha;
+- o build recusa ficha sem URL e sem arquivo. Se não houver nem URL nem arquivo, o item vai para `descartados`.

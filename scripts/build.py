@@ -25,6 +25,9 @@ def validate(d):
             assert f in fontes or f == "Já tinha", f"{t['id']}: fonte {f} não existe"
         for w in t["workflows"]:
             assert w in wfs, f"{t['id']}: workflow {w} não existe"
+        if t.get("download"):
+            assert (ROOT / "docs" / t["download"]["arquivo"]).exists(), f"{t['id']}: download {t['download']['arquivo']} não encontrado"
+        assert (t.get("github") or {}).get("url") or t.get("site") or t.get("download"), f"{t['id']}: sem URL e sem arquivo para baixar"
         for img in t["imagens"]:
             if not img.startswith("http"):
                 assert (ROOT / "docs" / img).exists(), f"{t['id']}: imagem {img} não encontrada"
@@ -87,7 +90,7 @@ def readme(d):
         L.append("| --- | --- | --- | --- | --- | --- | --- |")
         for t in items:
             g = t.get("github") or {}
-            name = f"[{t['nome']}]({g['url']})" if g.get("url") else (f"[{t['nome']}]({t['site']})" if t.get("site") else t["nome"])
+            name = f"[{t['nome']}]({g['url']})" if g.get("url") else (f"[{t['nome']}]({t['site']})" if t.get("site") else (f"{t['nome']} ([⬇ baixar](docs/{t['download']['arquivo']}))" if t.get("download") else t["nome"]))
             L.append(f"| {name} | {d['areas'][t['area']]['nome']} | {t['custo']} | {fmt_stars(g.get('stars'))} | {g.get('updated') or '—'} | {t['status']} | {t['descricao']} |")
         L.append("")
     L.append("## Fontes analisadas\n")

@@ -2220,6 +2220,132 @@
    "instalar": null,
    "imagens": [],
    "tags": []
+  },
+  {
+   "id": "lottie-motion-design-skill",
+   "nome": "Lottie Motion Design Skill (LottieFiles)",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Princípios universais de motion design para agentes: tempo, easing, coreografia e os princípios de animação da Disney adaptados para interface. Feita pela LottieFiles.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code / Codex / Cursor",
+   "status": "Novo",
+   "confianca": "Verificado (repositório aparece no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "LottieFiles/motion-design-skill",
+    "url": "https://github.com/LottieFiles/motion-design-skill",
+    "stars": 3815,
+    "forks": 294,
+    "license": "MIT",
+    "updated": "2026-11-23",
+    "created": "2026-03-12",
+    "owner": "LottieFiles",
+    "owner_url": "https://github.com/LottieFiles",
+    "owner_type": "Organization",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": "https://lottiefiles.com",
+   "criador": {
+    "nome": "LottieFiles",
+    "url": "https://github.com/LottieFiles"
+   },
+   "instalar": "npx skills add LottieFiles/motion-design-skill",
+   "imagens": [],
+   "tags": [
+    "lottie"
+   ]
+  },
+  {
+   "id": "animate-cth9191",
+   "nome": "Animate",
+   "categoria": "B",
+   "tipo": "Skill",
+   "descricao": "Animação procedural em qualquer estilo: vídeos curtos em um único arquivo canvas, com história, visual e storyboard aprovados por etapas. Tem 7 estilos prontos ou um copiado das suas referências, sincroniza com a sua música e gera todos os formatos a partir de uma peça.",
+   "custo": "Grátis",
+   "custo_detalhe": "MIT",
+   "onde_roda": "Claude Code",
+   "status": "Novo",
+   "confianca": "Verificado (repositório aparece no vídeo)",
+   "fontes": [
+    "R8"
+   ],
+   "workflows": [
+    "W2"
+   ],
+   "github": {
+    "repo": "cth9191/animate",
+    "url": "https://github.com/cth9191/animate",
+    "stars": 2330,
+    "forks": 293,
+    "license": "MIT",
+    "updated": "2026-10-05",
+    "created": "2026-10-04",
+    "owner": "cth9191",
+    "owner_url": "https://github.com/cth9191",
+    "owner_type": "User",
+    "homepage": null,
+    "checked": "2026-11-28"
+   },
+   "site": null,
+   "criador": {
+    "nome": "cth9191",
+    "url": "https://github.com/cth9191"
+   },
+   "instalar": null,
+   "imagens": [
+    "assets/img/animate-1.jpg"
+   ],
+   "tags": []
+  },
+  {
+   "id": "claude-code-setup",
+   "nome": "Claude Code Setup (plugin oficial)",
+   "categoria": "J",
+   "tipo": "Plugin",
+   "descricao": "Plugin oficial da Anthropic que analisa o projeto e recomenda as automações certas para o Claude Code: hooks, skills, servidores MCP, subagentes e comandos. Só recomenda; não altera arquivos.",
+   "custo": "Grátis",
+   "custo_detalhe": "Plugin oficial (Apache-2.0)",
+   "onde_roda": "Claude Code",
+   "status": "Avaliar",
+   "confianca": "Provável (mesmo nome e função do vídeo)",
+   "fontes": [
+    "R9"
+   ],
+   "workflows": [
+    "W6"
+   ],
+   "github": {
+    "repo": "anthropics/claude-plugins-official",
+    "url": "https://github.com/anthropics/claude-plugins-official",
+    "stars": 48548,
+    "forks": 5096,
+    "license": "Apache-2.0",
+    "updated": "2026-11-28",
+    "created": "2025-11-20",
+    "owner": "anthropics",
+    "owner_url": "https://github.com/anthropics",
+    "owner_type": "Organization",
+    "homepage": "https://code.claude.com/docs/en/plugins",
+    "checked": "2026-11-28"
+   },
+   "site": "https://claude.com/plugins/claude-code-setup",
+   "criador": {
+    "nome": "Anthropic",
+    "url": "https://github.com/anthropics"
+   },
+   "instalar": "/plugin install claude-code-setup@claude-plugins-official",
+   "imagens": [],
+   "tags": [
+    "oficial"
+   ]
   }
  ],
  "fontes": [
@@ -2518,6 +2644,7 @@
    "setup": "Por projeto",
    "ferramentas": [
     "replica-skill",
+    "claude-code-setup",
     "impeccable",
     "taste-skill",
     "cal-diy",
@@ -2546,21 +2673,9 @@
  ],
  "descartados": [
   {
-   "id": "lottie-motion-skill",
-   "nome": "Lottie Motion Design Skill",
-   "motivo": "Citada no vídeo R8, repositório não identificado",
-   "data": "2026-11-28"
-  },
-  {
-   "id": "claude-code-setup",
-   "nome": "Claude Code Setup",
-   "motivo": "Citado no vídeo R9, repositório não compartilhado",
-   "data": "2026-11-28"
-  },
-  {
    "id": "escritorio-agentes",
    "nome": "Escritório dos Agentes (GTA VI)",
-   "motivo": "Só enviado por DM (R1), nada público",
+   "motivo": "Só enviado por DM (R1). Busquei e não é público; existem projetos parecidos (ex.: pixel-agents), mas não são o do vídeo.",
    "data": "2026-11-28"
   },
   {

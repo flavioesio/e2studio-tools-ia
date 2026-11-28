@@ -1,6 +1,6 @@
 # Manual de Ferramentas & Workflows — Tempo de Reprogramar
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **57 ferramentas · 6 workflows · 12 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **60 ferramentas · 6 workflows · 12 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -15,7 +15,7 @@ Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal.
 | W3 | Vídeo completo com avatar e voz | Aulas e vídeos longos sem câmera | Grátis local (exige GPU) | OpenMontage, LongCat Video Avatar, LTX 2.5 (Lightricks), VoiceStudio, ElevenLabs (conector), FFmpeg |
 | W4 | Cena cinematográfica com IA | Aberturas, trailers e trechos com cara de filme | Pago (gerador de vídeo) ou local com LTX | storyboard-cinematografico, da-historia-aos-clipes, diretor-de-cinema, diretor-de-animacao, Skills de personagem e cena (instaladas), LTX 2.5 (Lightricks), Open-Higgsfield-AI, FFmpeg |
 | W5 | Instagram no piloto automático com aprovação | Planejar, produzir, agendar e aprender com as métricas | Grátis + conta Metricool | instagram-agent-skill, Metricool (conector), gravity-blueprint, HyperFrames (HeyGen) |
-| W6 | Produto digital (app, site, SaaS) | App do canal, consultoria e clones | Grátis até o deploy | replica-skill (pacote), Impeccable, Taste Skill, Cal.diy, Chatwoot, OpenProject, AppFlowy, OmniRoute, Headroom, Claude-Mem, Product Launch Motion |
+| W6 | Produto digital (app, site, SaaS) | App do canal, consultoria e clones | Grátis até o deploy | replica-skill (pacote), Claude Code Setup (plugin oficial), Impeccable, Taste Skill, Cal.diy, Chatwoot, OpenProject, AppFlowy, OmniRoute, Headroom, Claude-Mem, Product Launch Motion |
 
 ## A. Motores de vídeo por código
 
@@ -37,9 +37,11 @@ Ensinam o Claude a animar bem em cima dos motores.
 | --- | --- | --- | --- | --- | --- | --- |
 | [Remotion Skills (oficial)](https://github.com/remotion-dev/skills) | Pacote de skills | Grátis | 8.2k | 2026-11-24 | Instalado (parcial) | Skills oficiais de agente do Remotion. O plugin remotion instalado aqui já cobre a maior parte. |
 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | Skill | Grátis | 7.9k | 2026-11-28 | Novo | Anima obras de arte com código: 35 estilos artísticos e 9 formatos de narração (repositório em chinês). |
+| [Lottie Motion Design Skill (LottieFiles)](https://github.com/LottieFiles/motion-design-skill) | Skill | Grátis | 3.8k | 2026-11-23 | Novo | Princípios universais de motion design para agentes: tempo, easing, coreografia e os princípios de animação da Disney adaptados para interface. Feita pela LottieFiles. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Skill | Freemium | 3.3k | 2026-10-05 | Avaliar | Transforma um tema em vídeo explicativo pronto no estilo colagem de papel da Vox, de ponta a ponta, usando Atlas Cloud + FFmpeg. |
 | [Herk Edit Kit (Nate Herk)](https://github.com/nateherkai/herk-edit-kit) | Pacote de skills | Grátis | 3.2k | 2026-10-14 | Novo | Edita vídeos, Reels e Shorts com Claude Code ou Codex: 15 skills, cortes guiados pela transcrição, storytelling, 406 cards de motion graphics e templates de HyperFrames. |
 | [bang-motion](https://github.com/bangtutorial/bang-motion) | Skill | Grátis | 3.1k | 2026-09-15 | Novo | Motion graphics no navegador: aberturas, promos, vinhetas, tipografia cinética e cinco estilos de vídeo explicativo que se movem como vídeo, não como slide. Gera um único index.html. |
+| [Animate](https://github.com/cth9191/animate) | Skill | Grátis | 2.3k | 2026-10-05 | Novo | Animação procedural em qualquer estilo: vídeos curtos em um único arquivo canvas, com história, visual e storyboard aprovados por etapas. Tem 7 estilos prontos ou um copiado das suas referências, sincroniza com a sua música e gera todos os formatos a partir de uma peça. |
 | [Motion Graphics (Barty-Bart)](https://github.com/Barty-Bart/motion-graphics) | Pacote de skills | Grátis | 1.6k | 2026-10-13 | Novo | Skills de motion graphics para Claude Code e Codex, com imagens de apoio. |
 | [Claude Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill) | Skill | Grátis | 1.4k | 2026-08-12 | Novo | Ensina o Claude a criar e editar vídeos de motion graphics no Remotion: B-roll, legendas e design de som a partir de um prompt. |
 | [Claude Motion Design](https://github.com/howseen-ai/claude-motion-design) | Skill | Grátis | 905 | 2026-10-04 | Novo | Vídeos de motion design só com código: HTML + Playwright + FFmpeg. Sem After Effects e sem licença do Remotion. |
@@ -135,6 +137,7 @@ Memória, tokens, custo e skills.
 | [Claude-Mem](https://github.com/thedotmack/claude-mem) | Plugin | Grátis | 120.3k | 2026-11-28 | Avaliar | Memória entre sessões: registra o que o agente fez, comprime com IA e devolve o contexto certo na próxima sessão. |
 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Gateway / proxy | Grátis | 90.9k | 2026-11-28 | Avaliar | Gateway de IA: um endpoint para 375 provedores (mais de 150 grátis) e 1.400+ modelos. Quando a cota acaba, passa para outro modelo sozinho, e a compressão economiza de 15% a 95% dos tokens. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Gateway / proxy | Grátis | 81.1k | 2026-11-28 | Avaliar | Comprime saídas de ferramentas, logs, arquivos e trechos de RAG antes de chegarem ao modelo: cerca de 20% menos tokens em código e de 60% a 95% em JSON, com as mesmas respostas. |
+| [Claude Code Setup (plugin oficial)](https://github.com/anthropics/claude-plugins-official) | Plugin | Grátis | 48.5k | 2026-11-28 | Avaliar | Plugin oficial da Anthropic que analisa o projeto e recomenda as automações certas para o Claude Code: hooks, skills, servidores MCP, subagentes e comandos. Só recomenda; não altera arquivos. |
 | [Task Observer](https://github.com/rebelytics/one-skill-to-rule-them-all) | Skill | Grátis | 4.1k | 2026-11-27 | Avaliar | Meta-skill que observa as sessões e transforma correções e fluxos repetidos em propostas de skill, cada uma com evidência. Nada muda sem a sua aprovação. |
 | skill-creator | Skill instalada | Grátis | — | — | Instalado | Cria, testa e melhora skills. |
 

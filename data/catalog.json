@@ -954,30 +954,6 @@
    "tags": []
   },
   {
-   "id": "lottie-motion-skill",
-   "nome": "Lottie Motion Design Skill",
-   "categoria": "B",
-   "tipo": "Skill",
-   "descricao": "Skill para gerar animações Lottie. Repositório não identificado: ver o catálogo Awesome Motion Design.",
-   "custo": "Grátis",
-   "custo_detalhe": "—",
-   "onde_roda": "Claude Code",
-   "status": "Avaliar",
-   "confianca": "Só no vídeo",
-   "fontes": [
-    "R8"
-   ],
-   "workflows": [
-    "W2"
-   ],
-   "github": null,
-   "site": null,
-   "criador": null,
-   "instalar": null,
-   "imagens": [],
-   "tags": []
-  },
-  {
    "id": "video-making",
    "nome": "video-making",
    "categoria": "B",
@@ -1673,15 +1649,14 @@
    "nome": "Metricool (conector)",
    "categoria": "H",
    "tipo": "Conector",
-   "descricao": "Agenda posts e lê métricas de Instagram, TikTok e YouTube pelo conector já ligado. Faz o papel do conector do sistema R12.",
+   "descricao": "Agenda posts e lê métricas de Instagram, TikTok e YouTube pelo conector já ligado.",
    "custo": "Freemium",
    "custo_detalhe": "Plano da conta Metricool",
    "onde_roda": "Conector do Claude",
    "status": "Conectado",
    "confianca": "Verificado",
    "fontes": [
-    "Já tinha",
-    "R12"
+    "Já tinha"
    ],
    "workflows": [
     "W5"
@@ -1715,32 +1690,6 @@
    "criador": null,
    "instalar": null,
    "imagens": [],
-   "tags": []
-  },
-  {
-   "id": "sistema-video-diario",
-   "nome": "Sistema \"um vídeo por dia\"",
-   "categoria": "H",
-   "tipo": "Workflow de terceiro",
-   "descricao": "Skill de vídeo + conector de redes + prompt de agente que planeja 7 vídeos por semana e aprende com as métricas. Os nomes não aparecem no vídeo; o W5 reproduz o sistema com ferramentas conhecidas.",
-   "custo": "Desconhecido",
-   "custo_detalhe": "Entregue por DM pelo autor",
-   "onde_roda": "Claude",
-   "status": "Referência",
-   "confianca": "Só no vídeo",
-   "fontes": [
-    "R12"
-   ],
-   "workflows": [
-    "W5"
-   ],
-   "github": null,
-   "site": null,
-   "criador": null,
-   "instalar": null,
-   "imagens": [
-    "assets/refs/r12-sistema-video-diario.jpg"
-   ],
    "tags": []
   },
   {
@@ -2023,54 +1972,6 @@
    "tags": []
   },
   {
-   "id": "claude-code-setup",
-   "nome": "Claude Code Setup",
-   "categoria": "J",
-   "tipo": "Plugin",
-   "descricao": "Organiza a pasta .claude do projeto: hooks, skills, subagentes e MCP. Repositório exato não identificado.",
-   "custo": "Grátis",
-   "custo_detalhe": "—",
-   "onde_roda": "Claude Code",
-   "status": "Avaliar",
-   "confianca": "Só no vídeo",
-   "fontes": [
-    "R9"
-   ],
-   "workflows": [],
-   "github": null,
-   "site": null,
-   "criador": null,
-   "instalar": null,
-   "imagens": [
-    "assets/refs/r09-plugins-claude-code.jpg"
-   ],
-   "tags": []
-  },
-  {
-   "id": "escritorio-agentes",
-   "nome": "Escritório dos Agentes (GTA VI)",
-   "categoria": "J",
-   "tipo": "Skill",
-   "descricao": "Painel 3D estilo Vice City em que cada agente do Claude Code aparece trabalhando numa mesa, com o status ao lado. O autor entrega por DM.",
-   "custo": "Desconhecido",
-   "custo_detalhe": "Por DM",
-   "onde_roda": "Navegador",
-   "status": "Referência",
-   "confianca": "Só no vídeo",
-   "fontes": [
-    "R1"
-   ],
-   "workflows": [],
-   "github": null,
-   "site": null,
-   "criador": null,
-   "instalar": null,
-   "imagens": [
-    "assets/refs/r01-escritorio-agentes.jpg"
-   ],
-   "tags": []
-  },
-  {
    "id": "skill-creator",
    "nome": "skill-creator",
    "categoria": "J",
@@ -2323,18 +2224,6 @@
  ],
  "fontes": [
   {
-   "id": "R1",
-   "data": "2026-11-28",
-   "publicado": "2026-11-19",
-   "autor": "@manodoscriativos",
-   "perfil": "https://www.instagram.com/manodoscriativos/",
-   "url": "https://www.instagram.com/reel/Df8Bbt1Brc3/",
-   "plataforma": "Instagram",
-   "engajamento": "892 curtidas · 1.136 comentários",
-   "resumo": "Claude Code + GTA 6: escritório 3D dos agentes.",
-   "imagem": "assets/refs/r01-escritorio-agentes.jpg"
-  },
-  {
    "id": "R2",
    "data": "2026-11-28",
    "publicado": "2026-11-26",
@@ -2428,7 +2317,7 @@
    "plataforma": "Instagram",
    "engajamento": "3.170 curtidas · 3.652 comentários",
    "resumo": "5 plugins: OmniRoute, Claude-Mem, Headroom, Claude Code Setup, Task Observer.",
-   "imagem": "assets/refs/r09-plugins-claude-code.jpg"
+   "imagem": null
   },
   {
    "id": "R10",
@@ -2453,18 +2342,6 @@
    "engajamento": "19 mil curtidas · 1.121 comentários",
    "resumo": "LTX 2.5: vídeo 4K com som, local.",
    "imagem": null
-  },
-  {
-   "id": "R12",
-   "data": "2026-11-28",
-   "publicado": "2026-11-23",
-   "autor": "@iacomjota",
-   "perfil": "https://www.instagram.com/iacomjota/",
-   "url": "https://www.instagram.com/reel/DgG7I24IMDb/",
-   "plataforma": "Instagram",
-   "engajamento": "30 mil curtidas · 30 mil comentários",
-   "resumo": "Sistema para o Claude postar um vídeo por dia.",
-   "imagem": "assets/refs/r12-sistema-video-diario.jpg"
   },
   {
    "id": "R13",
@@ -2551,8 +2428,7 @@
    "fontes": [
     "R2",
     "R6",
-    "R8",
-    "R12"
+    "R8"
    ]
   },
   {
@@ -2620,8 +2496,7 @@
     "instagram-agent-skill",
     "metricool",
     "gravity-blueprint",
-    "hyperframes",
-    "sistema-video-diario"
+    "hyperframes"
    ],
    "passos": [
     "Análise do perfil e dos 20 posts com melhor desempenho.",
@@ -2632,8 +2507,7 @@
    ],
    "prompt": "Analise as métricas dos últimos 30 dias no Metricool, monte 7 roteiros para a próxima semana no estilo dos 3 melhores e deixe tudo pronto para eu aprovar. Não agende nada sem minha confirmação.",
    "fontes": [
-    "R5",
-    "R12"
+    "R5"
    ]
   },
   {
@@ -2668,6 +2542,44 @@
     "R7",
     "R9"
    ]
+  }
+ ],
+ "descartados": [
+  {
+   "id": "lottie-motion-skill",
+   "nome": "Lottie Motion Design Skill",
+   "motivo": "Citada no vídeo R8, repositório não identificado",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "claude-code-setup",
+   "nome": "Claude Code Setup",
+   "motivo": "Citado no vídeo R9, repositório não compartilhado",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "escritorio-agentes",
+   "nome": "Escritório dos Agentes (GTA VI)",
+   "motivo": "Só enviado por DM (R1), nada público",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "sistema-video-diario",
+   "nome": "Sistema \"um vídeo por dia\"",
+   "motivo": "Nomes da skill e do conector não revelados (R12), só por DM",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "R1",
+   "nome": "@manodoscriativos (https://www.instagram.com/reel/Df8Bbt1Brc3/)",
+   "motivo": "Fonte sem ferramenta compartilhada",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "R12",
+   "nome": "@iacomjota (https://www.instagram.com/reel/DgG7I24IMDb/)",
+   "motivo": "Fonte sem ferramenta compartilhada (tudo por DM)",
+   "data": "2026-11-28"
   }
  ]
 }

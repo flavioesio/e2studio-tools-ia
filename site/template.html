@@ -160,6 +160,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:30px}
   <section id="v-fontes" hidden>
     <p class="muted">Cada URL analisada recebe um ID (R1, R2…). As fichas mostram de qual fonte cada ferramenta veio.</p>
     <div style="overflow:auto"><table id="fontes"></table></div>
+    <h3 style="margin:28px 0 6px;font-size:16px">Descartados</h3><p class="muted" style="margin:0 0 8px">Citados nos vídeos, mas sem nada compartilhado para usar (sem repositório, link ou ferramenta identificável). Ficam registrados para não voltarem por engano.</p><div style="overflow:auto"><table id="desc"></table></div>
   </section>
   <section id="v-como" hidden><div class="howto" id="como"></div></section>
 </main>
@@ -297,6 +298,7 @@ function renderFontes(){
       <td>${tools.map(t=>`<span class="tool" data-tool="${t.id}" style="display:inline-block;margin:2px">${esc(t.nome)}</span>`).join('')}</td>
       <td>${s.imagem?`<img src="${s.imagem}" alt="" loading="lazy">`:''}</td></tr>`}).join('');
   bindCommon($('#fontes'));
+  $('#desc').innerHTML=`<tr><th>Item</th><th>Motivo</th><th>Data</th></tr>`+(D.descartados||[]).map(x=>`<tr><td>${esc(x.nome)}</td><td>${esc(x.motivo)}</td><td>${fmtD(x.data)}</td></tr>`).join('');
 }
 function renderComo(){
   $('#como').innerHTML=`

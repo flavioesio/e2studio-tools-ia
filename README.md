@@ -1,6 +1,6 @@
 # Manual de Ferramentas & Workflows — Tempo de Reprogramar
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **61 ferramentas · 6 workflows · 14 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal. **57 ferramentas · 6 workflows · 12 URLs analisadas** · atualizado em 2026-11-28.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -14,7 +14,7 @@ Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do canal.
 | W2 | Vídeo animado sem aparecer | Explicativos, listas, frases e motion graphics para o canal | Grátis | HyperFrames (HeyGen), Remotion, bang-motion, Motion Graphics Skills, claude-drawing-skill, Impeccable, Taste Skill, Whisper (OpenAI), VoiceStudio |
 | W3 | Vídeo completo com avatar e voz | Aulas e vídeos longos sem câmera | Grátis local (exige GPU) | OpenMontage, LongCat Video Avatar, LTX 2.5 (Lightricks), VoiceStudio, ElevenLabs (conector), FFmpeg |
 | W4 | Cena cinematográfica com IA | Aberturas, trailers e trechos com cara de filme | Pago (gerador de vídeo) ou local com LTX | storyboard-cinematografico, da-historia-aos-clipes, diretor-de-cinema, diretor-de-animacao, Skills de personagem e cena (instaladas), LTX 2.5 (Lightricks), Open-Higgsfield-AI, FFmpeg |
-| W5 | Instagram no piloto automático com aprovação | Planejar, produzir, agendar e aprender com as métricas | Grátis + conta Metricool | instagram-agent-skill, Metricool (conector), gravity-blueprint, HyperFrames (HeyGen), Sistema "um vídeo por dia" |
+| W5 | Instagram no piloto automático com aprovação | Planejar, produzir, agendar e aprender com as métricas | Grátis + conta Metricool | instagram-agent-skill, Metricool (conector), gravity-blueprint, HyperFrames (HeyGen) |
 | W6 | Produto digital (app, site, SaaS) | App do canal, consultoria e clones | Grátis até o deploy | replica-skill (pacote), Impeccable, Taste Skill, Cal.diy, Chatwoot, OpenProject, AppFlowy, OmniRoute, Headroom, Claude-Mem, Product Launch Motion |
 
 ## A. Motores de vídeo por código
@@ -51,7 +51,6 @@ Ensinam o Claude a animar bem em cima dos motores.
 | [Motion Dev Animations](https://github.com/199-biotechnologies/motion-dev-animations-skill) | Skill | Grátis | 247 | 2026-03-30 | Novo | Skill para a biblioteca Motion.dev: animações a 120 fps, física de mola, efeitos de rolagem e gestos. |
 | [HyperFrames Motion Reel](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) | Skill | Grátis | 213 | 2026-09-29 | Novo | Reels de motion com cara de showreel e sincronizados com a batida (120 BPM / 60 FPS), feitos no HyperFrames. |
 | [Klik Anim](https://github.com/t3knobox/klik-anim-skill-creation) | Pacote de skills | Grátis | 109 | 2026-08-06 | Novo | Duas skills para motion graphics no Remotion: as leis de animação (klik-anim-bible) e o pipeline de produção de ponta a ponta (klik-remotion-method). |
-| Lottie Motion Design Skill | Skill | Grátis | — | — | Avaliar | Skill para gerar animações Lottie. Repositório não identificado: ver o catálogo Awesome Motion Design. |
 | video-making | Skill instalada | Grátis | — | — | Instalado | Skill instalada para criar um vídeo novo do zero. |
 | humanblender-camera | Skill instalada | Grátis | — | — | Instalado | Movimento de câmera e blocagem no Blender, depois prompt para Seedance. |
 
@@ -114,9 +113,8 @@ Planejar, publicar e medir.
 | Ferramenta | Tipo | Custo | ★ | Atualizado | Status | Descrição |
 | --- | --- | --- | --- | --- | --- | --- |
 | [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Pacote de skills | Grátis | 10.1k | 2026-09-13 | Novo | Treze skills que tocam uma conta de Instagram: Reels a partir de 26 fórmulas de gancho pontuadas, pesquisa viral, revisor de legenda e humanizador de texto. |
-| [Metricool (conector)](https://metricool.com) | Conector | Freemium | — | — | Conectado | Agenda posts e lê métricas de Instagram, TikTok e YouTube pelo conector já ligado. Faz o papel do conector do sistema R12. |
+| [Metricool (conector)](https://metricool.com) | Conector | Freemium | — | — | Conectado | Agenda posts e lê métricas de Instagram, TikTok e YouTube pelo conector já ligado. |
 | gravity-blueprint | Skill instalada | Grátis | — | — | Instalado | Painel de inteligência de conteúdo: linhas editoriais, métricas, conteúdos líderes e comentários. |
-| Sistema "um vídeo por dia" | Workflow de terceiro | Desconhecido | — | — | Referência | Skill de vídeo + conector de redes + prompt de agente que planeja 7 vídeos por semana e aprende com as métricas. Os nomes não aparecem no vídeo; o W5 reproduz o sistema com ferramentas conhecidas. |
 
 ## I. Design e qualidade visual
 
@@ -138,8 +136,6 @@ Memória, tokens, custo e skills.
 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Gateway / proxy | Grátis | 90.9k | 2026-11-28 | Avaliar | Gateway de IA: um endpoint para 375 provedores (mais de 150 grátis) e 1.400+ modelos. Quando a cota acaba, passa para outro modelo sozinho, e a compressão economiza de 15% a 95% dos tokens. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Gateway / proxy | Grátis | 81.1k | 2026-11-28 | Avaliar | Comprime saídas de ferramentas, logs, arquivos e trechos de RAG antes de chegarem ao modelo: cerca de 20% menos tokens em código e de 60% a 95% em JSON, com as mesmas respostas. |
 | [Task Observer](https://github.com/rebelytics/one-skill-to-rule-them-all) | Skill | Grátis | 4.1k | 2026-11-27 | Avaliar | Meta-skill que observa as sessões e transforma correções e fluxos repetidos em propostas de skill, cada uma com evidência. Nada muda sem a sua aprovação. |
-| Claude Code Setup | Plugin | Grátis | — | — | Avaliar | Organiza a pasta .claude do projeto: hooks, skills, subagentes e MCP. Repositório exato não identificado. |
-| Escritório dos Agentes (GTA VI) | Skill | Desconhecido | — | — | Referência | Painel 3D estilo Vice City em que cada agente do Claude Code aparece trabalhando numa mesa, com o status ao lado. O autor entrega por DM. |
 | skill-creator | Skill instalada | Grátis | — | — | Instalado | Cria, testa e melhora skills. |
 
 ## K. Alternativas open source a SaaS
@@ -168,7 +164,6 @@ Do mapeamento ao deploy.
 | --- | --- | --- | --- | --- |
 | R14 | 2026-11-28 | @ohenriquedaia | [Instagram](https://www.instagram.com/reel/DfmU6Q-k4q3/) | LongCat Avatar: avatar falante grátis. |
 | R13 | 2026-11-28 | @larissagomes.ia | [Instagram](https://www.instagram.com/reel/DgFOtpOhgLT/) | Edição com Claude Code em 8 passos, terminando numa skill. |
-| R12 | 2026-11-28 | @iacomjota | [Instagram](https://www.instagram.com/reel/DgG7I24IMDb/) | Sistema para o Claude postar um vídeo por dia. |
 | R11 | 2026-11-28 | @rodcoppi.ai | [Instagram](https://www.instagram.com/reel/Dd37_HKld7v/) | LTX 2.5: vídeo 4K com som, local. |
 | R10 | 2026-11-28 | @rawdot.shop | [Instagram](https://www.instagram.com/reel/DgGiVk6BGSX/) | Setup de edição: Claude Pro, VS Code, Node, Git, FFmpeg, Remotion, Whisper e CLAUDE.md. |
 | R9 | 2026-11-28 | @nicola.om | [Instagram](https://www.instagram.com/reel/DfzahusDkzN/) | 5 plugins: OmniRoute, Claude-Mem, Headroom, Claude Code Setup, Task Observer. |
@@ -179,7 +174,6 @@ Do mapeamento ao deploy.
 | R4 | 2026-11-28 | Igor Henrique | [Facebook](https://www.facebook.com/share/r/1DvAQu9r8t/) | Máquina de Reels: Remotion + HyperFrames, FFmpeg, Whisper e yt-dlp, com estilo aprendido de referências. |
 | R3 | 2026-11-28 | @guivilas.ia | [Instagram](https://www.instagram.com/reel/DemDwS1kdSZ/) | OpenMontage: ideia vira roteiro, imagens, som e montagem. |
 | R2 | 2026-11-28 | @yanbrauer_ | [Instagram](https://www.instagram.com/reel/DgNYNNvTlmd/) | 4 repositórios para vídeos sem cara de IA: bang-motion, vox-director, huashu-art-motion, claude-drawing-skill. |
-| R1 | 2026-11-28 | @manodoscriativos | [Instagram](https://www.instagram.com/reel/Df8Bbt1Brc3/) | Claude Code + GTA 6: escritório 3D dos agentes. |
 
 ---
 Gerado por `scripts/build.py` a partir de `data/catalog.json`. Não edite este arquivo à mão.

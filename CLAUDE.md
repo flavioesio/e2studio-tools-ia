@@ -12,7 +12,8 @@ Responda sempre em português.
 1. Grátis e local primeiro; pago só com o custo escrito.
 2. O que já está instalado vem antes de instalar algo novo.
 3. Nunca instale, conecte ou gaste créditos (ElevenLabs, Higgsfield etc.) sem aprovação.
-4. Nunca invente descrição, estrelas ou repositório. O que não foi conferido fica com `"confianca": "Só no vídeo"`.
+4. Nunca invente descrição, estrelas ou repositório.
+5. **Só entra no catálogo o que foi compartilhado de verdade**: repositório, site, link ou ferramenta identificável que se possa usar. Se o vídeo só cita um nome (ou manda por DM) e não dá para achar a ferramenta, ela vai para `descartados` (id, nome, motivo, data), não para `ferramentas`. Uma fonte sem nenhuma ferramenta aproveitável também vai para `descartados`.
 
 ## Quando o usuário mandar uma URL nova ("adiciona ao manual")
 1. Leia `data/catalog.json` para saber o que já existe e qual é o próximo ID de fonte (R15, R16…).

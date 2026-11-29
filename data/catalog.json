@@ -5370,6 +5370,108 @@
         "criador",
         "influencer"
       ]
+    },
+    {
+      "id": "arcads",
+      "nome": "Arcads (conector + skills)",
+      "categoria": "conector",
+      "area": "P",
+      "descricao": "Cria anúncios em vídeo e imagem com IA direto no Claude: UGC com atores, anúncios cinematográficos, Pixar e animados, música, clonar ganchos e vídeos virais com o seu produto e espionar anúncios de concorrentes na biblioteca da Meta. Vem com 17 skills e o conector oficial.",
+      "custo": "Pago",
+      "custo_detalhe": "Precisa de conta e assinatura Arcads; cada geração gasta créditos. O preço só aparece dentro do app (o teste de 72 h vira assinatura se não cancelar). Planos por créditos: Starter 8.000/mês a Business 192.000/mês; vídeo de ator falante ≈ 800 créditos. Skills com licença MIT.",
+      "onde_roda": "Claude (conector), Claude Code (plugin), Codex e Grok",
+      "status": "Avaliar",
+      "confianca": "Verificado",
+      "fontes": [
+        "R21"
+      ],
+      "workflows": [
+        "W4",
+        "W5",
+        "W8"
+      ],
+      "github": {
+        "repo": "arcads-ai/skills",
+        "url": "https://github.com/arcads-ai/skills",
+        "stars": 24,
+        "forks": 10,
+        "license": "MIT",
+        "updated": "2026-11-17",
+        "created": "2026-06-09",
+        "owner": "arcads-ai",
+        "owner_url": "https://github.com/arcads-ai",
+        "owner_type": "Organization",
+        "homepage": "https://arcads.ai",
+        "checked": "2026-11-29"
+      },
+      "site": "https://arcads.ai",
+      "criador": {
+        "nome": "Arcads",
+        "url": "https://arcads.ai"
+      },
+      "instalar": "Claude: Configurações → Conectores → Adicionar conector personalizado → nome Arcads, URL https://mcp.arcads.ai. Claude Code: /plugin marketplace add arcads-ai/skills e /plugin install arcads@arcads",
+      "imagens": [
+        "assets/img/arcads-1.jpg"
+      ],
+      "tags": [
+        "anúncios",
+        "ugc",
+        "ads",
+        "meta ad library",
+        "clonar gancho",
+        "viral",
+        "pago",
+        "créditos"
+      ],
+      "instalacao": {
+        "modo": "conector",
+        "requer": [],
+        "cmd": {
+          "all": [
+            "/plugin marketplace add arcads-ai/skills",
+            "/plugin install arcads@arcads"
+          ]
+        },
+        "verificar": null,
+        "scan": "https://github.com/arcads-ai/skills",
+        "nota": "Gasta créditos da conta Arcads: só conectar e gerar com aprovação. SkillSpector (29/11/2026): 17 skills com risco baixo (0 a 11/100). Os estilos do vídeo (/swiss-grid, /glitch-hud…) aparecem como comandos do conector; não estão no repositório de skills."
+      },
+      "skills_destaque": [
+        {
+          "nome": "Espiar anúncios dos concorrentes",
+          "comando": "/arcads:spy-competitor-ads",
+          "faz": "Busca e baixa anúncios de concorrentes na biblioteca de anúncios da Meta.",
+          "prompt": "Use /arcads:spy-competitor-ads para achar os anúncios ativos de [concorrente] no Brasil, em vídeo. Liste os 5 com mais variações e o gancho de cada um. Não gere nada ainda.",
+          "dica": "Pesquisar não gasta créditos de geração; bom ponto de partida antes de pagar."
+        },
+        {
+          "nome": "Clonar um gancho",
+          "comando": "/arcads:clone-hook",
+          "faz": "Identifica o gancho de um anúncio e refaz para a sua marca: mostra 1 quadro para aprovar e depois gera 1 vídeo 720p.",
+          "prompt": "Use /arcads:clone-hook com este anúncio de referência: [link]. Marca: [nome]. Mostre o quadro e o custo em créditos antes de gerar.",
+          "dica": "Peça sempre o custo antes de aprovar a geração."
+        },
+        {
+          "nome": "Clonar um viral com o seu produto",
+          "comando": "/arcads:viral-clone",
+          "faz": "Recria um vídeo de referência quadro a quadro trocando o produto (usa o conector e o ffmpeg local).",
+          "prompt": "Use /arcads:viral-clone com o vídeo [arquivo] e as fotos do produto [arquivos]. Antes de gerar, me diga quantos créditos vai gastar.",
+          "dica": "Use só referências com direito de uso."
+        },
+        {
+          "nome": "Anúncio a partir de um objetivo",
+          "comando": "/arcads:ads",
+          "faz": "Entende o objetivo, pesquisa a marca e produz anúncios estáticos, UGC, demos de app e pós-produção.",
+          "prompt": "Use /arcads:ads. Objetivo: [vender X para Y]. Proponha 3 conceitos com custo estimado em créditos; eu escolho um para gerar.",
+          "dica": "Para versões grátis, compare com o HyperFrames ou o Hypit no W2."
+        }
+      ],
+      "empregos": [
+        "marketing",
+        "fashion",
+        "studio",
+        "influencer"
+      ]
     }
   ],
   "fontes": [
@@ -5604,6 +5706,18 @@
       "engajamento": "31,8 mil estrelas",
       "resumo": "Hypit: skill que clona a estrutura de um vídeo viral (roteiro, legendas, B-roll, efeitos) e gera variações com o agente.",
       "imagem": "assets/img/hypit-1.jpg"
+    },
+    {
+      "id": "R21",
+      "data": "2026-11-29",
+      "publicado": "2026-11-04",
+      "autor": "Simone Ferretti (@sferro21)",
+      "perfil": "https://www.instagram.com/sferro21/",
+      "url": "https://www.instagram.com/reel/DfWFRchsUzV/",
+      "plataforma": "Instagram (reel)",
+      "engajamento": "2.876 curtidas, 3.760 comentários na legenda; 3.564 curtidas e 4.743 comentários na página do reel",
+      "resumo": "Arcads conectado ao Claude: locação, transição e edição feitas numa só conversa, trocando o estilo por comandos (/ai-depth, /swiss-grid, /scrapbook-collage, /news-broadcast, /cinematic-trailer, /glitch-hud, /neon-outline). Promove o link nos comentários com créditos grátis.",
+      "imagem": "assets/refs/r21-arcads.jpg"
     }
   ],
   "workflows": [
@@ -6110,7 +6224,8 @@
           "etapa": "Geração de vídeo",
           "principal": "ltx",
           "alternativas": [
-            "open-higgsfield"
+            "open-higgsfield",
+            "arcads"
           ],
           "nota": "LTX roda local; Higgsfield aberto cobra a geração."
         },
@@ -6203,6 +6318,7 @@
       "prompt": "Transforme esta cena em storyboard e depois em clipes de até 15 s com prompts: um homem acorda às 5h, olha o espelho e decide mudar. Clima de filme, luz prática, câmera na mão.",
       "fontes": [],
       "ferramentas": [
+        "arcads",
         "character-sheet-studio",
         "da-historia-aos-clipes",
         "diretor-de-animacao",
@@ -6899,7 +7015,8 @@
           "etapa": "Produção",
           "principal": "hyperframes",
           "alternativas": [
-            "remotion"
+            "remotion",
+            "arcads"
           ],
           "nota": "Usa o workflow W2 para os vídeos."
         },
@@ -7014,6 +7131,7 @@
       ],
       "ferramentas": [
         "agent-reach",
+        "arcads",
         "gravity-blueprint",
         "hyperframes",
         "instagram-agent-skill",
@@ -7070,7 +7188,8 @@
           "etapa": "Trazer clientes",
           "principal": "marketing-skills-ch",
           "alternativas": [
-            "kwp-marketing"
+            "kwp-marketing",
+            "arcads"
           ],
           "nota": "cro, prospecting, cold-email; campanha e e-mails com o Marketing da Anthropic."
         },
@@ -7199,6 +7318,7 @@
       ],
       "ferramentas": [
         "agent-reach",
+        "arcads",
         "kwp-customer-support",
         "kwp-marketing",
         "kwp-sales",
@@ -7518,6 +7638,10 @@
         {
           "id": "hypit",
           "papel": "Testar várias versões de um anúncio em vídeo"
+        },
+        {
+          "id": "arcads",
+          "papel": "Anúncios em vídeo e imagem com IA e espionagem de anúncios dos concorrentes (pago)"
         }
       ],
       "workflows": [
@@ -7704,6 +7828,10 @@
         {
           "id": "metricool",
           "papel": "Agenda e métricas"
+        },
+        {
+          "id": "arcads",
+          "papel": "Anúncios UGC e try-on com atores de IA (pago)"
         }
       ],
       "workflows": [
@@ -7793,6 +7921,10 @@
         {
           "id": "freellmapi",
           "papel": "Modelos grátis para roteiros, legendas e descrições em volume"
+        },
+        {
+          "id": "arcads",
+          "papel": "Anúncios para clientes que já têm conta Arcads (pago)"
         }
       ],
       "workflows": [
@@ -7990,6 +8122,10 @@
         {
           "id": "hypit",
           "papel": "Variações de vídeos no formato que já viralizou"
+        },
+        {
+          "id": "arcads",
+          "papel": "Variações de publi com o produto da marca (pago)"
         }
       ],
       "workflows": [

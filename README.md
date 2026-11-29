@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **87 ferramentas · 9 workflows · 19 URLs analisadas** · atualizado em 2026-11-29.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **88 ferramentas · 9 workflows · 20 URLs analisadas** · atualizado em 2026-11-29.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -39,6 +39,7 @@ Marketing vive de mensagem, pesquisa e número. Aqui ficam as ferramentas que po
 | Para ir além | Chatwoot | Atendimento multicanal |
 | Para ir além | Cal.diy | Agenda de reuniões com leads |
 | Para ir além | Hypit | Testar várias versões de um anúncio em vídeo |
+| Para ir além | Arcads (conector + skills) | Anúncios em vídeo e imagem com IA e espionagem de anúncios dos concorrentes (pago) |
 
 ### Programação
 
@@ -108,6 +109,7 @@ Moda depende de consistência: o mesmo modelo, a mesma peça e o mesmo visual em
 | Para ir além | Open-Higgsfield-AI | Estúdio de imagem e cinema |
 | Para ir além | instagram-agent-skill | Operação do Instagram |
 | Para ir além | Metricool (conector) | Agenda e métricas |
+| Para ir além | Arcads (conector + skills) | Anúncios UGC e try-on com atores de IA (pago) |
 
 > Falta: Faltam provador virtual e modelagem de roupa (molde). Mande URLs dessa área.
 
@@ -139,6 +141,7 @@ Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vári
 | Para ir além | Operations (Anthropic) | Processo e rotina do estúdio |
 | Para ir além | Hypit | Produção de variações a partir de um vídeo de referência |
 | Para ir além | FreeLLMAPI | Modelos grátis para roteiros, legendas e descrições em volume |
+| Para ir além | Arcads (conector + skills) | Anúncios para clientes que já têm conta Arcads (pago) |
 
 ### Criador de Conteúdo
 
@@ -208,6 +211,7 @@ O influencer é a própria marca e vive de constância, relacionamento e parceri
 | Para ir além | Cal.diy | Agenda de publis e reuniões |
 | Para ir além | Zapier (plugin) | Leva propostas para planilha e WhatsApp |
 | Para ir além | Hypit | Variações de vídeos no formato que já viralizou |
+| Para ir além | Arcads (conector + skills) | Variações de publi com o produto da marca (pago) |
 
 ## Workflows por objetivo
 
@@ -251,7 +255,7 @@ Clipes de até 15 s gerados por IA e montados num vídeo curto.
 | Storyboard | storyboard-cinematografico | — |
 | Prompts de cena | diretor-de-cinema | diretor-de-animacao, da-historia-aos-clipes |
 | Personagem fixo | Character Sheet Studio | Personagens com cara de filme, GTA Scene Director, Wan Scene Director |
-| Geração de vídeo | LTX 2.5 (Lightricks) | Open-Higgsfield-AI |
+| Geração de vídeo | LTX 2.5 (Lightricks) | Open-Higgsfield-AI, Arcads (conector + skills) |
 | Montagem | FFmpeg | Remotion |
 
 Começar: `python scripts/novo_projeto.py --workflow W4`
@@ -320,7 +324,7 @@ Arquivo do negócio, oferta e preço decididos, página revisada, lista de prosp
 | Arquivo do negócio | Marketing Skills (Corey Haines) | — |
 | Entender o mercado | Marketing Skills (Corey Haines) | Sales (Anthropic), Agent Reach |
 | Oferta e preço | Marketing Skills (Corey Haines) | — |
-| Trazer clientes | Marketing Skills (Corey Haines) | Marketing (Anthropic) |
+| Trazer clientes | Marketing Skills (Corey Haines) | Marketing (Anthropic), Arcads (conector + skills) |
 | Conduzir a venda | Sales (Anthropic) | — |
 | Atender e reter | Customer Support (Anthropic) | Marketing Skills (Corey Haines) |
 
@@ -354,7 +358,7 @@ Começar: `python scripts/novo_projeto.py --workflow W9`
 | Voz da marca | Social Media Skills (Charlie Hills) | — |
 | Pesquisa de tendências | Agent Reach | — |
 | Estratégia e roteiros | instagram-agent-skill | Social Media Skills (Charlie Hills) |
-| Produção | HyperFrames (HeyGen) | Remotion |
+| Produção | HyperFrames (HeyGen) | Remotion, Arcads (conector + skills) |
 | Agendar e medir | Metricool (conector) | — |
 | Painel de inteligência | opcional | gravity-blueprint |
 
@@ -439,6 +443,7 @@ Ponte entre o Claude e um serviço externo, para ele ler ou fazer coisas lá.
 
 | Ferramenta | Área de uso | Custo | ★ | Atualizado | Status | Descrição |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Arcads (conector + skills)](https://github.com/arcads-ai/skills) | Marketing, vendas e atendimento | Pago | 24 | 2026-11-17 | Avaliar | Cria anúncios em vídeo e imagem com IA direto no Claude: UGC com atores, anúncios cinematográficos, Pixar e animados, música, clonar ganchos e vídeos virais com o seu produto e espionar anúncios de concorrentes na biblioteca da Meta. Vem com 17 skills e o conector oficial. |
 | [ElevenLabs (conector)](https://elevenlabs.io) | Voz e narração | Pago | — | — | Conectado | Voz, clonagem, imagem e vídeo pelo conector já ligado. Gasta créditos: sempre pedir antes. |
 | [Metricool (conector)](https://metricool.com) | Instagram e distribuição | Freemium | — | — | Conectado | Agenda posts e lê métricas de Instagram, TikTok e YouTube pelo conector já ligado. |
 
@@ -507,6 +512,7 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R21 | 2026-11-29 | Simone Ferretti (@sferro21) | [Instagram (reel)](https://www.instagram.com/reel/DfWFRchsUzV/) | Arcads conectado ao Claude: locação, transição e edição feitas numa só conversa, trocando o estilo por comandos (/ai-depth, /swiss-grid, /scrapbook-collage, /news-broadcast, /cinematic-trailer, /glitch-hud, /neon-outline). Promove o link nos comentários com créditos grátis. |
 | R20 | 2026-11-28 | Indicação do usuário (hypit-ai) | [GitHub](https://github.com/hypit-ai/hypit) | Hypit: skill que clona a estrutura de um vídeo viral (roteiro, legendas, B-roll, efeitos) e gera variações com o agente. |
 | R19 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/growth) | Growth · 14 skills que vendem sem achismo. Pacotes Marketing Skills, Sales e Customer Support: posicionamento, oferta, preço, prospecção, venda e retenção. |
 | R18 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/build) | Build · 15 skills que constroem sem código. Pacotes Agent Skills, UI Craft, Product Management, Design e Engineering: especificar, construir, polir, testar e documentar. |

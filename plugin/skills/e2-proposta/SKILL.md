@@ -5,7 +5,7 @@ description: >
   "proposta para", "quanto cobrar por", "monta uma proposta", "briefing do cliente") and needs it turned into a
   proposal for E2Studio IA: scope, deliverables, tool stack from the manual, costs, timeline and next steps.
 metadata:
-  version: "0.1.6"
+  version: "0.1.7"
 ---
 
 # Proposta para cliente

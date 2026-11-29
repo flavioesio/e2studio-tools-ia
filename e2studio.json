@@ -1,6 +1,6 @@
 {
   "nome": "e2studio-ia",
-  "versao_plugin": "0.1.5",
+  "versao_plugin": "0.1.6",
   "repositorio": "https://github.com/flavioesio/e2studio-tools-ia",
   "pasta_local_padrao": "~/e2studio-tools-ia",
   "nota": "repositorio: URL do repositório privado no GitHub (ex.: https://github.com/<usuario>/e2studio-ia). Preencha quando o repositório existir."

@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **87 ferramentas · 9 workflows · 19 URLs analisadas** · atualizado em 2026-11-28.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **87 ferramentas · 9 workflows · 19 URLs analisadas** · atualizado em 2026-11-29.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -59,7 +59,7 @@ Quem programa precisa de um agente que escreva menos código e erre menos, memó
 | Para ir além | frontend-design | Direção visual da interface |
 | Para ir além | UI Craft (Eduardo Calvo) | Telas sem cara de IA |
 | Para ir além | Headroom | Comprime contexto e economiza tokens |
-| Para ir além | FreeLLMAPI | Modelos grátis atrás de um endereço |
+| Para ir além | FreeLLMAPI | Modelos grátis atrás de um endereço só, para testes e tarefas de apoio |
 | Para ir além | OmniRoute | Gateway para centenas de provedores |
 | Para ir além | Claude Code Setup (plugin oficial) | Recomenda automações para o projeto |
 | Para ir além | Task Observer | Transforma correções repetidas em skills |
@@ -138,6 +138,7 @@ Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vári
 | Para ir além | OpenProject | Gestão das entregas |
 | Para ir além | Operations (Anthropic) | Processo e rotina do estúdio |
 | Para ir além | Hypit | Produção de variações a partir de um vídeo de referência |
+| Para ir além | FreeLLMAPI | Modelos grátis para roteiros, legendas e descrições em volume |
 
 ### Criador de Conteúdo
 
@@ -302,7 +303,7 @@ Projeto no ar com design próprio, agenda/atendimento open source e vídeo de la
 | Tirar a cara de IA | Impeccable | UI Craft (Eduardo Calvo), Taste Skill, Design (Anthropic), frontend-design |
 | Testar antes de mostrar | Design (Anthropic) | Agent Skills (Anthropic), UI Craft (Eduardo Calvo) |
 | Consertar e documentar | Engineering (Anthropic) | — |
-| Economia de tokens | Ponytail | Headroom, Claude-Mem |
+| Economia de tokens | Ponytail | Headroom, Claude-Mem, FreeLLMAPI |
 | Serviços prontos (opcional) | opcional | Cal.diy, Chatwoot, OpenProject, AppFlowy |
 | Vídeo de lançamento (opcional) | opcional | Product Launch Motion |
 
@@ -336,6 +337,7 @@ Memória do trabalho, processos escritos, a primeira automação rodando nos seu
 | Memória do seu trabalho | Productivity (Anthropic) | — |
 | Escrever o processo | Operations (Anthropic) | — |
 | Ligar seus apps | Zapier (plugin) | — |
+| Modelos grátis para as automações (opcional) | opcional | FreeLLMAPI, OmniRoute |
 | Virar skill ou plugin seu | Agent Skills (Anthropic) | Plugin Management (Anthropic), skill-creator |
 | Manter rodando | Productivity (Anthropic) | Operations (Anthropic) |
 
@@ -499,7 +501,7 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 | --- | --- | --- | --- | --- | --- | --- |
 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Produtividade do Claude Code | Grátis | 90.9k | 2026-11-28 | Avaliar | Gateway de IA: um endpoint para 375 provedores (mais de 150 grátis) e 1.400+ modelos. Quando a cota acaba, passa para outro modelo sozinho, e a compressão economiza de 15% a 95% dos tokens. |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Produtividade do Claude Code | Grátis | 81.1k | 2026-11-28 | Avaliar | Comprime saídas de ferramentas, logs, arquivos e trechos de RAG antes de chegarem ao modelo: cerca de 20% menos tokens em código e de 60% a 95% em JSON, com as mesmas respostas. |
-| [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | Produtividade do Claude Code | Grátis | 59.7k | 2026-11-28 | Avaliar | Junta 87 provedores e 1.313 modelos grátis atrás de um único endereço /v1, com roteamento inteligente, troca automática quando um cai e chaves criptografadas. O autor indica uso pessoal e experimental. Alternativa ao OmniRoute. |
+| [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | Produtividade do Claude Code | Grátis | 59.8k | 2026-11-29 | Novo | Junta 87 provedores e 1.313 modelos grátis atrás de um único endereço /v1 (compatível com OpenAI), com roteamento inteligente, troca automática quando um cai e chaves criptografadas. Bom para tarefas de apoio em volume sem gastar créditos. |
 
 ## Fontes analisadas
 

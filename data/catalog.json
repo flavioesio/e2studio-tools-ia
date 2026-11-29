@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-29",
   "versao": 3,
   "categorias": {
     "skill": {
@@ -2546,7 +2546,9 @@
       "fontes": [
         "R9"
       ],
-      "workflows": [],
+      "workflows": [
+        "W9"
+      ],
       "github": {
         "repo": "cheaper-inference/OmniRoute",
         "url": "https://github.com/cheaper-inference/OmniRoute",
@@ -3351,29 +3353,32 @@
       "nome": "FreeLLMAPI",
       "categoria": "infra",
       "area": "J",
-      "descricao": "Junta 87 provedores e 1.313 modelos grátis atrás de um único endereço /v1, com roteamento inteligente, troca automática quando um cai e chaves criptografadas. O autor indica uso pessoal e experimental. Alternativa ao OmniRoute.",
+      "descricao": "Junta 87 provedores e 1.313 modelos grátis atrás de um único endereço /v1 (compatível com OpenAI), com roteamento inteligente, troca automática quando um cai e chaves criptografadas. Bom para tarefas de apoio em volume sem gastar créditos.",
       "custo": "Grátis",
-      "custo_detalhe": "MIT; só para uso pessoal/experimental",
+      "custo_detalhe": "MIT. O autor indica uso pessoal e experimental: para trabalho de cliente, use em tarefas de apoio e tenha um modelo pago de reserva. Cada provedor tem seus próprios limites e termos.",
       "onde_roda": "Local",
-      "status": "Avaliar",
+      "status": "Novo",
       "confianca": "Verificado (repositório aparece no vídeo)",
       "fontes": [
         "R15"
       ],
-      "workflows": [],
+      "workflows": [
+        "W6",
+        "W9"
+      ],
       "github": {
         "repo": "tashfeenahmed/freellmapi",
         "url": "https://github.com/tashfeenahmed/freellmapi",
-        "stars": 59670,
-        "forks": 8631,
+        "stars": 59810,
+        "forks": 8658,
         "license": "MIT",
-        "updated": "2026-11-28",
+        "updated": "2026-11-29",
         "created": "2026-04-21",
         "owner": "tashfeenahmed",
         "owner_url": "https://github.com/tashfeenahmed",
         "owner_type": "User",
         "homepage": "https://freellmapi.co",
-        "checked": "2026-11-28"
+        "checked": "2026-11-29"
       },
       "site": "https://freellmapi.co",
       "criador": {
@@ -3401,11 +3406,12 @@
         },
         "verificar": null,
         "scan": "https://github.com/tashfeenahmed/freellmapi",
-        "nota": "Só para uso pessoal/experimental (aviso do autor)."
+        "nota": "O instalador oficial roda um script da internet (curl | bash): leia o install.sh antes de executar. Não é skill, então o SkillSpector não se aplica; confira o repositório."
       },
       "skills_destaque": [],
       "empregos": [
-        "programacao"
+        "programacao",
+        "studio"
       ]
     },
     {
@@ -6656,7 +6662,8 @@
           "principal": "ponytail",
           "alternativas": [
             "headroom",
-            "claude-mem"
+            "claude-mem",
+            "freellmapi"
           ],
           "nota": ""
         },
@@ -6830,6 +6837,7 @@
         "chatwoot",
         "claude-code-setup",
         "claude-mem",
+        "freellmapi",
         "frontend-design",
         "headroom",
         "impeccable",
@@ -7238,6 +7246,16 @@
           "nota": "Comece só com ações de leitura."
         },
         {
+          "id": "modelos",
+          "etapa": "Modelos grátis para as automações (opcional)",
+          "principal": null,
+          "alternativas": [
+            "freellmapi",
+            "omniroute"
+          ],
+          "nota": "Um endereço só para usar modelos grátis nas automações; mantenha um modelo pago de reserva."
+        },
+        {
           "id": "skill",
           "etapa": "Virar skill ou plugin seu",
           "principal": "agent-skills",
@@ -7329,10 +7347,12 @@
       ],
       "ferramentas": [
         "agent-skills",
+        "freellmapi",
         "kwp-operations",
         "kwp-plugin-management",
         "kwp-productivity",
         "kwp-zapier",
+        "omniroute",
         "skill-creator",
         "skillspector"
       ],
@@ -7554,7 +7574,7 @@
         },
         {
           "id": "freellmapi",
-          "papel": "Modelos grátis atrás de um endereço"
+          "papel": "Modelos grátis atrás de um endereço só, para testes e tarefas de apoio"
         },
         {
           "id": "omniroute",
@@ -7769,6 +7789,10 @@
         {
           "id": "hypit",
           "papel": "Produção de variações a partir de um vídeo de referência"
+        },
+        {
+          "id": "freellmapi",
+          "papel": "Modelos grátis para roteiros, legendas e descrições em volume"
         }
       ],
       "workflows": [

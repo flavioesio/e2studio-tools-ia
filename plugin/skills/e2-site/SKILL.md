@@ -5,7 +5,7 @@ description: >
   "muda o layout", "muda as cores do site", "reestrutura o site", "nova seção no site", or wants to view,
   regenerate or redesign the E2Studio IA manual website.
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Site do manual
@@ -23,7 +23,7 @@ Respond in Portuguese. The site is generated: `site/template.html` (layout) + `d
 2. Load a design skill before touching the layout: `frontend-design` (preferred). If the UI Craft rules are available, follow its redesign → critique → polish steps; never run its hooks or CLI without approval.
 3. Keep the approved identity unless the user asks otherwise:
    - light background (white), black and signal red `#E10A1F`; no gold;
-   - logo: black E2 block with red dot + wordmark "E2Studio" + red "IA" badge + "Tools" in red (`docs/assets/marca/logo-e2studio-ia.svg`);
+   - logo: black E2 block with red dot + wordmark "E2Studio" + "Tools" in red + red "IA" badge (`docs/assets/marca/logo-e2studio-ia.svg`);
    - tags with red gradient border; font Archivo;
    - Início with Objetivos (rows), Profissões (pills), Tipos de ferramenta (list); simple, little text.
 4. Show changes as a preview first and wait for approval before replacing the official site.

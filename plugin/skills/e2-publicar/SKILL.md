@@ -6,7 +6,7 @@ description: >
   (new URL, layout change, review fixes). It rebuilds the site, commits and pushes to GitHub,
   publishes the site preview and packages a new e2studio-ia .plugin file.
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Publicar nova versão

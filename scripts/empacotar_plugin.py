@@ -51,6 +51,8 @@ def validar():
         assert m, f"{sk}: falta o cabeçalho YAML"
         assert re.search(rf"^name: {sk.parent.name}$", m.group(1), re.M), f"{sk}: name diferente da pasta"
         assert "description:" in m.group(1), f"{sk}: falta description"
+        desc = m.group(1).split("description:", 1)[1].split("\nmetadata:", 1)[0].lstrip(" >\n")
+        assert not re.search(r"[<>]", desc), f"{sk}: a description não pode ter < ou > (o upload lê como tag XML)"
     return pj, skills
 
 

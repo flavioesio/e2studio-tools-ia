@@ -5,7 +5,7 @@ description: >
   "muda o layout", "muda as cores do site", "reestrutura o site", "nova seção no site", or wants to view,
   regenerate or redesign the E2Studio IA manual website.
 metadata:
-  version: "0.1.8"
+  version: "0.1.9"
 ---
 
 # Site do manual

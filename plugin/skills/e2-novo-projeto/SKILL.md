@@ -2,10 +2,10 @@
 name: e2-novo-projeto
 description: >
   This skill should be used when the user says "novo projeto", "começar um projeto", "montar projeto de",
-  "quero criar <algo> do zero", "/novo-projeto W2", or picks a workflow (W1–W9) from the E2Studio IA manual
+  "quero criar algo do zero", "/novo-projeto W2", or picks a workflow (W1–W9) from the E2Studio IA manual
   and wants the guided setup: initial questions, tool installation with confirmation and a ready project folder.
 metadata:
-  version: "0.1.8"
+  version: "0.1.9"
 ---
 
 # Novo projeto a partir de um workflow

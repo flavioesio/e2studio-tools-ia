@@ -20,6 +20,8 @@ DIST = ROOT / "dist"
 # o que vai para dentro de manual/
 MANUAL_ITENS = ["CLAUDE.md", "README.md", "e2studio.json", "data", "scripts", "site", "docs"]
 IGNORAR = {"__pycache__", ".DS_Store", ".git", "dist", ".pytest_cache"}
+# o upload de plugins recusa zip dentro de zip: os downloads das skills ficam só no repositório e no site publicado
+EXTENSOES_FORA = {".zip", ".plugin", ".skill"}
 
 
 def gravar_versao(v):
@@ -54,7 +56,7 @@ def validar():
 
 def copiar(src, dst):
     if src.is_dir():
-        shutil.copytree(src, dst, ignore=lambda d, names: [n for n in names if n in IGNORAR])
+        shutil.copytree(src, dst, ignore=lambda d, names: [n for n in names if n in IGNORAR or Path(n).suffix.lower() in EXTENSOES_FORA])
     else:
         shutil.copy2(src, dst)
 
@@ -77,6 +79,8 @@ def main():
     for item in MANUAL_ITENS:
         if (ROOT / item).exists():
             copiar(ROOT / item, stage / "manual" / item)
+    nested = [f for f in stage.rglob("*") if f.is_file() and f.suffix.lower() in EXTENSOES_FORA]
+    assert not nested, f"arquivos compactados dentro do plugin: {nested[:3]}"
     out = DIST / f"e2studio-ia-{v}.plugin"
     if out.exists():
         out.unlink()

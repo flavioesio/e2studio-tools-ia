@@ -5,7 +5,7 @@ description: >
   "tem link quebrado?", "o que está desatualizado", "faz uma auditoria", "verifica a segurança das skills",
   or periodically to keep the E2Studio IA manual accurate.
 metadata:
-  version: "0.1.7"
+  version: "0.1.8"
 ---
 
 # Revisar o manual

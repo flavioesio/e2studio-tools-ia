@@ -22,7 +22,7 @@ O plugin instalado só é lido. As mudanças acontecem no repositório `flavioes
 ## Conteúdo
 
 - `skills/`: os 8 comandos.
-- `manual/`: o catálogo (`data/catalog.json`), as regras (`CLAUDE.md`), os scripts, o modelo do site e o site gerado (`docs/index.html`, abre sem internet), incluindo os arquivos de download das skills sem URL pública.
+- `manual/`: o catálogo (`data/catalog.json`), as regras (`CLAUDE.md`), os scripts, o modelo do site e o site gerado (`docs/index.html`, abre sem internet), exceto os arquivos .zip de download das skills sem URL pública: eles ficam no repositório (`docs/assets/downloads/`) e no site publicado, porque o upload de plugins não aceita zip dentro de zip.
 
 ## Regras
 

@@ -5,7 +5,7 @@ description: >
   "quais comandos tem", "ajuda do manual", "por onde começo", "menu do e2studio", or seems lost
   about which E2Studio IA command fits what they want. It explains the plugin and routes to the right skill.
 metadata:
-  version: "0.1.9"
+  version: "0.2.0"
 ---
 
 # Guia do E2Studio IA

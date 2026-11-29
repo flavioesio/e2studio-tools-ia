@@ -15,6 +15,11 @@ Manual vivo de ferramentas, skills e modelos de IA da E2Studio IA, com workflows
 | `/e2-site` | Abre, gera ou redesenha o site do manual |
 | `/e2-publicar` | Gera nova versão: site, commit no GitHub e novo arquivo do plugin |
 
+## Pastas
+
+- GitHub `flavioesio/e2studio-tools-ia`: fonte oficial.
+- Mac: `~/Documents/esio-estudio-ia/e2studio-tools-ia` (plugins gerados em `dist/`).
+
 ## Como as atualizações funcionam
 
 O plugin instalado só é lido. As mudanças acontecem no repositório `flavioesio/e2studio-tools-ia` no GitHub (cópia de trabalho). Cada atualização roda o `/e2-publicar`, que faz o commit, republica o site e gera um novo `e2studio-ia-<versão>.plugin` para instalar.

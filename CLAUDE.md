@@ -74,6 +74,12 @@ Se um item não tem repositório nem site, mas temos o arquivo (skill ou plugin 
 - Se uma URL nova cobre uma `lacuna`, atualize ou remova a lacuna.
 - O campo `empregos` de cada ferramenta é recalculado pelo script; não edite à mão.
 
+## Pastas
+- Fonte oficial: GitHub `flavioesio/e2studio-tools-ia`.
+- Pasta única no Mac: `~/Documents/esio-estudio-ia/e2studio-tools-ia`; plugins gerados em `dist/`.
+- A pasta-mãe `esio-estudio-ia` é outro repositório (público): nunca comite o manual nem `.plugin` lá.
+- Sempre `git pull` antes de mudar; detalhes em `plugin/skills/e2-adicionar/references/copia-de-trabalho.md`.
+
 ## Plugin e2studio-ia
 O repositório é a fonte do plugin. As skills ficam em `plugin/skills/` e o manifesto em `plugin/.claude-plugin/plugin.json`.
 - `python scripts/empacotar_plugin.py --versao X.Y.Z` monta `dist/e2studio-ia-X.Y.Z.plugin` (skills + o manual inteiro em `manual/`).

@@ -11,7 +11,7 @@ metadata:
 
 # Publicar nova versão
 
-Respond in Portuguese. Folders and rules: `../e2-adicionar/references/copia-de-trabalho.md` (read it first). GitHub `flavioesio/e2studio-tools-ia` is the source of truth; the Mac project folder is `~/Documents/esio-estudio-ia/e2studio-tools-ia`.
+Respond in Portuguese. Folders and rules: `../e2-adicionar/references/copia-de-trabalho.md` (read it first). GitHub `flavioesio/e2studio-tools-ia` is the source of truth; the Mac project folder is `~/Documents/e2studio-tools-ia`.
 
 ## 1. Find and sync the working copy
 
@@ -36,7 +36,7 @@ If there are no changes and the installed version already equals `versao_plugin`
 ## 5. Deliver
 
 - Send the `.plugin` file in the conversation.
-- Make sure a copy is in the Mac project folder `~/Documents/esio-estudio-ia/e2studio-tools-ia/dist/`: already there if you worked on the Mac; from a cloud session, write it there with the computer connection (ask for folder access once if needed). If the computer is not reachable, say so and keep only the chat copy.
+- Make sure a copy is in the Mac project folder `~/Documents/e2studio-tools-ia/dist/`: already there if you worked on the Mac; from a cloud session, write it there with the computer connection (ask for folder access once if needed). If the computer is not reachable, say so and keep only the chat copy.
 - If the session can publish pages, republish `docs/index.html` to the manual's existing page.
 
 ## 6. Install

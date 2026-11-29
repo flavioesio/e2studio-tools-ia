@@ -76,8 +76,8 @@ Se um item não tem repositório nem site, mas temos o arquivo (skill ou plugin 
 
 ## Pastas
 - Fonte oficial: GitHub `flavioesio/e2studio-tools-ia`.
-- Pasta única no Mac: `~/Documents/esio-estudio-ia/e2studio-tools-ia`; plugins gerados em `dist/`.
-- A pasta-mãe `esio-estudio-ia` é outro repositório (público): nunca comite o manual nem `.plugin` lá.
+- Pasta única no Mac: `~/Documents/e2studio-tools-ia`; plugins gerados em `dist/`.
+- É um projeto separado: não coloque o manual nem `.plugin` dentro de outro repositório (como `~/Documents/esio-estudio-ia`).
 - Sempre `git pull` antes de mudar; detalhes em `plugin/skills/e2-adicionar/references/copia-de-trabalho.md`.
 
 ## Plugin e2studio-ia

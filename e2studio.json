@@ -2,7 +2,7 @@
   "nome": "e2studio-ia",
   "versao_plugin": "0.2.0",
   "repositorio": "https://github.com/flavioesio/e2studio-tools-ia",
-  "pasta_local_padrao": "~/Documents/esio-estudio-ia/e2studio-tools-ia",
-  "nota": "GitHub é a fonte oficial. Pasta única no Mac: ~/Documents/esio-estudio-ia/e2studio-tools-ia (a pasta-mãe é outro repositório, público; ela ignora e2studio-tools-ia/ e *.plugin).",
-  "pasta_plugins": "~/Documents/esio-estudio-ia/e2studio-tools-ia/dist"
+  "pasta_local_padrao": "~/Documents/e2studio-tools-ia",
+  "nota": "GitHub é a fonte oficial. Pasta única no Mac: ~/Documents/e2studio-tools-ia (projeto separado; não fica dentro de outro repositório).",
+  "pasta_plugins": "~/Documents/e2studio-tools-ia/dist"
 }

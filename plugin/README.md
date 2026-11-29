@@ -18,7 +18,7 @@ Manual vivo de ferramentas, skills e modelos de IA da E2Studio IA, com workflows
 ## Pastas
 
 - GitHub `flavioesio/e2studio-tools-ia`: fonte oficial.
-- Mac: `~/Documents/esio-estudio-ia/e2studio-tools-ia` (plugins gerados em `dist/`).
+- Mac: `~/Documents/e2studio-tools-ia` (plugins gerados em `dist/`).
 
 ## Como as atualizações funcionam
 

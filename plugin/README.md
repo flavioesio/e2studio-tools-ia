@@ -17,7 +17,7 @@ Manual vivo de ferramentas, skills e modelos de IA da E2Studio IA, com workflows
 
 ## Como as atualizações funcionam
 
-O plugin instalado só é lido. As mudanças acontecem no repositório `e2studio-ia` no GitHub (cópia de trabalho). Cada atualização roda o `/e2-publicar`, que faz o commit, republica o site e gera um novo `e2studio-ia-<versão>.plugin` para instalar.
+O plugin instalado só é lido. As mudanças acontecem no repositório `flavioesio/e2studio-tools-ia` no GitHub (cópia de trabalho). Cada atualização roda o `/e2-publicar`, que faz o commit, republica o site e gera um novo `e2studio-ia-<versão>.plugin` para instalar.
 
 ## Conteúdo
 

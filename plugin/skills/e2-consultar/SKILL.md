@@ -6,7 +6,7 @@ description: >
   "tem alguma ferramenta grátis para", "qual workflow para", or wants advice on AI tools, skills, models or
   workflows for a goal, a client or a profession using the E2Studio IA manual.
 metadata:
-  version: "0.1.4"
+  version: "0.1.5"
 ---
 
 # Consultar e aconselhar

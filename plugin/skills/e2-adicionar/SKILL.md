@@ -6,7 +6,7 @@ description: >
   "novo recurso", "olha essa ferramenta", or shares files/skills to include. It incorporates the resource into the
   E2Studio IA catalog, restructures workflows, professions and site, and publishes a new version.
 metadata:
-  version: "0.1.4"
+  version: "0.1.5"
 ---
 
 # Adicionar recurso ao manual
@@ -15,7 +15,7 @@ Respond in Portuguese. The full procedure (how to read reels, extract video fram
 
 ## 1. Prepare the working copy
 
-Follow `references/copia-de-trabalho.md`: find or clone the `e2studio-ia` repository, `git pull`, confirm it is clean. Never edit the installed plugin's files.
+Follow `references/copia-de-trabalho.md`: find or clone the `flavioesio/e2studio-tools-ia` repository, `git pull`, confirm it is clean. Never edit the installed plugin's files.
 
 ## 2. Analyze the URL
 

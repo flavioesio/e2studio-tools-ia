@@ -6,7 +6,7 @@ description: >
   E2Studio IA manual (new URL, layout change, review fixes). It works from any session: syncs with GitHub,
   rebuilds the site, commits and pushes, publishes the site and delivers a new e2studio-ia .plugin file.
 metadata:
-  version: "0.2.0"
+  version: "0.2.3"
 ---
 
 # Publicar nova versão
@@ -29,9 +29,16 @@ If there are no changes and the installed version already equals `versao_plugin`
 1. `python scripts/build.py` → must end with `ok:`.
 2. `python scripts/empacotar_plugin.py --versao <nova>` → writes `dist/e2studio-ia-<versao>.plugin`. It refuses zip files inside the plugin and `<` or `>` in skill descriptions (the upload rejects both).
 
-## 4. Commit and push
+## 4. Commit and push (and confirm it)
 
-`git add -A && git commit -m "<mensagem> (v<versao>)"` then `git push` (in a shallow clone: `git -c push.negotiate=true push`). Never force-push.
+1. `git add -A && git commit -m "<mensagem> (v<versao>)"`.
+2. `git push` (in a shallow clone: `git -c push.negotiate=true push`). Never force-push.
+3. **Confirm**: `git fetch origin && git status -sb` must show no "ahead". If the push failed or the copy is still ahead:
+   - the computer's shell usually has no GitHub credentials; do not stop silently;
+   - export the unpushed commits with `git format-patch origin/main..HEAD -o dist/_patches`, bring them to a session that can push (cloud clone with GitHub access), apply with `git am` on top of the latest `origin/main`, and push from there;
+   - if `origin/main` moved meanwhile (for example the weekly stars update by `manual-bot`), keep both: the new tools from the patches and the newest `github` stats from `origin/main`;
+   - then tell the user to run `git pull` in the Mac folder.
+4. Report the commit link only after the push is confirmed. If nothing could be pushed, say so clearly and keep the `.plugin` anyway.
 
 ## 5. Deliver
 

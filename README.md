@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **88 ferramentas · 9 workflows · 20 URLs analisadas** · atualizado em 2026-11-30.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **91 ferramentas · 9 workflows · 21 URLs analisadas** · atualizado em 2026-11-30.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -40,6 +40,7 @@ Marketing vive de mensagem, pesquisa e número. Aqui ficam as ferramentas que po
 | Para ir além | Cal.diy | Agenda de reuniões com leads |
 | Para ir além | Hypit | Testar várias versões de um anúncio em vídeo |
 | Para ir além | Arcads (conector + skills) | Anúncios em vídeo e imagem com IA e espionagem de anúncios dos concorrentes (pago) |
+| Para ir além | Claude YouTube | Auditoria e ideias para YouTube |
 
 ### Programação
 
@@ -142,6 +143,7 @@ Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vári
 | Para ir além | Hypit | Produção de variações a partir de um vídeo de referência |
 | Para ir além | FreeLLMAPI | Modelos grátis para roteiros, legendas e descrições em volume |
 | Para ir além | Arcads (conector + skills) | Anúncios para clientes que já têm conta Arcads (pago) |
+| Para ir além | edge-tts | Voz grátis para rascunhos e testes |
 
 ### Criador de Conteúdo
 
@@ -160,12 +162,15 @@ O criador publica com frequência e muitas vezes sozinho. Precisa de ideia, rote
 | Essencial | Whisper (OpenAI) | Legendas |
 | Essencial | gravity-blueprint | O que funcionou e por quê |
 | Essencial | Hypit | Clona a estrutura de vídeos virais e gera variações |
+| Essencial | Claude YouTube | Métricas do canal e ideias de vídeo com base nos dados |
 | Para ir além | bang-motion | Aberturas e vinhetas |
 | Para ir além | Herk Edit Kit (Nate Herk) | Cortes guiados pela transcrição |
 | Para ir além | LongCat Video Avatar | Avatar falando a partir de foto |
 | Para ir além | VoiceStudio | Narração local |
 | Para ir além | Agent Reach | Pesquisa do que está em alta |
 | Para ir além | Metricool (conector) | Agenda e métricas |
+| Para ir além | YouTube Research (Head of Content) | Vídeos fora da curva do nicho |
+| Para ir além | edge-tts | Voz grátis para rascunhos |
 
 ### Marca
 
@@ -212,6 +217,7 @@ O influencer é a própria marca e vive de constância, relacionamento e parceri
 | Para ir além | Zapier (plugin) | Leva propostas para planilha e WhatsApp |
 | Para ir além | Hypit | Variações de vídeos no formato que já viralizou |
 | Para ir além | Arcads (conector + skills) | Variações de publi com o produto da marca (pago) |
+| Para ir além | Claude YouTube | Auditoria e ideias para YouTube |
 
 ## Workflows por objetivo
 
@@ -227,7 +233,7 @@ Vídeo curto pronto (9:16 e/ou 16:9) com texto animado, visual da marca, legenda
 | Motor de vídeo | HyperFrames (HeyGen) | Remotion, Hypit |
 | Estilo e animação | Lemo Opuscar | bang-motion, Motion Graphics Skills, claude-drawing-skill, Animate, Lottie Motion Design Skill (LottieFiles) |
 | Qualidade visual | Impeccable | Taste Skill |
-| Narração (opcional) | opcional | VoiceStudio, ElevenLabs (conector) |
+| Narração (opcional) | opcional | VoiceStudio, ElevenLabs (conector), edge-tts |
 | Legendas | Whisper (OpenAI) | — |
 | Exportar e converter | FFmpeg | — |
 
@@ -268,9 +274,10 @@ Vídeo de vários minutos com narração na sua voz, avatar nas partes-chave e c
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
 | Segurança | SkillSpector (NVIDIA) | — |
+| Dados e ideias do canal | Claude YouTube | Agent Reach, Metricool (conector), YouTube Research (Head of Content) |
 | Produção completa | OpenMontage | — |
 | Avatar falante | LongCat Video Avatar | LTX 2.5 (Lightricks) |
-| Voz | VoiceStudio | ElevenLabs (conector) |
+| Voz | VoiceStudio | ElevenLabs (conector), edge-tts |
 | Legendas | Whisper (OpenAI) | — |
 | Montagem final | FFmpeg | — |
 
@@ -393,7 +400,9 @@ Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a
 | [Motion Design Skills](https://github.com/iart-ai/motion-design-skills) | Skills de motion e animação | Grátis | 288 | 2026-11-11 | Novo | Fundamentos de motion design como skills: ritmo, tipografia, cor, composição, After Effects, Remotion, logos e fundos. |
 | [Motion Dev Animations](https://github.com/199-biotechnologies/motion-dev-animations-skill) | Skills de motion e animação | Grátis | 247 | 2026-03-30 | Novo | Skill para a biblioteca Motion.dev: animações a 120 fps, física de mola, efeitos de rolagem e gestos. |
 | [HyperFrames Motion Reel](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) | Skills de motion e animação | Grátis | 217 | 2026-09-29 | Novo | Reels de motion com cara de showreel e sincronizados com a batida (120 BPM / 60 FPS), feitos no HyperFrames. |
+| [YouTube Research (Head of Content)](https://github.com/bradautomates/head-of-content) | Instagram e distribuição | Pago | 185 | 2026-01-23 | Avaliar | Acha os vídeos fora da curva do seu nicho pela base da TubeLab, baixa transcrições, analisa ganchos e formatos com Gemini e transforma isso em ideias. Pago: depende da API da TubeLab (plano Pro). Alternativa grátis: Claude YouTube (/youtube competitor) + Agent Reach. |
 | [Klik Anim](https://github.com/t3knobox/klik-anim-skill-creation) | Skills de motion e animação | Grátis | 110 | 2026-08-06 | Novo | Duas skills para motion graphics no Remotion: as leis de animação (klik-anim-bible) e o pipeline de produção de ponta a ponta (klik-remotion-method). |
+| [Claude YouTube](https://github.com/AgriciDaniel/claude-youtube) | Instagram e distribuição | Grátis | 11 | 2026-04-10 | Novo | Skill para criadores do YouTube: auditoria do canal com seus dados (views, retenção, CTR), pesquisa de concorrentes do nicho, análise de métricas, ganchos e roteiros com foco em retenção, thumbnails e 10 ideias de vídeo ranqueadas a partir dos dados. Tudo grátis com a YouTube Data API. |
 | video-making ([⬇ baixar](docs/assets/downloads/video-making.zip)) | Skills de motion e animação | Grátis | — | — | Instalado | Skill instalada para criar um vídeo novo do zero. |
 | humanblender-camera ([⬇ baixar](docs/assets/downloads/humanblender-camera.zip)) | Skills de motion e animação | Grátis | — | — | Instalado | Movimento de câmera e blocagem no Blender, depois prompt para Seedance. |
 | human-edit ([⬇ baixar](docs/assets/downloads/human-edit.zip)) | Edição e pós-produção | Grátis | — | — | Instalado | Edita vídeo falado em 9:16: decupagem, gancho, cortes de pausa, zoom, inserts, legendas, CTA e áudio. |
@@ -476,6 +485,7 @@ Código que desenha e renderiza o vídeo ou a animação. A skill diz como fazer
 | [Motion (motion.dev)](https://github.com/motiondivision/motion) | Motores de vídeo por código | Grátis | 35.9k | 2026-11-30 | Novo | Biblioteca moderna de animação para React e JavaScript: molas, rolagem e gestos. |
 | [Lottie Web](https://github.com/airbnb/lottie-web) | Motores de vídeo por código | Grátis | 32.7k | 2025-09-01 | Novo | Toca animações exportadas do After Effects (arquivos JSON) na web, Android, iOS e React Native. |
 | [GSAP](https://github.com/greensock/GSAP) | Motores de vídeo por código | Grátis | 31.6k | 2026-11-04 | Novo | Biblioteca de animação para a web. É o motor das animações dentro do HyperFrames. |
+| [edge-tts](https://github.com/rany2/edge-tts) | Voz e narração | Grátis | 12.3k | 2026-11-29 | Avaliar | Usa as vozes neurais do Microsoft Edge (centenas, inclusive português do Brasil) pelo terminal ou Python, sem chave e sem custo. Gera também as legendas sincronizadas. |
 
 ## Aplicativo
 
@@ -512,6 +522,7 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R22 | 2026-11-29 | Flavio (pedido direto) | [GitHub (indicação do usuário)](https://github.com/AgriciDaniel/claude-youtube) | Pedido do Flavio: skill para extrair métricas do canal do YouTube, analisar o conteúdo dos vídeos e sugerir novos vídeos com base nos dados; e edge-tts para vozes grátis. Pesquisa feita pelo Claude: claude-youtube (AgriciDaniel), youtube-research (bradautomates/head-of-content) e edge-tts (rany2). |
 | R21 | 2026-11-29 | Simone Ferretti (@sferro21) | [Instagram (reel)](https://www.instagram.com/reel/DfWFRchsUzV/) | Arcads conectado ao Claude: locação, transição e edição feitas numa só conversa, trocando o estilo por comandos (/ai-depth, /swiss-grid, /scrapbook-collage, /news-broadcast, /cinematic-trailer, /glitch-hud, /neon-outline). Promove o link nos comentários com créditos grátis. |
 | R20 | 2026-11-28 | Indicação do usuário (hypit-ai) | [GitHub](https://github.com/hypit-ai/hypit) | Hypit: skill que clona a estrutura de um vídeo viral (roteiro, legendas, B-roll, efeitos) e gera variações com o agente. |
 | R19 | 2026-11-28 | Human Academy | [Site (material gratuito)](https://academypass.ai/skills/growth) | Growth · 14 skills que vendem sem achismo. Pacotes Marketing Skills, Sales e Customer Support: posicionamento, oferta, preço, prospecção, venda e retenção. |

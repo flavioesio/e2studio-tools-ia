@@ -124,7 +124,7 @@ def main():
             print("Já existe no catálogo; não inseri.")
         else:
             d["ferramentas"].append(entry)
-            DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+            DATA.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             print("Inserido em data/catalog.json — revise a descrição (marcada com REVISAR).")
     print(json.dumps(entry, ensure_ascii=False, indent=1))
 

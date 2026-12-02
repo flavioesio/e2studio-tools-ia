@@ -303,7 +303,7 @@ nav button{display:inline-flex;align-items:center;gap:7px}.navi{display:inline-f
 .gtitle{display:flex;align-items:center;gap:10px;margin:30px 0 12px}.gtitle .ic{color:var(--red)}.gtitle h3{margin:0}
 /* cartão do workflow */
 .wf2{position:relative;border-radius:18px;padding:22px 22px 18px;margin:0 0 18px;background:var(--glass);border:1px solid rgba(255,255,255,.07);backdrop-filter:blur(10px)}
-.wf2h{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}.wf2t{flex:1;min-width:240px}.wf2t h3{margin:0;font-size:19px;letter-spacing:-.01em}.wf2t p{margin:4px 0 0;color:#cfcac0;font-size:14px}
+.wf2h{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}.wf2t{flex:1;min-width:240px}.wf2t h3{margin:0;font-size:19px;letter-spacing:-.01em}.wf2t p{margin:4px 0 0;color:#cfcac0;font-size:14px}.wf2t p.wq{margin-top:6px;font-size:13.5px}.wf2t p.wq b{color:var(--red)}
 .wf2m{display:flex;gap:6px;flex-wrap:wrap}.wf2m .b{display:inline-flex;align-items:center;gap:4px}
 .rec{display:inline-flex;align-items:center;gap:4px;font:600 11.5px Inter,sans-serif;color:var(--gold2);background:rgba(243,201,105,.1);border:1px solid rgba(243,201,105,.3);border-radius:999px;padding:2px 8px;vertical-align:3px}
 /* esteira */
@@ -798,7 +798,7 @@ function fitImg(i){const r=i.naturalWidth/i.naturalHeight;if(r>1.9||r<1.25)i.cla
 const IC = JSON.parse(document.getElementById('icons').textContent);
 function ic(n,s=18,cls=''){return `<svg class="ic ${cls}" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]||IC['circle-dot']}</svg>`}
 const CAT_IC={skill:'sparkles',plugin:'puzzle',conector:'plug',agente:'bot',modelo:'brain',motor:'cog',aplicativo:'app-window',infra:'server'};
-const GRP_IC={'video-redes':'smartphone','video-longo':'monitor-play',imagens:'image',sites:'layout-template',negocios:'briefcase',automacao:'workflow',gestao:'calendar-check'};
+const GRP_IC={'video-redes':'smartphone','producao-clientes':'clapperboard','video-longo':'monitor-play',imagens:'image',sites:'layout-template',negocios:'briefcase',automacao:'workflow',gestao:'calendar-check'};
 const EMP_IC={marketing:'megaphone',programacao:'code-xml',arquitetura:'building-2',fashion:'shirt',studio:'clapperboard',criador:'video',marca:'gem',influencer:'user-star'};
 const ETAPA_IC=[[/segurança/i,'shield-check'],[/roteiro|estratégia/i,'file-pen-line'],[/motor/i,'cpu'],[/estilo|animação/i,'wand-sparkles'],[/qualidade|cara de ia/i,'scan-eye'],[/narração|^voz$/i,'mic'],[/voz da marca/i,'quote'],[/legenda/i,'captions'],[/cortar|edição|exportar/i,'scissors'],[/storyboard/i,'layout-panel-left'],[/prompt/i,'message-square-text'],[/personagem|avatar/i,'user-round'],[/geração|produção/i,'film'],[/montagem/i,'clapperboard'],[/baixar/i,'download'],[/agendar|medir/i,'chart-line'],[/arquivo do negócio/i,'archive'],[/atender/i,'headset'],[/conferir/i,'package-check'],[/configurar/i,'settings'],[/consertar/i,'wrench'],[/construir/i,'hammer'],[/tokens/i,'coins'],[/mercado/i,'globe'],[/processo/i,'notebook-pen'],[/especificar/i,'clipboard-list'],[/ilustração/i,'pen-tool'],[/layout|render/i,'layers'],[/ligar/i,'link'],[/manter/i,'refresh-cw'],[/memória/i,'brain'],[/oferta|preço/i,'tag'],[/painel/i,'layout-dashboard'],[/tendência|pesquisa/i,'trending-up'],[/serviços/i,'store'],[/testar/i,'flask-conical'],[/clientes|venda/i,'users'],[/skill ou plugin/i,'package'],[/lançamento/i,'rocket'],[/fotos/i,'image'],[/capa/i,'image']];
 function etapaIc(n){for(const [r,i] of ETAPA_IC) if(r.test(n)) return i; return 'circle-dot'}
@@ -941,7 +941,7 @@ function renderWfs(){
       const cmdT=`python scripts/novo_projeto.py --workflow ${w.id}`, cmdC=`/e2-novo-projeto ${w.id}`;
       const qs=w.perguntas.map(q=>`<li><b>${esc(q.pergunta)}</b>${q.opcoes?`<div class="opts">${q.opcoes.map(o=>`<span class="qopt">${esc(o.rotulo)}</span>`).join('')}</div>`:''}</li>`).join('');
       return `<article class="wf2 slim" id="wf-${w.id}">
-        <div class="wf2h"><span class="wid">${w.id}</span><div class="wf2t"><h3>${esc(w.nome)}</h3><p>${esc(w.para)}</p></div>
+        <div class="wf2h"><span class="wid">${w.id}</span><div class="wf2t"><h3>${esc(w.nome)}</h3><p>${esc(w.para)}</p>${w.quando?`<p class="wq"><b>Quando usar:</b> ${esc(w.quando.replace(/^Use /,''))}</p>`:''}</div>
           <div class="wf2m">${w.recomendado?'<span class="b gold">Recomendado</span>':''}<span class="b ${/^Grátis/.test(w.custo)?'free':'mix'}">${/^Grátis/.test(w.custo)?'Grátis':'Misto'}</span></div></div>
         <ol class="sline">${w.etapas.map(node).join('')}</ol>
         <button class="wf-open" aria-expanded="false">${ic('terminal',16)} Como começar</button>

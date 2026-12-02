@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "versao": 3,
   "categorias": {
     "skill": {
@@ -106,6 +106,10 @@
       "nome": "Vídeos para redes sociais",
       "desc": "Reels, Shorts e TikTok: animado, editado ou cinematográfico."
     },
+    "producao-clientes": {
+      "nome": "Produção para clientes",
+      "desc": "O processo completo do estúdio: da análise de concorrência e da proposta ao vídeo publicado, com aprovação a cada etapa."
+    },
     "video-longo": {
       "nome": "Vídeo longo e aulas",
       "desc": "YouTube, aulas e explicativos longos sem aparecer na câmera."
@@ -154,7 +158,8 @@
         "W1",
         "W4",
         "W7",
-        "W5"
+        "W5",
+        "W10"
       ],
       "github": {
         "repo": "remotion-dev/remotion",
@@ -1354,7 +1359,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W1"
+        "W1",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -1407,7 +1413,8 @@
         "W2",
         "W1",
         "W4",
-        "W3"
+        "W3",
+        "W10"
       ],
       "github": {
         "repo": "FFmpeg/FFmpeg",
@@ -1474,7 +1481,8 @@
       "workflows": [
         "W2",
         "W1",
-        "W3"
+        "W3",
+        "W10"
       ],
       "github": {
         "repo": "openai/whisper",
@@ -1710,7 +1718,8 @@
       ],
       "workflows": [
         "W4",
-        "W3"
+        "W3",
+        "W10"
       ],
       "github": {
         "repo": "Lightricks/LTX-Video",
@@ -1827,7 +1836,8 @@
         "R7"
       ],
       "workflows": [
-        "W4"
+        "W4",
+        "W10"
       ],
       "github": {
         "repo": "ClabstreamTeam/Open-Higgsfield-AI",
@@ -1883,7 +1893,8 @@
       ],
       "workflows": [
         "W2",
-        "W3"
+        "W3",
+        "W10"
       ],
       "github": {
         "repo": "debpalash/VoiceStudio",
@@ -1954,7 +1965,8 @@
       ],
       "workflows": [
         "W2",
-        "W3"
+        "W3",
+        "W10"
       ],
       "github": null,
       "site": "https://elevenlabs.io",
@@ -2031,7 +2043,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W4"
+        "W4",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -2077,7 +2090,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W4"
+        "W4",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -2122,7 +2136,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W4"
+        "W4",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -2167,7 +2182,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W4"
+        "W4",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -2277,7 +2293,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W5"
+        "W5",
+        "W10"
       ],
       "github": null,
       "site": "https://metricool.com",
@@ -2316,7 +2333,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W5"
+        "W5",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -3431,7 +3449,8 @@
       "workflows": [
         "W5",
         "W8",
-        "W3"
+        "W3",
+        "W10"
       ],
       "github": {
         "repo": "Panniantong/Agent-Reach",
@@ -3505,7 +3524,8 @@
         "W6",
         "W5",
         "W8",
-        "W9"
+        "W9",
+        "W10"
       ],
       "github": {
         "repo": "NVIDIA/SkillSpector",
@@ -3696,7 +3716,8 @@
       ],
       "workflows": [
         "W4",
-        "W7"
+        "W7",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -3793,7 +3814,8 @@
       ],
       "workflows": [
         "W4",
-        "W7"
+        "W7",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -3841,7 +3863,8 @@
         "Já tinha"
       ],
       "workflows": [
-        "W7"
+        "W7",
+        "W10"
       ],
       "github": null,
       "site": null,
@@ -4477,7 +4500,8 @@
       ],
       "workflows": [
         "W7",
-        "W5"
+        "W5",
+        "W10"
       ],
       "github": {
         "repo": "charlie947/social-media-skills",
@@ -5019,7 +5043,8 @@
         "R19"
       ],
       "workflows": [
-        "W8"
+        "W8",
+        "W10"
       ],
       "github": {
         "repo": "coreyhaines31/marketingskills",
@@ -5142,7 +5167,8 @@
         "R19"
       ],
       "workflows": [
-        "W8"
+        "W8",
+        "W10"
       ],
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
@@ -5521,7 +5547,8 @@
         "marketing"
       ],
       "workflows": [
-        "W3"
+        "W3",
+        "W10"
       ],
       "id": "claude-youtube",
       "nome": "Claude YouTube",
@@ -5662,7 +5689,8 @@
       ],
       "workflows": [
         "W2",
-        "W3"
+        "W3",
+        "W10"
       ],
       "id": "edge-tts",
       "nome": "edge-tts",
@@ -5706,6 +5734,50 @@
         "scan": null,
         "nota": "Precisa acessar speech.platform.bing.com. Se a rede bloquear (erro \"No server date in headers\"), libere esse domínio. Vozes pt-BR: edge-tts --list-voices | grep pt-BR."
       }
+    },
+    {
+      "id": "seedance",
+      "nome": "Seedance 2.5 (ByteDance)",
+      "categoria": "modelo",
+      "area": "E",
+      "descricao": "Modelo de geração de vídeo da ByteDance: texto ou imagem viram vídeo com som, com várias tomadas encadeadas, até 30 s por geração e referências de imagem, vídeo e áudio para manter personagem e cena. É o destino dos prompts das skills de direção (diretor-de-cinema, diretor-de-animacao, da-historia-aos-clipes).",
+      "custo": "Pago",
+      "custo_detalhe": "Cobrança por uso em tokens (tokens = largura × altura × fps × duração ÷ 1024). Tabela oficial do Seedance 2.5: US$ 12,84/M tokens sem vídeo de entrada e US$ 7,68/M com vídeo (480p e 720p). Também vendido por revendedores e apps (Dreamina, Higgsfield, Pika, Atlas Cloud) com preços próprios. Compare o custo por clipe antes de gerar.",
+      "onde_roda": "Navegador (Dreamina e apps parceiros) ou API (BytePlus ModelArk)",
+      "status": "Avaliar",
+      "confianca": "Verificado (site oficial)",
+      "fontes": [
+        "R23"
+      ],
+      "workflows": [
+        "W4",
+        "W10"
+      ],
+      "github": null,
+      "site": "https://www.byteplus.com/product/seedance",
+      "criador": {
+        "nome": "ByteDance Seed",
+        "url": "https://seed.bytedance.com"
+      },
+      "instalar": null,
+      "imagens": [],
+      "tags": [
+        "gerador de vídeo",
+        "imagem para vídeo",
+        "texto para vídeo",
+        "pago",
+        "créditos"
+      ],
+      "instalacao": {
+        "modo": "site",
+        "requer": [],
+        "cmd": {},
+        "verificar": null,
+        "scan": null,
+        "nota": "Sem instalar: use no navegador (Dreamina ou app parceiro) ou pela API da BytePlus. Gasta créditos: o Claude mostra o custo estimado e pede aprovação antes de cada geração."
+      },
+      "skills_destaque": [],
+      "empregos": []
     }
   ],
   "fontes": [
@@ -5963,6 +6035,18 @@
       "plataforma": "GitHub (indicação do usuário)",
       "engajamento": "",
       "resumo": "Pedido do Flavio: skill para extrair métricas do canal do YouTube, analisar o conteúdo dos vídeos e sugerir novos vídeos com base nos dados; e edge-tts para vozes grátis. Pesquisa feita pelo Claude: claude-youtube (AgriciDaniel), youtube-research (bradautomates/head-of-content) e edge-tts (rany2).",
+      "imagem": null
+    },
+    {
+      "id": "R23",
+      "data": "2026-12-01",
+      "publicado": "2026-12-01",
+      "autor": "Flavio (pedido direto)",
+      "perfil": "",
+      "url": "https://www.byteplus.com/product/seedance",
+      "plataforma": "Pedido do usuário + site oficial",
+      "engajamento": "",
+      "resumo": "Pedido do Flavio: workflow de produção de vídeo com IA de ponta a ponta (análise de concorrência, proposta, roteiro com storyboard, personagens, decupagem, falas com ElevenLabs, geração no Seedance ou similar mais barato, montagem e publicação) e cadastrar o Seedance (ByteDance) como modelo de geração de vídeo.",
       "imagem": null
     }
   ],
@@ -6233,7 +6317,8 @@
         "voicestudio",
         "whisper"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W2"
+      "comando": "python scripts/novo_projeto.py --workflow W2",
+      "quando": "Use quando quiser volume rápido e grátis, só com texto, animação e a marca, sem gravar nada."
     },
     {
       "id": "W1",
@@ -6426,7 +6511,8 @@
         "whisper",
         "yt-dlp"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W1"
+      "comando": "python scripts/novo_projeto.py --workflow W1",
+      "quando": "Use quando você já gravou a tela, a voz ou o rosto e só precisa da edição."
     },
     {
       "id": "W4",
@@ -6471,6 +6557,7 @@
           "etapa": "Geração de vídeo",
           "principal": "ltx",
           "alternativas": [
+            "seedance",
             "open-higgsfield",
             "arcads"
           ],
@@ -6576,10 +6663,12 @@
         "open-higgsfield",
         "personagens-com-cara-de-filme",
         "remotion",
+        "seedance",
         "storyboard-cinematografico",
         "wan-scene-director"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W4"
+      "comando": "python scripts/novo_projeto.py --workflow W4",
+      "quando": "Use para uma cena ou trailer curto de impacto, sem passar pelo processo completo."
     },
     {
       "id": "W3",
@@ -6772,7 +6861,8 @@
         "voicestudio",
         "whisper"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W3"
+      "comando": "python scripts/novo_projeto.py --workflow W3",
+      "quando": "Use para aula ou vídeo longo do YouTube sem aparecer na câmera."
     },
     {
       "id": "W7",
@@ -6959,7 +7049,8 @@
         "taste-skill",
         "trapper-aesthetic"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W7"
+      "comando": "python scripts/novo_projeto.py --workflow W7",
+      "quando": "Use para peças estáticas: carrossel, capa, thumbnail ou post único."
     },
     {
       "id": "W6",
@@ -7227,7 +7318,8 @@
         "taste-skill",
         "ui-craft"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W6"
+      "comando": "python scripts/novo_projeto.py --workflow W6",
+      "quando": "Use quando o entregável é um site, uma landing page ou um app."
     },
     {
       "id": "W5",
@@ -7399,7 +7491,8 @@
         "skillspector",
         "social-media-skills"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W5"
+      "comando": "python scripts/novo_projeto.py --workflow W5",
+      "quando": "Use para manter o perfil ativo toda semana: planejar, produzir, agendar e medir."
     },
     {
       "id": "W8",
@@ -7584,7 +7677,8 @@
         "marketing-skills-ch",
         "skillspector"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W8"
+      "comando": "python scripts/novo_projeto.py --workflow W8",
+      "quando": "Use antes de divulgar: para definir oferta, preço e como achar e reter clientes."
     },
     {
       "id": "W9",
@@ -7735,7 +7829,305 @@
         "skill-creator",
         "skillspector"
       ],
-      "comando": "python scripts/novo_projeto.py --workflow W9"
+      "comando": "python scripts/novo_projeto.py --workflow W9",
+      "quando": "Use quando uma tarefa se repete toda semana e pode rodar sozinha."
+    },
+    {
+      "id": "W10",
+      "grupo": "producao-clientes",
+      "recomendado": true,
+      "nome": "Produção de vídeo com IA de ponta a ponta",
+      "para": "Vídeos de IA para clientes ou para o canal, do estudo da concorrência ao post publicado, com sua aprovação a cada etapa.",
+      "resultado": "Vídeo pronto para publicar e uma pasta com análise, proposta, roteiro, storyboard, personagens, decupagem, falas e clipes.",
+      "custo": "Misto: grátis até a voz; ElevenLabs e Seedance pagos (pede aprovação), com opções grátis",
+      "setup": "Imediato (app) / 1 dia com geração local",
+      "etapas": [
+        {
+          "id": "seguranca",
+          "etapa": "Segurança",
+          "principal": "skillspector",
+          "alternativas": [],
+          "nota": "Verifica cada skill/plugin de terceiros antes de instalar."
+        },
+        {
+          "id": "analise",
+          "etapa": "Análise de concorrência e inovação",
+          "principal": "agent-reach",
+          "alternativas": [
+            "marketing-skills-ch",
+            "kwp-sales",
+            "claude-youtube"
+          ],
+          "nota": "O que os concorrentes publicam, o que funciona, as lacunas e 3 ângulos inovadores para atrair clientes. Sai em analise/analise.md; você escolhe o ângulo."
+        },
+        {
+          "id": "proposta",
+          "etapa": "Proposta do vídeo",
+          "principal": null,
+          "alternativas": [],
+          "nota": "Comando /e2-proposta do próprio plugin: objetivo, escopo, entregas, custo e prazo. Sai em proposta/proposta.md para aprovar ou enviar ao cliente."
+        },
+        {
+          "id": "roteiro",
+          "etapa": "Roteiro e storyboard",
+          "principal": "storyboard-cinematografico",
+          "alternativas": [
+            "social-media-skills"
+          ],
+          "nota": "O Claude escreve o roteiro a partir do ângulo escolhido; depois o storyboard desenha os quadros com câmera e continuidade."
+        },
+        {
+          "id": "personagens",
+          "etapa": "Personagens e cenários",
+          "principal": "character-sheet-studio",
+          "alternativas": [
+            "personagens-com-cara-de-filme",
+            "photoshooting"
+          ],
+          "nota": "Ficha de cada personagem e locação a partir dos seus assets de referência, para manter o mesmo rosto em todas as cenas."
+        },
+        {
+          "id": "decupagem",
+          "etapa": "Decupagem em clipes",
+          "principal": "da-historia-aos-clipes",
+          "alternativas": [
+            "diretor-de-cinema",
+            "diretor-de-animacao"
+          ],
+          "nota": "Divide o roteiro em clipes de até 15 s, com planos, câmera e prompt pronto para o gerador."
+        },
+        {
+          "id": "falas",
+          "etapa": "Falas e voz",
+          "principal": "elevenlabs",
+          "alternativas": [
+            "edge-tts",
+            "voicestudio"
+          ],
+          "nota": "Falas estruturadas por personagem e clipe. ElevenLabs gasta créditos: pede aprovação. edge-tts serve para rascunho grátis."
+        },
+        {
+          "id": "gerador",
+          "etapa": "Geração do vídeo",
+          "principal": "seedance",
+          "alternativas": [
+            "ltx",
+            "open-higgsfield",
+            "elevenlabs"
+          ],
+          "nota": "Antes de gerar, compare o custo por clipe: Seedance (oficial ou revendedor), conector ElevenLabs (também gera vídeo) ou LTX grátis no computador. Nada é gerado sem aprovação."
+        },
+        {
+          "id": "montagem",
+          "etapa": "Montagem",
+          "principal": "remotion",
+          "alternativas": [
+            "ffmpeg",
+            "human-edit"
+          ],
+          "nota": "Junta clipes, falas e trilha; põe texto animado, logo e CTA da marca."
+        },
+        {
+          "id": "legenda",
+          "etapa": "Legendas",
+          "principal": "whisper",
+          "alternativas": [],
+          "nota": ""
+        },
+        {
+          "id": "publicar",
+          "etapa": "Publicar e medir",
+          "principal": "metricool",
+          "alternativas": [
+            "gravity-blueprint"
+          ],
+          "nota": "Agenda o post e depois mostra o que funcionou para o próximo vídeo."
+        }
+      ],
+      "perguntas": [
+        {
+          "id": "nome",
+          "pergunta": "Nome do projeto (vira o nome da pasta)",
+          "tipo": "texto",
+          "padrao": "meu-video"
+        },
+        {
+          "id": "pago",
+          "pergunta": "Pode usar ferramentas pagas quando o grátis não der conta?",
+          "tipo": "escolha",
+          "padrao": "perguntar",
+          "opcoes": [
+            {
+              "valor": "nao",
+              "rotulo": "Não, só grátis"
+            },
+            {
+              "valor": "perguntar",
+              "rotulo": "Só com a minha aprovação, caso a caso"
+            }
+          ]
+        },
+        {
+          "id": "cliente",
+          "pergunta": "Para quem é o vídeo?",
+          "tipo": "escolha",
+          "padrao": "canal",
+          "opcoes": [
+            {
+              "valor": "canal",
+              "rotulo": "Meu canal / minha marca"
+            },
+            {
+              "valor": "cliente",
+              "rotulo": "Um cliente (com proposta para aprovar)"
+            }
+          ]
+        },
+        {
+          "id": "plataforma",
+          "pergunta": "Para onde é o vídeo?",
+          "tipo": "escolha",
+          "padrao": "vertical",
+          "opcoes": [
+            {
+              "valor": "vertical",
+              "rotulo": "Reels / Shorts / TikTok (9:16)"
+            },
+            {
+              "valor": "horizontal",
+              "rotulo": "YouTube (16:9)"
+            },
+            {
+              "valor": "ambos",
+              "rotulo": "Os dois formatos"
+            }
+          ]
+        },
+        {
+          "id": "voz",
+          "pergunta": "Qual voz para as falas?",
+          "tipo": "escolha",
+          "padrao": "elevenlabs",
+          "opcoes": [
+            {
+              "valor": "elevenlabs",
+              "rotulo": "ElevenLabs (pago, pede aprovação)",
+              "escolhe": {
+                "falas": "elevenlabs"
+              },
+              "pago": true
+            },
+            {
+              "valor": "edge",
+              "rotulo": "edge-tts (grátis, vozes do Edge)",
+              "escolhe": {
+                "falas": "edge-tts"
+              }
+            },
+            {
+              "valor": "local",
+              "rotulo": "VoiceStudio (grátis, local)",
+              "escolhe": {
+                "falas": "voicestudio"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gerador",
+          "pergunta": "Onde gerar os clipes?",
+          "tipo": "escolha",
+          "padrao": "seedance",
+          "opcoes": [
+            {
+              "valor": "seedance",
+              "rotulo": "Seedance (pago, compara custo e pede aprovação)",
+              "escolhe": {
+                "gerador": "seedance"
+              },
+              "pago": true
+            },
+            {
+              "valor": "higgs",
+              "rotulo": "Open-Higgsfield (estúdio grátis, geração paga)",
+              "escolhe": {
+                "gerador": "open-higgsfield"
+              },
+              "pago": true
+            },
+            {
+              "valor": "ltx",
+              "rotulo": "LTX no meu computador (grátis, precisa GPU ou Mac M)",
+              "escolhe": {
+                "gerador": "ltx"
+              }
+            }
+          ]
+        },
+        {
+          "id": "marca",
+          "pergunta": "Cores, fonte e logo da marca (ex.: vermelho e preto sobre branco, logo E2Studio)",
+          "tipo": "texto",
+          "padrao": ""
+        }
+      ],
+      "pastas": [
+        "analise",
+        "proposta",
+        "roteiro",
+        "storyboard",
+        "personagens",
+        "decupagem",
+        "falas",
+        "clipes",
+        "audio",
+        "saida"
+      ],
+      "passos": [
+        "Abra a pasta do projeto no Claude Code (cd <pasta> && claude) ou no app Claude.",
+        "Análise: peça a análise de concorrência e inovação do tema; escolha um dos 3 ângulos.",
+        "Proposta: rode /e2-proposta e aprove (ou envie ao cliente) proposta/proposta.md.",
+        "Roteiro e storyboard: aprove o roteiro e depois os quadros do storyboard.",
+        "Personagens: mande os assets de referência e aprove a ficha de cada personagem e cenário.",
+        "Decupagem: confira os clipes de até 15 s e os prompts; ajuste falas por personagem.",
+        "Falas: gere as vozes (ElevenLabs só com aprovação) em falas/.",
+        "Geração: o Claude compara o custo por clipe; aprove e gere em clipes/.",
+        "Montagem e legendas: Remotion + Whisper; renderize em saida/ (9:16 e/ou 16:9).",
+        "Publicação: agende no Metricool e, depois, veja o que funcionou no gravity-blueprint."
+      ],
+      "prompt": "Leia o CLAUDE.md. Tema do vídeo: \"[tema]\". Comece pela análise de concorrência e inovação: o que os concorrentes publicam, o que funciona, as lacunas e 3 ângulos para atrair clientes. Pare e espere eu escolher o ângulo antes da proposta.",
+      "fontes": [
+        "R23"
+      ],
+      "comando": "python scripts/novo_projeto.py --workflow W10",
+      "ferramentas": [
+        "agent-reach",
+        "character-sheet-studio",
+        "claude-youtube",
+        "da-historia-aos-clipes",
+        "diretor-de-animacao",
+        "diretor-de-cinema",
+        "edge-tts",
+        "elevenlabs",
+        "ffmpeg",
+        "gravity-blueprint",
+        "human-edit",
+        "kwp-sales",
+        "ltx",
+        "marketing-skills-ch",
+        "metricool",
+        "open-higgsfield",
+        "personagens-com-cara-de-filme",
+        "photoshooting",
+        "remotion",
+        "seedance",
+        "skillspector",
+        "social-media-skills",
+        "storyboard-cinematografico",
+        "voicestudio",
+        "whisper"
+      ],
+      "quando": "Use quando for um vídeo de IA com personagens e falas, para um cliente ou para uma campanha que precisa atrair clientes."
     }
   ],
   "prerequisitos": {
@@ -7910,7 +8302,8 @@
       "workflows": [
         "W8",
         "W5",
-        "W7"
+        "W7",
+        "W10"
       ],
       "primeiro_passo": "Rode a product-marketing do marketing-skills-ch para criar o arquivo do negócio. Todo o resto usa esse arquivo.",
       "lacuna": null
@@ -8192,13 +8585,18 @@
         {
           "id": "edge-tts",
           "papel": "Voz grátis para rascunhos e testes"
+        },
+        {
+          "id": "seedance",
+          "papel": "Gerador de vídeo pago para os prompts das skills de direção"
         }
       ],
       "workflows": [
         "W1",
         "W3",
         "W4",
-        "W2"
+        "W2",
+        "W10"
       ],
       "primeiro_passo": "Monte a esteira com /novo-projeto W4 e padronize as entregas no openproject.",
       "lacuna": null
@@ -8280,7 +8678,8 @@
         "W2",
         "W1",
         "W3",
-        "W7"
+        "W7",
+        "W10"
       ],
       "primeiro_passo": "Crie o arquivo de voz no social-media-skills e rode /novo-projeto W2.",
       "lacuna": null

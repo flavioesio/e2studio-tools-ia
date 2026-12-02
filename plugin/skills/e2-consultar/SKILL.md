@@ -6,7 +6,7 @@ description: >
   "tem alguma ferramenta grátis para", "qual workflow para", or wants advice on AI tools, skills, models or
   workflows for a goal, a client or a profession using the E2Studio IA manual.
 metadata:
-  version: "0.2.3"
+  version: "0.3.0"
 ---
 
 # Consultar e aconselhar
@@ -17,7 +17,7 @@ Answer from the manual, in Portuguese, short and direct. Data: `manual/data/cata
 
 1. Load `catalog.json`. Use `ferramentas`, `workflows`, `grupos`, `empregos`, `categorias`, `areas`.
 2. Identify the kind of question:
-   - **Objetivo** ("quero fazer X") → find the best `workflow` (match `grupo`, `nome`, `para`) and list its `etapas` with the `principal` tool.
+   - **Objetivo** ("quero fazer X") → find the best `workflow` (match `grupo`, `nome`, `para`, `quando`) and list its `etapas` with the `principal` tool.
    - **Profissão** ("sou da área Y") → use `empregos[<chave>]`: `nucleo` (kit essencial with `papel`), `extras`, `workflows`, `primeiro_passo`, `lacuna`.
    - **Ferramenta específica** → show the tool's ficha: what it does, `custo`, `status`, `github.stars`, `onde_roda`, `instalacao`, `skills_destaque`.
    - **Comparação** → a table with one column per tool and rows: o que faz, custo, estrelas, última atualização, onde roda, já instalado?, quando escolher.

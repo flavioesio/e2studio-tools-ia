@@ -2,18 +2,18 @@
 name: e2-novo-projeto
 description: >
   This skill should be used when the user says "novo projeto", "começar um projeto", "montar projeto de",
-  "quero criar algo do zero", "/novo-projeto W2", or picks a workflow (W1–W9) from the E2Studio IA manual
+  "quero criar algo do zero", "/novo-projeto W2", or picks a workflow (W1–W10) from the E2Studio IA manual
   and wants the guided setup: initial questions, tool installation with confirmation and a ready project folder.
 metadata:
-  version: "0.2.3"
+  version: "0.3.0"
 ---
 
 # Novo projeto a partir de um workflow
 
-Responda em português, em frases curtas. O argumento pode ser um ID de workflow (W1–W9) ou o objetivo em palavras.
+Responda em português, em frases curtas. O argumento pode ser um ID de workflow (W1–W10) ou o objetivo em palavras.
 
 1. Leia `manual/data/catalog.json` (na raiz do plugin, duas pastas acima desta skill) (`grupos`, `workflows`, `ferramentas`).
-2. **Objetivo.** Se o argumento for um ID (W1–W9), use esse workflow. Se for um objetivo em palavras, proponha o workflow que mais combina e confirme. Se vier vazio, pergunte o objetivo mostrando os grupos e, depois, os workflows do grupo, com o resultado e o custo de cada um; marque o recomendado. Use a ferramenta de perguntas com opções (AskUserQuestion) quando existir.
+2. **Objetivo.** Se o argumento for um ID (W1–W10), use esse workflow. Se for um objetivo em palavras, proponha o workflow que mais combina e confirme. Se vier vazio, pergunte o objetivo mostrando os grupos e, depois, os workflows do grupo, com o resultado, o custo e o "quando usar" (`quando`) de cada um; marque o recomendado. Use a ferramenta de perguntas com opções (AskUserQuestion) quando existir.
 3. **Perguntas iniciais.** Faça as `perguntas` do workflow, nesta ordem: primeiro `pago`; depois as outras. Ofereça o `padrao` como opção sugerida. Se a resposta para `pago` for "nao", não mostre opções com `"pago": true`. Agrupe até 4 perguntas por vez.
 4. Salve as respostas num arquivo temporário `.manual-respostas.json` na pasta de trabalho (nunca dentro do plugin) (chave = `id` da pergunta, valor = `valor` da opção ou o texto) e pergunte onde criar o projeto (padrão: uma pasta nova dentro da pasta de trabalho do usuário).
 5. Rode:

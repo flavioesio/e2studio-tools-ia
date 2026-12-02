@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **91 ferramentas · 9 workflows · 21 URLs analisadas** · atualizado em 2026-11-30.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **92 ferramentas · 10 workflows · 22 URLs analisadas** · atualizado em 2026-12-01.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -23,7 +23,7 @@ O catálogo é organizado pelo que cada coisa é (skill, plugin, modelo…) e os
 Marketing vive de mensagem, pesquisa e número. Aqui ficam as ferramentas que posicionam a oferta, escrevem no formato certo, pesquisam o público e medem o resultado, sem as de produção pesada de vídeo.
 
 **Rotina:** Posicionamento, campanhas, SEO, funil, conversão e relatório.  
-**Workflows:** W8, W5, W7  
+**Workflows:** W8, W5, W7, W10  
 **Primeiro passo:** Rode a product-marketing do marketing-skills-ch para criar o arquivo do negócio. Todo o resto usa esse arquivo.
 
 | Kit | Ferramenta | Papel |
@@ -119,7 +119,7 @@ Moda depende de consistência: o mesmo modelo, a mesma peça e o mesmo visual em
 Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vários clientes ao mesmo tempo. Aqui fica a esteira completa: roteiro, storyboard, geração, edição, voz, legenda e gestão das entregas.
 
 **Rotina:** Produção de vídeo para clientes: comerciais, aulas, Reels, trailers e animação.  
-**Workflows:** W1, W3, W4, W2  
+**Workflows:** W1, W3, W4, W2, W10  
 **Primeiro passo:** Monte a esteira com /novo-projeto W4 e padronize as entregas no openproject.
 
 | Kit | Ferramenta | Papel |
@@ -144,13 +144,14 @@ Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vári
 | Para ir além | FreeLLMAPI | Modelos grátis para roteiros, legendas e descrições em volume |
 | Para ir além | Arcads (conector + skills) | Anúncios para clientes que já têm conta Arcads (pago) |
 | Para ir além | edge-tts | Voz grátis para rascunhos e testes |
+| Para ir além | Seedance 2.5 (ByteDance) | Gerador de vídeo pago para os prompts das skills de direção |
 
 ### Criador de Conteúdo
 
 O criador publica com frequência e muitas vezes sozinho. Precisa de ideia, roteiro, vídeo rápido (com ou sem aparecer), legenda e saber o que funcionou. Aqui o foco é volume com qualidade e pouco custo.
 
 **Rotina:** Ideias, roteiros, Reels, Shorts, vídeos longos e análise do que funcionou.  
-**Workflows:** W2, W1, W3, W7  
+**Workflows:** W2, W1, W3, W7, W10  
 **Primeiro passo:** Crie o arquivo de voz no social-media-skills e rode /novo-projeto W2.
 
 | Kit | Ferramenta | Papel |
@@ -224,7 +225,8 @@ O influencer é a própria marca e vive de constância, relacionamento e parceri
 ### Vídeos para redes sociais
 
 **W2 — Reels e Shorts animados, sem aparecer** ★ recomendado · Grátis · setup 1 tarde  
-Vídeo curto pronto (9:16 e/ou 16:9) com texto animado, visual da marca, legenda e narração opcional.
+Vídeo curto pronto (9:16 e/ou 16:9) com texto animado, visual da marca, legenda e narração opcional.  
+_Use quando quiser volume rápido e grátis, só com texto, animação e a marca, sem gravar nada._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -240,7 +242,8 @@ Vídeo curto pronto (9:16 e/ou 16:9) com texto animado, visual da marca, legenda
 Começar: `python scripts/novo_projeto.py --workflow W2`
 
 **W1 — Reels editados a partir de gravação** · Grátis · setup 1 tarde  
-Vídeo editado em 9:16 com o seu estilo salvo como skill para os próximos.
+Vídeo editado em 9:16 com o seu estilo salvo como skill para os próximos.  
+_Use quando você já gravou a tela, a voz ou o rosto e só precisa da edição._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -254,22 +257,46 @@ Vídeo editado em 9:16 com o seu estilo salvo como skill para os próximos.
 Começar: `python scripts/novo_projeto.py --workflow W1`
 
 **W4 — Cena cinematográfica e trailer com IA** · Grátis local com GPU, ou gerador pago · setup Imediato (app) / 1 dia (local)  
-Clipes de até 15 s gerados por IA e montados num vídeo curto.
+Clipes de até 15 s gerados por IA e montados num vídeo curto.  
+_Use para uma cena ou trailer curto de impacto, sem passar pelo processo completo._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
 | Storyboard | storyboard-cinematografico | — |
 | Prompts de cena | diretor-de-cinema | diretor-de-animacao, da-historia-aos-clipes |
 | Personagem fixo | Character Sheet Studio | Personagens com cara de filme, GTA Scene Director, Wan Scene Director |
-| Geração de vídeo | LTX 2.5 (Lightricks) | Open-Higgsfield-AI, Arcads (conector + skills) |
+| Geração de vídeo | LTX 2.5 (Lightricks) | Seedance 2.5 (ByteDance), Open-Higgsfield-AI, Arcads (conector + skills) |
 | Montagem | FFmpeg | Remotion |
 
 Começar: `python scripts/novo_projeto.py --workflow W4`
 
+### Produção para clientes
+
+**W10 — Produção de vídeo com IA de ponta a ponta** ★ recomendado · Misto: grátis até a voz; ElevenLabs e Seedance pagos (pede aprovação), com opções grátis · setup Imediato (app) / 1 dia com geração local  
+Vídeo pronto para publicar e uma pasta com análise, proposta, roteiro, storyboard, personagens, decupagem, falas e clipes.  
+_Use quando for um vídeo de IA com personagens e falas, para um cliente ou para uma campanha que precisa atrair clientes._
+
+| Etapa | Recomendado | Alternativas |
+| --- | --- | --- |
+| Segurança | SkillSpector (NVIDIA) | — |
+| Análise de concorrência e inovação | Agent Reach | Marketing Skills (Corey Haines), Sales (Anthropic), Claude YouTube |
+| Proposta do vídeo | Comando /e2-proposta do próprio plugin: objetivo, escopo, entregas, custo e prazo. Sai em proposta/proposta.md para aprovar ou enviar ao cliente. | — |
+| Roteiro e storyboard | storyboard-cinematografico | Social Media Skills (Charlie Hills) |
+| Personagens e cenários | Character Sheet Studio | Personagens com cara de filme, Photoshooting |
+| Decupagem em clipes | da-historia-aos-clipes | diretor-de-cinema, diretor-de-animacao |
+| Falas e voz | ElevenLabs (conector) | edge-tts, VoiceStudio |
+| Geração do vídeo | Seedance 2.5 (ByteDance) | LTX 2.5 (Lightricks), Open-Higgsfield-AI, ElevenLabs (conector) |
+| Montagem | Remotion | FFmpeg, human-edit |
+| Legendas | Whisper (OpenAI) | — |
+| Publicar e medir | Metricool (conector) | gravity-blueprint |
+
+Começar: `python scripts/novo_projeto.py --workflow W10`
+
 ### Vídeo longo e aulas
 
 **W3 — Vídeo longo ou aula com avatar e voz** ★ recomendado · Grátis local (com GPU) ou grátis no navegador · setup 1 a 2 dias  
-Vídeo de vários minutos com narração na sua voz, avatar nas partes-chave e cenas de apoio.
+Vídeo de vários minutos com narração na sua voz, avatar nas partes-chave e cenas de apoio.  
+_Use para aula ou vídeo longo do YouTube sem aparecer na câmera._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -286,7 +313,8 @@ Começar: `python scripts/novo_projeto.py --workflow W3`
 ### Imagens e posts
 
 **W7 — Carrosséis, thumbnails e posts** ★ recomendado · Grátis · setup 1 hora  
-Imagens PNG prontas (carrossel 1080×1350, story 1080×1920, thumbnail 1280×720).
+Imagens PNG prontas (carrossel 1080×1350, story 1080×1920, thumbnail 1280×720).  
+_Use para peças estáticas: carrossel, capa, thumbnail ou post único._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -303,7 +331,8 @@ Começar: `python scripts/novo_projeto.py --workflow W7`
 ### Sites e apps
 
 **W6 — Site, landing page ou app** ★ recomendado · Grátis até o deploy · setup Por projeto  
-Projeto no ar com design próprio, agenda/atendimento open source e vídeo de lançamento.
+Projeto no ar com design próprio, agenda/atendimento open source e vídeo de lançamento.  
+_Use quando o entregável é um site, uma landing page ou um app._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -323,7 +352,8 @@ Começar: `python scripts/novo_projeto.py --workflow W6`
 ### Negócios e vendas
 
 **W8 — Posicionar, precificar e vender** ★ recomendado · Grátis · setup 1 tarde  
-Arquivo do negócio, oferta e preço decididos, página revisada, lista de prospects, funil organizado e respostas de atendimento.
+Arquivo do negócio, oferta e preço decididos, página revisada, lista de prospects, funil organizado e respostas de atendimento.  
+_Use antes de divulgar: para definir oferta, preço e como achar e reter clientes._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -340,7 +370,8 @@ Começar: `python scripts/novo_projeto.py --workflow W8`
 ### Automação e rotina
 
 **W9 — Automatizar rotinas e processos** ★ recomendado · Grátis (Zapier com plano grátis) · setup 1 tarde  
-Memória do trabalho, processos escritos, a primeira automação rodando nos seus apps e a revisão semanal.
+Memória do trabalho, processos escritos, a primeira automação rodando nos seus apps e a revisão semanal.  
+_Use quando uma tarefa se repete toda semana e pode rodar sozinha._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -357,7 +388,8 @@ Começar: `python scripts/novo_projeto.py --workflow W9`
 ### Gestão de redes sociais
 
 **W5 — Instagram no piloto automático, com aprovação** ★ recomendado · Grátis + plano Metricool · setup 1 tarde  
-7 posts por semana planejados com base em tendências e nas suas métricas, agendados no Metricool.
+7 posts por semana planejados com base em tendências e nas suas métricas, agendados no Metricool.  
+_Use para manter o perfil ativo toda semana: planejar, produzir, agendar e medir._
 
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
@@ -473,6 +505,7 @@ O "cérebro" que gera ou entende conteúdo: transcreve, gera vídeo, anima rosto
 | [Whisper (OpenAI)](https://github.com/openai/whisper) | Edição e pós-produção | Grátis local | 113.8k | 2026-08-31 | Novo | Transcreve a fala (inclusive em português) e gera legendas sincronizadas. Roda no seu computador. |
 | [LTX 2.5 (Lightricks)](https://github.com/Lightricks/LTX-Video) | Vídeo e avatar com IA | Grátis local | 11.5k | 2026-11-02 | Avaliar | Gera vídeo em 4K com som no seu computador e mantém personagem, luz e voz entre cortes. Pesos abertos; roda em placa de vídeo e em Mac. |
 | [LongCat Video Avatar](https://github.com/MeiGen-AI/LongCat-Video-Avatar) | Vídeo e avatar com IA | Grátis | 495 | 2025-12-18 | Avaliar | Foto + áudio viram um vídeo seu falando, com boca sincronizada, expressão no rosto e movimento do corpo. Dá para testar no site sem instalar. |
+| [Seedance 2.5 (ByteDance)](https://www.byteplus.com/product/seedance) | Vídeo e avatar com IA | Pago | — | — | Avaliar | Modelo de geração de vídeo da ByteDance: texto ou imagem viram vídeo com som, com várias tomadas encadeadas, até 30 s por geração e referências de imagem, vídeo e áudio para manter personagem e cena. É o destino dos prompts das skills de direção (diretor-de-cinema, diretor-de-animacao, da-historia-aos-clipes). |
 
 ## Motor / biblioteca
 
@@ -522,6 +555,7 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R23 | 2026-12-01 | Flavio (pedido direto) | [Pedido do usuário + site oficial](https://www.byteplus.com/product/seedance) | Pedido do Flavio: workflow de produção de vídeo com IA de ponta a ponta (análise de concorrência, proposta, roteiro com storyboard, personagens, decupagem, falas com ElevenLabs, geração no Seedance ou similar mais barato, montagem e publicação) e cadastrar o Seedance (ByteDance) como modelo de geração de vídeo. |
 | R22 | 2026-11-29 | Flavio (pedido direto) | [GitHub (indicação do usuário)](https://github.com/AgriciDaniel/claude-youtube) | Pedido do Flavio: skill para extrair métricas do canal do YouTube, analisar o conteúdo dos vídeos e sugerir novos vídeos com base nos dados; e edge-tts para vozes grátis. Pesquisa feita pelo Claude: claude-youtube (AgriciDaniel), youtube-research (bradautomates/head-of-content) e edge-tts (rany2). |
 | R21 | 2026-11-29 | Simone Ferretti (@sferro21) | [Instagram (reel)](https://www.instagram.com/reel/DfWFRchsUzV/) | Arcads conectado ao Claude: locação, transição e edição feitas numa só conversa, trocando o estilo por comandos (/ai-depth, /swiss-grid, /scrapbook-collage, /news-broadcast, /cinematic-trailer, /glitch-hud, /neon-outline). Promove o link nos comentários com créditos grátis. |
 | R20 | 2026-11-28 | Indicação do usuário (hypit-ai) | [GitHub](https://github.com/hypit-ai/hypit) | Hypit: skill que clona a estrutura de um vídeo viral (roteiro, legendas, B-roll, efeitos) e gera variações com o agente. |

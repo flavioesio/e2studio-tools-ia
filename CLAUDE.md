@@ -38,7 +38,7 @@ Responda sempre em português.
 ## Quando o usuário disser "novo projeto: <objetivo>"
 Use o comando `/e2-novo-projeto` do plugin ou `python scripts/novo_projeto.py`. Ao mudar workflows, mantenha em cada um: `grupo`, `etapas` (principal + alternativas), `perguntas` (com `escolhe`), `pastas`, `passos` e `prompt`. Toda ferramenta nova precisa do campo `instalacao` com o comando oficial do README.
 
-Leia o catálogo e devolva o portfólio: objetivo, entregável, workflow base (W1–W6) e adaptações, ferramentas por etapa
+Leia o catálogo e devolva o portfólio: objetivo, entregável, workflow base (W1–W10) e adaptações, ferramentas por etapa
 (com estrelas, custo e status), alternativas descartadas, o que instalar/aprovar, custo estimado e o primeiro passo com prompt pronto.
 
 ## Categorias (o que a ferramenta É) — fixas

@@ -90,7 +90,11 @@ def readme(d):
         for w in ws:
             rec = " ★ recomendado" if w.get("recomendado") else ""
             L.append(f"**{w['id']} — {w['nome']}**{rec} · {w['custo']} · setup {w['setup']}  ")
-            L.append(f"{w['resultado']}\n")
+            L.append(f"{w['resultado']}  ")
+            if w.get('quando'):
+                L.append(f"_{w['quando']}_\n")
+            else:
+                L.append('')
             L.append("| Etapa | Recomendado | Alternativas |")
             L.append("| --- | --- | --- |")
             for e in w["etapas"]:

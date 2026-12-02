@@ -6,7 +6,7 @@ description: >
   E2Studio IA manual (new URL, layout change, review fixes). It works from any session: syncs with GitHub,
   rebuilds the site, commits and pushes, publishes the site and delivers a new e2studio-ia .plugin file.
 metadata:
-  version: "0.2.3"
+  version: "0.3.0"
 ---
 
 # Publicar nova versão

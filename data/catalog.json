@@ -5828,7 +5828,8 @@
         "pasta": "fichas-flow-google",
         "arquivos": 1,
         "tamanho": "4 KB",
-        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/fichas-flow-google/SKILL.md)."
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/fichas-flow-google/SKILL.md).",
+        "blob": "/_blob/e0c3e65d6fadbc7acac2d0ebfce0a859"
       },
       "empregos": []
     },

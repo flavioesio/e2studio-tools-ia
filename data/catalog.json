@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-04",
   "versao": 3,
   "categorias": {
     "skill": {
@@ -5778,6 +5778,103 @@
       },
       "skills_destaque": [],
       "empregos": []
+    },
+    {
+      "id": "fichas-flow-google",
+      "nome": "fichas-flow-google",
+      "categoria": "skill",
+      "area": "G",
+      "descricao": "Transforma o roteiro em fichas de cena para o Google Flow (Nano Banana + Gemini Omni/Veo), em lotes de 3 a 5, e só libera a geração depois de quatro portões: fotos adequadas, referências que não brigam entre si, prompt compatível com as referências e o modelo, e continuidade entre as fichas.",
+      "custo": "Grátis",
+      "custo_detalhe": "Skill grátis; a geração no Flow usa créditos (há plano grátis diário)",
+      "onde_roda": "Claude",
+      "status": "Novo",
+      "confianca": "Verificado",
+      "fontes": [
+        "R24"
+      ],
+      "workflows": [
+        "W4",
+        "W10"
+      ],
+      "github": null,
+      "site": null,
+      "criador": {
+        "nome": "E2Studio IA",
+        "url": ""
+      },
+      "instalar": null,
+      "imagens": [],
+      "tags": [
+        "google flow",
+        "nano banana",
+        "gemini omni",
+        "veo",
+        "prompts",
+        "validação"
+      ],
+      "instalacao": {
+        "modo": "app",
+        "requer": [],
+        "cmd": {},
+        "verificar": null,
+        "scan": null,
+        "nota": "Envie o .zip em Configurações → Capacidades → Skills do app Claude."
+      },
+      "skills_destaque": [],
+      "download": {
+        "arquivo": "assets/downloads/fichas-flow-google.zip",
+        "tipo": "skill",
+        "pasta": "fichas-flow-google",
+        "arquivos": 1,
+        "tamanho": "4 KB",
+        "como": "App Claude: Configurações → Capacidades → Skills → Enviar skill (envie o .zip como está). Claude Code: descompacte em ~/.claude/skills/ (fica ~/.claude/skills/fichas-flow-google/SKILL.md)."
+      },
+      "empregos": []
+    },
+    {
+      "id": "google-flow",
+      "nome": "Google Flow (Nano Banana, Gemini Omni, Veo 3.1)",
+      "categoria": "aplicativo",
+      "area": "E",
+      "descricao": "Estúdio de vídeo com IA do Google no navegador. Reúne o Gemini Omni (vídeo a partir de qualquer referência e edição conversando), os modelos Veo 3.1 (primeiro e último frame, extensão de cena) e o Nano Banana para imagem. É o destino das fichas da skill fichas-flow-google.",
+      "custo": "Freemium",
+      "custo_detalhe": "Plano grátis com 50 créditos diários (Gemini Omni Flash, Nano Banana Pro, Veo 3.1); planos pagos do Google AI com mais créditos.",
+      "onde_roda": "Navegador",
+      "status": "Avaliar",
+      "confianca": "Verificado (site oficial)",
+      "fontes": [
+        "R24"
+      ],
+      "workflows": [
+        "W4",
+        "W10"
+      ],
+      "github": null,
+      "site": "https://labs.google/flow",
+      "criador": {
+        "nome": "Google",
+        "url": "https://labs.google"
+      },
+      "instalar": null,
+      "imagens": [],
+      "tags": [
+        "gerador de vídeo",
+        "imagem para vídeo",
+        "texto para vídeo",
+        "freemium",
+        "créditos"
+      ],
+      "instalacao": {
+        "modo": "site",
+        "requer": [],
+        "cmd": {},
+        "verificar": null,
+        "scan": null,
+        "nota": "Sem instalar: use no navegador com a conta Google. Gasta créditos: o Claude pede aprovação antes de cada geração."
+      },
+      "skills_destaque": [],
+      "empregos": []
     }
   ],
   "fontes": [
@@ -6047,6 +6144,18 @@
       "plataforma": "Pedido do usuário + site oficial",
       "engajamento": "",
       "resumo": "Pedido do Flavio: workflow de produção de vídeo com IA de ponta a ponta (análise de concorrência, proposta, roteiro com storyboard, personagens, decupagem, falas com ElevenLabs, geração no Seedance ou similar mais barato, montagem e publicação) e cadastrar o Seedance (ByteDance) como modelo de geração de vídeo.",
+      "imagem": null
+    },
+    {
+      "id": "R24",
+      "data": "2026-12-04",
+      "publicado": "2026-12-04",
+      "autor": "Flavio (pedido direto)",
+      "perfil": "",
+      "url": "https://labs.google/flow",
+      "plataforma": "Pedido do usuário + site oficial do Google Flow",
+      "engajamento": "",
+      "resumo": "Estudo dos modelos de IA do Google (Gemini 4, Nano Banana 2.1, Gemini Omni, Veo 3.1, Lyria, Genie, Gemma) e criação da skill fichas-flow-google: roteiro em fichas de cena para o Google Flow, em lotes, com quatro portões de validação (fotos, conjunto de referências, prompt e continuidade) antes de gastar créditos.",
       "imagem": null
     }
   ],
@@ -6537,9 +6646,10 @@
           "principal": "diretor-de-cinema",
           "alternativas": [
             "diretor-de-animacao",
-            "da-historia-aos-clipes"
+            "da-historia-aos-clipes",
+            "fichas-flow-google"
           ],
-          "nota": "No app Claude."
+          "nota": "No app Claude. Para gerar no Google Flow, use fichas-flow-google (valida fotos, referências e prompts antes de gastar créditos)."
         },
         {
           "id": "personagem",
@@ -6559,9 +6669,10 @@
           "alternativas": [
             "seedance",
             "open-higgsfield",
-            "arcads"
+            "arcads",
+            "google-flow"
           ],
-          "nota": "LTX roda local; Higgsfield aberto cobra a geração."
+          "nota": "LTX roda local; Higgsfield aberto cobra a geração. Google Flow tem plano grátis diário (Omni, Nano Banana, Veo 3.1)."
         },
         {
           "id": "montagem",
@@ -6665,7 +6776,9 @@
         "remotion",
         "seedance",
         "storyboard-cinematografico",
-        "wan-scene-director"
+        "wan-scene-director",
+        "fichas-flow-google",
+        "google-flow"
       ],
       "comando": "python scripts/novo_projeto.py --workflow W4",
       "quando": "Use para uma cena ou trailer curto de impacto, sem passar pelo processo completo."
@@ -7892,9 +8005,10 @@
           "principal": "da-historia-aos-clipes",
           "alternativas": [
             "diretor-de-cinema",
-            "diretor-de-animacao"
+            "diretor-de-animacao",
+            "fichas-flow-google"
           ],
-          "nota": "Divide o roteiro em clipes de até 15 s, com planos, câmera e prompt pronto para o gerador."
+          "nota": "Divide o roteiro em clipes de até 15 s, com planos, câmera e prompt pronto para o gerador. Para gerar no Google Flow, use fichas-flow-google (valida fotos, referências e prompts antes de gastar créditos)."
         },
         {
           "id": "falas",
@@ -7913,9 +8027,10 @@
           "alternativas": [
             "ltx",
             "open-higgsfield",
-            "elevenlabs"
+            "elevenlabs",
+            "google-flow"
           ],
-          "nota": "Antes de gerar, compare o custo por clipe: Seedance (oficial ou revendedor), conector ElevenLabs (também gera vídeo) ou LTX grátis no computador. Nada é gerado sem aprovação."
+          "nota": "Antes de gerar, compare o custo por clipe: Seedance (oficial ou revendedor), conector ElevenLabs (também gera vídeo) ou LTX grátis no computador. Nada é gerado sem aprovação. Google Flow tem plano grátis diário (Omni, Nano Banana, Veo 3.1)."
         },
         {
           "id": "montagem",
@@ -8125,7 +8240,9 @@
         "social-media-skills",
         "storyboard-cinematografico",
         "voicestudio",
-        "whisper"
+        "whisper",
+        "fichas-flow-google",
+        "google-flow"
       ],
       "quando": "Use quando for um vídeo de IA com personagens e falas, para um cliente ou para uma campanha que precisa atrair clientes."
     }
@@ -8589,6 +8706,14 @@
         {
           "id": "seedance",
           "papel": "Gerador de vídeo pago para os prompts das skills de direção"
+        },
+        {
+          "id": "fichas-flow-google",
+          "papel": "Fichas validadas para gerar no Google Flow"
+        },
+        {
+          "id": "google-flow",
+          "papel": "Imagem e vídeo do Google com plano grátis diário"
         }
       ],
       "workflows": [
@@ -8672,6 +8797,10 @@
         {
           "id": "edge-tts",
           "papel": "Voz grátis para rascunhos"
+        },
+        {
+          "id": "google-flow",
+          "papel": "Vídeo com IA sem pagar, no plano grátis"
         }
       ],
       "workflows": [

@@ -6,7 +6,7 @@ description: >
   "novo recurso", "olha essa ferramenta", or shares files/skills to include. It incorporates the resource into the
   E2Studio IA catalog, restructures workflows, professions and site, and publishes a new version.
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Adicionar recurso ao manual

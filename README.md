@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **92 ferramentas · 10 workflows · 22 URLs analisadas** · atualizado em 2026-12-01.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **94 ferramentas · 10 workflows · 23 URLs analisadas** · atualizado em 2026-12-04.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -145,6 +145,8 @@ Um estúdio de produção entrega vídeo do roteiro ao arquivo final, para vári
 | Para ir além | Arcads (conector + skills) | Anúncios para clientes que já têm conta Arcads (pago) |
 | Para ir além | edge-tts | Voz grátis para rascunhos e testes |
 | Para ir além | Seedance 2.5 (ByteDance) | Gerador de vídeo pago para os prompts das skills de direção |
+| Para ir além | fichas-flow-google | Fichas validadas para gerar no Google Flow |
+| Para ir além | Google Flow (Nano Banana, Gemini Omni, Veo 3.1) | Imagem e vídeo do Google com plano grátis diário |
 
 ### Criador de Conteúdo
 
@@ -172,6 +174,7 @@ O criador publica com frequência e muitas vezes sozinho. Precisa de ideia, rote
 | Para ir além | Metricool (conector) | Agenda e métricas |
 | Para ir além | YouTube Research (Head of Content) | Vídeos fora da curva do nicho |
 | Para ir além | edge-tts | Voz grátis para rascunhos |
+| Para ir além | Google Flow (Nano Banana, Gemini Omni, Veo 3.1) | Vídeo com IA sem pagar, no plano grátis |
 
 ### Marca
 
@@ -263,9 +266,9 @@ _Use para uma cena ou trailer curto de impacto, sem passar pelo processo complet
 | Etapa | Recomendado | Alternativas |
 | --- | --- | --- |
 | Storyboard | storyboard-cinematografico | — |
-| Prompts de cena | diretor-de-cinema | diretor-de-animacao, da-historia-aos-clipes |
+| Prompts de cena | diretor-de-cinema | diretor-de-animacao, da-historia-aos-clipes, fichas-flow-google |
 | Personagem fixo | Character Sheet Studio | Personagens com cara de filme, GTA Scene Director, Wan Scene Director |
-| Geração de vídeo | LTX 2.5 (Lightricks) | Seedance 2.5 (ByteDance), Open-Higgsfield-AI, Arcads (conector + skills) |
+| Geração de vídeo | LTX 2.5 (Lightricks) | Seedance 2.5 (ByteDance), Open-Higgsfield-AI, Arcads (conector + skills), Google Flow (Nano Banana, Gemini Omni, Veo 3.1) |
 | Montagem | FFmpeg | Remotion |
 
 Começar: `python scripts/novo_projeto.py --workflow W4`
@@ -283,9 +286,9 @@ _Use quando for um vídeo de IA com personagens e falas, para um cliente ou para
 | Proposta do vídeo | Comando /e2-proposta do próprio plugin: objetivo, escopo, entregas, custo e prazo. Sai em proposta/proposta.md para aprovar ou enviar ao cliente. | — |
 | Roteiro e storyboard | storyboard-cinematografico | Social Media Skills (Charlie Hills) |
 | Personagens e cenários | Character Sheet Studio | Personagens com cara de filme, Photoshooting |
-| Decupagem em clipes | da-historia-aos-clipes | diretor-de-cinema, diretor-de-animacao |
+| Decupagem em clipes | da-historia-aos-clipes | diretor-de-cinema, diretor-de-animacao, fichas-flow-google |
 | Falas e voz | ElevenLabs (conector) | edge-tts, VoiceStudio |
-| Geração do vídeo | Seedance 2.5 (ByteDance) | LTX 2.5 (Lightricks), Open-Higgsfield-AI, ElevenLabs (conector) |
+| Geração do vídeo | Seedance 2.5 (ByteDance) | LTX 2.5 (Lightricks), Open-Higgsfield-AI, ElevenLabs (conector), Google Flow (Nano Banana, Gemini Omni, Veo 3.1) |
 | Montagem | Remotion | FFmpeg, human-edit |
 | Legendas | Whisper (OpenAI) | — |
 | Publicar e medir | Metricool (conector) | gravity-blueprint |
@@ -453,6 +456,7 @@ Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a
 | GTA Scene Director ([⬇ baixar](docs/assets/downloads/gta-scene-director.zip)) | Imagens e personagens com IA | Grátis | — | — | Instalado | Leva fotos reais a cenas estilo GTA V: personagem ou objeto em 3D de referência e prompt de vídeo com identidade, câmera e áudio consistentes. |
 | Wan Scene Director ([⬇ baixar](docs/assets/downloads/wan-scene-director.zip)) | Imagens e personagens com IA | Grátis | — | — | Instalado | Recria um vídeo com novos personagens no Wan 3.0: organiza fotos de rosto e figurinos, prepara referências e entrega prompts para uso manual. |
 | Trapper Aesthetic (ideias visuais) ([⬇ baixar](docs/assets/downloads/trapper-aesthetic.zip)) | Imagens e personagens com IA | Grátis | — | — | Instalado | Gera conceitos visuais detalhados na estética "trapper" (granulado, flash, luxo de rua, imagens surreais) para imagens e vídeos. |
+| fichas-flow-google ([⬇ baixar](docs/assets/downloads/fichas-flow-google.zip)) | Prompts de vídeo e cinema | Grátis | — | — | Novo | Transforma o roteiro em fichas de cena para o Google Flow (Nano Banana + Gemini Omni/Veo), em lotes de 3 a 5, e só libera a geração depois de quatro portões: fotos adequadas, referências que não brigam entre si, prompt compatível com as referências e o modelo, e continuidade entre as fichas. |
 
 ## Plugin
 
@@ -540,6 +544,7 @@ Programa que você instala e roda, com ou sem o Claude.
 | [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) | Produtividade do Claude Code | Grátis | 10.5k | 2026-11-29 | Avaliar | Escritório virtual em pixel art: cada terminal do Claude Code vira um personagem que anda, senta à mesa e mostra o que está fazendo (digitando, lendo, esperando você). Sub-agentes e times aparecem como personagens separados. Roda no VS Code ou no navegador. Alternativa pública ao "Escritório dos Agentes" do R1. |
 | [Open-Higgsfield-AI](https://github.com/ClabstreamTeam/Open-Higgsfield-AI) | Vídeo e avatar com IA | Freemium | 494 | 2026-04-19 | Avaliar | Alternativa open source ao Higgsfield (US$ 19/mês): estúdio de imagem e cinema com mais de 20 modelos. O estúdio é grátis; a geração pela API é paga. |
 | [OpenSEO](https://openseo.so) | Alternativas open source a SaaS | Grátis | — | — | Avaliar | Alternativa open source a Semrush e Ahrefs (US$ 139/mês) para SEO. O vídeo mostra openseo.so; o repositório oficial ainda não foi confirmado. |
+| [Google Flow (Nano Banana, Gemini Omni, Veo 3.1)](https://labs.google/flow) | Vídeo e avatar com IA | Freemium | — | — | Avaliar | Estúdio de vídeo com IA do Google no navegador. Reúne o Gemini Omni (vídeo a partir de qualquer referência e edição conversando), os modelos Veo 3.1 (primeiro e último frame, extensão de cena) e o Nano Banana para imagem. É o destino das fichas da skill fichas-flow-google. |
 
 ## Infraestrutura
 
@@ -555,6 +560,7 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R24 | 2026-12-04 | Flavio (pedido direto) | [Pedido do usuário + site oficial do Google Flow](https://labs.google/flow) | Estudo dos modelos de IA do Google (Gemini 4, Nano Banana 2.1, Gemini Omni, Veo 3.1, Lyria, Genie, Gemma) e criação da skill fichas-flow-google: roteiro em fichas de cena para o Google Flow, em lotes, com quatro portões de validação (fotos, conjunto de referências, prompt e continuidade) antes de gastar créditos. |
 | R23 | 2026-12-01 | Flavio (pedido direto) | [Pedido do usuário + site oficial](https://www.byteplus.com/product/seedance) | Pedido do Flavio: workflow de produção de vídeo com IA de ponta a ponta (análise de concorrência, proposta, roteiro com storyboard, personagens, decupagem, falas com ElevenLabs, geração no Seedance ou similar mais barato, montagem e publicação) e cadastrar o Seedance (ByteDance) como modelo de geração de vídeo. |
 | R22 | 2026-11-29 | Flavio (pedido direto) | [GitHub (indicação do usuário)](https://github.com/AgriciDaniel/claude-youtube) | Pedido do Flavio: skill para extrair métricas do canal do YouTube, analisar o conteúdo dos vídeos e sugerir novos vídeos com base nos dados; e edge-tts para vozes grátis. Pesquisa feita pelo Claude: claude-youtube (AgriciDaniel), youtube-research (bradautomates/head-of-content) e edge-tts (rany2). |
 | R21 | 2026-11-29 | Simone Ferretti (@sferro21) | [Instagram (reel)](https://www.instagram.com/reel/DfWFRchsUzV/) | Arcads conectado ao Claude: locação, transição e edição feitas numa só conversa, trocando o estilo por comandos (/ai-depth, /swiss-grid, /scrapbook-collage, /news-broadcast, /cinematic-trailer, /glitch-hud, /neon-outline). Promove o link nos comentários com créditos grátis. |

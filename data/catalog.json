@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-07",
   "versao": 3,
   "categorias": {
     "skill": {
@@ -164,16 +164,17 @@
       "github": {
         "repo": "remotion-dev/remotion",
         "url": "https://github.com/remotion-dev/remotion",
-        "stars": 76813,
-        "forks": 6615,
+        "stars": 78227,
+        "forks": 6803,
         "license": "Licença própria",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2020-06-23",
         "owner": "remotion-dev",
         "owner_url": "https://github.com/remotion-dev",
         "owner_type": "Organization",
         "homepage": "https://remotion.dev",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://remotion.dev",
       "criador": {
@@ -230,16 +231,17 @@
       "github": {
         "repo": "heygen-com/hyperframes",
         "url": "https://github.com/heygen-com/hyperframes",
-        "stars": 93342,
-        "forks": 8732,
+        "stars": 97081,
+        "forks": 9251,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-03-10",
         "owner": "heygen-com",
         "owner_url": "https://github.com/heygen-com",
         "owner_type": "Organization",
         "homepage": "https://hyperframes.studio",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://hyperframes.studio",
       "criador": {
@@ -290,8 +292,8 @@
       "github": {
         "repo": "greensock/GSAP",
         "url": "https://github.com/greensock/GSAP",
-        "stars": 31563,
-        "forks": 2503,
+        "stars": 31988,
+        "forks": 2545,
         "license": "Licença própria (grátis)",
         "updated": "2026-11-04",
         "created": "2012-09-21",
@@ -299,7 +301,8 @@
         "owner_url": "https://github.com/greensock",
         "owner_type": "Organization",
         "homepage": "https://gsap.com",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://gsap.com",
       "criador": {
@@ -333,8 +336,8 @@
       "github": {
         "repo": "airbnb/lottie-web",
         "url": "https://github.com/airbnb/lottie-web",
-        "stars": 32731,
-        "forks": 3005,
+        "stars": 32844,
+        "forks": 3014,
         "license": "MIT",
         "updated": "2025-09-01",
         "created": "2015-02-20",
@@ -342,7 +345,8 @@
         "owner_url": "https://github.com/airbnb",
         "owner_type": "Organization",
         "homepage": "http://airbnb.io/lottie/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "http://airbnb.io/lottie/",
       "criador": {
@@ -379,16 +383,17 @@
       "github": {
         "repo": "motiondivision/motion",
         "url": "https://github.com/motiondivision/motion",
-        "stars": 35880,
-        "forks": 1641,
+        "stars": 36182,
+        "forks": 1687,
         "license": "MIT",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2018-11-16",
         "owner": "motiondivision",
         "owner_url": "https://github.com/motiondivision",
         "owner_type": "Organization",
         "homepage": "https://motion.dev",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://motion.dev",
       "criador": {
@@ -428,8 +433,8 @@
       "github": {
         "repo": "bangtutorial/bang-motion",
         "url": "https://github.com/bangtutorial/bang-motion",
-        "stars": 3336,
-        "forks": 406,
+        "stars": 3579,
+        "forks": 439,
         "license": "MIT",
         "updated": "2026-09-15",
         "created": "2026-09-05",
@@ -437,7 +442,8 @@
         "owner_url": "https://github.com/bangtutorial",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -488,8 +494,8 @@
       "github": {
         "repo": "Alisa0808/vox-director",
         "url": "https://github.com/Alisa0808/vox-director",
-        "stars": 3313,
-        "forks": 434,
+        "stars": 3471,
+        "forks": 446,
         "license": "MIT",
         "updated": "2026-10-05",
         "created": "2026-07-10",
@@ -497,7 +503,8 @@
         "owner_url": "https://github.com/Alisa0808",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -549,16 +556,17 @@
       "github": {
         "repo": "alchaincyf/huashu-art-motion",
         "url": "https://github.com/alchaincyf/huashu-art-motion",
-        "stars": 8008,
-        "forks": 777,
+        "stars": 8409,
+        "forks": 821,
         "license": "MIT",
-        "updated": "2026-11-28",
+        "updated": "2026-12-05",
         "created": "2026-10-06",
         "owner": "alchaincyf",
         "owner_url": "https://github.com/alchaincyf",
         "owner_type": "User",
-        "homepage": null,
-        "checked": "2026-11-30"
+        "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -609,8 +617,8 @@
       "github": {
         "repo": "cloveric/claude-drawing-skill",
         "url": "https://github.com/cloveric/claude-drawing-skill",
-        "stars": 488,
-        "forks": 54,
+        "stars": 594,
+        "forks": 73,
         "license": "MIT",
         "updated": "2026-11-08",
         "created": "2026-09-26",
@@ -618,7 +626,8 @@
         "owner_url": "https://github.com/cloveric",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -671,8 +680,8 @@
       "github": {
         "repo": "howseen-ai/claude-motion-design",
         "url": "https://github.com/howseen-ai/claude-motion-design",
-        "stars": 913,
-        "forks": 115,
+        "stars": 937,
+        "forks": 119,
         "license": "MIT",
         "updated": "2026-10-04",
         "created": "2026-09-27",
@@ -680,7 +689,8 @@
         "owner_url": "https://github.com/howseen-ai",
         "owner_type": "Organization",
         "homepage": "https://howseen.ai",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://howseen.ai",
       "criador": {
@@ -716,8 +726,8 @@
       "github": {
         "repo": "charlie947/motion-graphics-skills",
         "url": "https://github.com/charlie947/motion-graphics-skills",
-        "stars": 867,
-        "forks": 112,
+        "stars": 937,
+        "forks": 117,
         "license": "MIT",
         "updated": "2026-10-11",
         "created": "2026-09-26",
@@ -725,7 +735,8 @@
         "owner_url": "https://github.com/charlie947",
         "owner_type": "User",
         "homepage": "https://charliehills.substack.com",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://charliehills.substack.com",
       "criador": {
@@ -777,8 +788,8 @@
       "github": {
         "repo": "haidrrrry/claude-remotion-skill",
         "url": "https://github.com/haidrrrry/claude-remotion-skill",
-        "stars": 1470,
-        "forks": 198,
+        "stars": 1630,
+        "forks": 223,
         "license": "MIT",
         "updated": "2026-08-12",
         "created": "2026-06-13",
@@ -786,7 +797,8 @@
         "owner_url": "https://github.com/haidrrrry",
         "owner_type": "User",
         "homepage": "https://instagram.com/haidercodes",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -843,7 +855,8 @@
         "owner_url": "https://github.com/t3knobox",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -877,7 +890,7 @@
       "github": {
         "repo": "Sunwood-ai-labs/hyperframes-motion-reel-skill",
         "url": "https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill",
-        "stars": 217,
+        "stars": 224,
         "forks": 29,
         "license": "MIT",
         "updated": "2026-09-29",
@@ -886,7 +899,8 @@
         "owner_url": "https://github.com/Sunwood-ai-labs",
         "owner_type": "User",
         "homepage": "https://sunwood-ai-labs.github.io/hyperframes-motion-reel-skill/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://sunwood-ai-labs.github.io/hyperframes-motion-reel-skill/",
       "criador": {
@@ -920,8 +934,8 @@
       "github": {
         "repo": "AbubakrChan/product-launch-motion",
         "url": "https://github.com/AbubakrChan/product-launch-motion",
-        "stars": 561,
-        "forks": 72,
+        "stars": 590,
+        "forks": 77,
         "license": "MIT",
         "updated": "2026-10-21",
         "created": "2026-07-27",
@@ -929,7 +943,8 @@
         "owner_url": "https://github.com/AbubakrChan",
         "owner_type": "User",
         "homepage": "https://launchvideos.app",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://launchvideos.app",
       "criador": {
@@ -979,7 +994,7 @@
       "github": {
         "repo": "iart-ai/motion-design-skills",
         "url": "https://github.com/iart-ai/motion-design-skills",
-        "stars": 288,
+        "stars": 309,
         "forks": 51,
         "license": "MIT",
         "updated": "2026-11-11",
@@ -988,7 +1003,8 @@
         "owner_url": "https://github.com/iart-ai",
         "owner_type": "Organization",
         "homepage": "https://www.iart.ai/skills#motion-design-skills",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://www.iart.ai/skills#motion-design-skills",
       "criador": {
@@ -1028,8 +1044,8 @@
       "github": {
         "repo": "nateherkai/herk-edit-kit",
         "url": "https://github.com/nateherkai/herk-edit-kit",
-        "stars": 3288,
-        "forks": 754,
+        "stars": 3433,
+        "forks": 769,
         "license": "Licença própria",
         "updated": "2026-10-14",
         "created": "2026-04-18",
@@ -1037,7 +1053,8 @@
         "owner_url": "https://github.com/nateherkai",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1088,16 +1105,17 @@
       "github": {
         "repo": "remotion-dev/skills",
         "url": "https://github.com/remotion-dev/skills",
-        "stars": 8469,
-        "forks": 937,
+        "stars": 8952,
+        "forks": 1025,
         "license": "Não declarada",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-19",
         "owner": "remotion-dev",
         "owner_url": "https://github.com/remotion-dev",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1144,8 +1162,8 @@
       "github": {
         "repo": "Barty-Bart/motion-graphics",
         "url": "https://github.com/Barty-Bart/motion-graphics",
-        "stars": 1615,
-        "forks": 207,
+        "stars": 1729,
+        "forks": 218,
         "license": "Licença própria",
         "updated": "2026-10-13",
         "created": "2026-09-25",
@@ -1153,7 +1171,8 @@
         "owner_url": "https://github.com/Barty-Bart",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1192,7 +1211,7 @@
       "github": {
         "repo": "199-biotechnologies/motion-dev-animations-skill",
         "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
-        "stars": 247,
+        "stars": 249,
         "forks": 37,
         "license": "MIT",
         "updated": "2026-03-30",
@@ -1201,7 +1220,8 @@
         "owner_url": "https://github.com/199-biotechnologies",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1233,16 +1253,17 @@
       "github": {
         "repo": "frankxai/awesome-motion-design-agent-skills",
         "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
-        "stars": 315,
-        "forks": 58,
+        "stars": 341,
+        "forks": 61,
         "license": "CC0-1.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-06-18",
         "owner": "frankxai",
         "owner_url": "https://github.com/frankxai",
         "owner_type": "User",
         "homepage": "https://github.com/frankxai/awesome-motion-design-agent-skills",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1419,16 +1440,17 @@
       "github": {
         "repo": "FFmpeg/FFmpeg",
         "url": "https://github.com/FFmpeg/FFmpeg",
-        "stars": 68545,
-        "forks": 14806,
+        "stars": 69077,
+        "forks": 14907,
         "license": "LGPL/GPL",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2011-04-14",
         "owner": "FFmpeg",
         "owner_url": "https://github.com/FFmpeg",
         "owner_type": "Organization",
         "homepage": "https://ffmpeg.org/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://ffmpeg.org/",
       "criador": {
@@ -1487,8 +1509,8 @@
       "github": {
         "repo": "openai/whisper",
         "url": "https://github.com/openai/whisper",
-        "stars": 113849,
-        "forks": 13782,
+        "stars": 114388,
+        "forks": 13850,
         "license": "MIT",
         "updated": "2026-08-31",
         "created": "2022-09-16",
@@ -1496,7 +1518,8 @@
         "owner_url": "https://github.com/openai",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1550,16 +1573,17 @@
       "github": {
         "repo": "yt-dlp/yt-dlp",
         "url": "https://github.com/yt-dlp/yt-dlp",
-        "stars": 211891,
-        "forks": 18796,
+        "stars": 213682,
+        "forks": 19005,
         "license": "Unlicense",
-        "updated": "2026-11-24",
+        "updated": "2026-12-06",
         "created": "2020-10-26",
         "owner": "yt-dlp",
         "owner_url": "https://github.com/yt-dlp",
         "owner_type": "Organization",
         "homepage": "https://discord.gg/H5MNcFW63r",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1608,16 +1632,17 @@
       "github": {
         "repo": "CapSoftware/Cap",
         "url": "https://github.com/CapSoftware/Cap",
-        "stars": 25819,
-        "forks": 2473,
+        "stars": 26059,
+        "forks": 2508,
         "license": "Licença própria",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2023-11-17",
         "owner": "CapSoftware",
         "owner_url": "https://github.com/CapSoftware",
         "owner_type": "Organization",
         "homepage": "https://cap.so",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://cap.so",
       "criador": {
@@ -1657,16 +1682,17 @@
       "github": {
         "repo": "OpenMontageInc/OpenMontage",
         "url": "https://github.com/OpenMontageInc/OpenMontage",
-        "stars": 84580,
-        "forks": 11537,
+        "stars": 86151,
+        "forks": 11797,
         "license": "AGPL-3.0",
-        "updated": "2026-11-16",
+        "updated": "2026-12-01",
         "created": "2026-03-29",
         "owner": "OpenMontageInc",
         "owner_url": "https://github.com/OpenMontageInc",
         "owner_type": "Organization",
         "homepage": "https://www.openmontage.video/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://www.openmontage.video/",
       "criador": {
@@ -1724,8 +1750,8 @@
       "github": {
         "repo": "Lightricks/LTX-Video",
         "url": "https://github.com/Lightricks/LTX-Video",
-        "stars": 11548,
-        "forks": 1267,
+        "stars": 11627,
+        "forks": 1283,
         "license": "Apache-2.0",
         "updated": "2026-11-02",
         "created": "2024-11-20",
@@ -1733,7 +1759,8 @@
         "owner_url": "https://github.com/Lightricks",
         "owner_type": "Organization",
         "homepage": "https://ltx.io/model",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://ltx.io/model",
       "criador": {
@@ -1785,16 +1812,17 @@
       "github": {
         "repo": "MeiGen-AI/LongCat-Video-Avatar",
         "url": "https://github.com/MeiGen-AI/LongCat-Video-Avatar",
-        "stars": 495,
-        "forks": 57,
+        "stars": 499,
+        "forks": 58,
         "license": "—",
         "updated": "2025-12-18",
-        "created": null,
+        "created": "2025-12-12",
         "owner": "MeiGen-AI",
         "owner_url": "https://github.com/MeiGen-AI",
         "owner_type": "Organization",
         "homepage": "https://meigen-ai.github.io/LongCat-Video-Avatar/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -1842,8 +1870,8 @@
       "github": {
         "repo": "ClabstreamTeam/Open-Higgsfield-AI",
         "url": "https://github.com/ClabstreamTeam/Open-Higgsfield-AI",
-        "stars": 494,
-        "forks": 125,
+        "stars": 519,
+        "forks": 131,
         "license": "Não declarada",
         "updated": "2026-04-19",
         "created": "2026-04-10",
@@ -1851,7 +1879,8 @@
         "owner_url": "https://github.com/ClabstreamTeam",
         "owner_type": "User",
         "homepage": "https://muapi.ai/open-higgsfield-ai",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://muapi.ai/open-higgsfield-ai",
       "criador": {
@@ -2003,16 +2032,17 @@
       "github": {
         "repo": "OpenWhispr/openwhispr",
         "url": "https://github.com/OpenWhispr/openwhispr",
-        "stars": 12462,
-        "forks": 1665,
+        "stars": 12748,
+        "forks": 1712,
         "license": "MIT",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2025-06-19",
         "owner": "OpenWhispr",
         "owner_url": "https://github.com/OpenWhispr",
         "owner_type": "Organization",
         "homepage": "https://openwhispr.com",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://openwhispr.com",
       "criador": {
@@ -2234,8 +2264,8 @@
       "github": {
         "repo": "Jakeschincariol/instagram-agent-skill",
         "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-        "stars": 10675,
-        "forks": 1733,
+        "stars": 12557,
+        "forks": 1960,
         "license": "MIT",
         "updated": "2026-09-13",
         "created": "2026-09-13",
@@ -2243,7 +2273,8 @@
         "owner_url": "https://github.com/Jakeschincariol",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -2388,16 +2419,17 @@
       "github": {
         "repo": "pbakaus/impeccable",
         "url": "https://github.com/pbakaus/impeccable",
-        "stars": 119556,
-        "forks": 7169,
+        "stars": 123543,
+        "forks": 7543,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2025-11-16",
         "owner": "pbakaus",
         "owner_url": "https://github.com/pbakaus",
         "owner_type": "User",
         "homepage": "https://impeccable.style",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://impeccable.style",
       "criador": {
@@ -2452,16 +2484,17 @@
       "github": {
         "repo": "Leonxlnx/taste-skill",
         "url": "https://github.com/Leonxlnx/taste-skill",
-        "stars": 123592,
-        "forks": 8351,
+        "stars": 126785,
+        "forks": 8610,
         "license": "MIT",
-        "updated": "2026-11-26",
+        "updated": "2026-12-04",
         "created": "2026-02-19",
         "owner": "Leonxlnx",
         "owner_url": "https://github.com/Leonxlnx",
         "owner_type": "User",
         "homepage": "https://tasteskill.dev",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://tasteskill.dev",
       "criador": {
@@ -2570,16 +2603,17 @@
       "github": {
         "repo": "cheaper-inference/OmniRoute",
         "url": "https://github.com/cheaper-inference/OmniRoute",
-        "stars": 91474,
-        "forks": 14315,
+        "stars": 92808,
+        "forks": 14653,
         "license": "MIT",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-02-13",
         "owner": "cheaper-inference",
         "owner_url": "https://github.com/cheaper-inference",
         "owner_type": "Organization",
         "homepage": "https://omniroute.online",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://omniroute.online",
       "criador": {
@@ -2631,16 +2665,17 @@
       "github": {
         "repo": "thedotmack/claude-mem",
         "url": "https://github.com/thedotmack/claude-mem",
-        "stars": 120894,
-        "forks": 10526,
+        "stars": 122143,
+        "forks": 10659,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2025-08-31",
         "owner": "thedotmack",
         "owner_url": "https://github.com/thedotmack",
         "owner_type": "User",
         "homepage": "https://claude-mem.ai",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://claude-mem.ai",
       "criador": {
@@ -2693,16 +2728,17 @@
       "github": {
         "repo": "headroomlabs-ai/headroom",
         "url": "https://github.com/headroomlabs-ai/headroom",
-        "stars": 81205,
-        "forks": 6385,
+        "stars": 81683,
+        "forks": 6448,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-07",
         "owner": "headroomlabs-ai",
         "owner_url": "https://github.com/headroomlabs-ai",
         "owner_type": "Organization",
         "homepage": "https://docs.headroomlabs.ai/docs",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://docs.headroomlabs.ai/docs",
       "criador": {
@@ -2752,16 +2788,17 @@
       "github": {
         "repo": "rebelytics/one-skill-to-rule-them-all",
         "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
-        "stars": 4072,
-        "forks": 411,
+        "stars": 4125,
+        "forks": 418,
         "license": "CC-BY-4.0",
-        "updated": "2026-11-27",
+        "updated": "2026-12-04",
         "created": "2026-02-15",
         "owner": "rebelytics",
         "owner_url": "https://github.com/rebelytics",
         "owner_type": "User",
         "homepage": "https://www.rebelytics.com/task-observer/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://www.rebelytics.com/task-observer/",
       "criador": {
@@ -2873,16 +2910,17 @@
       "github": {
         "repo": "AppFlowy-IO/AppFlowy",
         "url": "https://github.com/AppFlowy-IO/AppFlowy",
-        "stars": 79815,
-        "forks": 6409,
+        "stars": 80108,
+        "forks": 6448,
         "license": "AGPL-3.0",
-        "updated": "2026-11-15",
+        "updated": "2026-12-07",
         "created": "2021-06-16",
         "owner": "AppFlowy-IO",
         "owner_url": "https://github.com/AppFlowy-IO",
         "owner_type": "Organization",
         "homepage": "https://appflowy.com",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://appflowy.com",
       "criador": {
@@ -2927,16 +2965,17 @@
       "github": {
         "repo": "opf/openproject",
         "url": "https://github.com/opf/openproject",
-        "stars": 17883,
-        "forks": 3861,
+        "stars": 18075,
+        "forks": 3897,
         "license": "GPL-3.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2012-11-28",
         "owner": "opf",
         "owner_url": "https://github.com/opf",
         "owner_type": "Organization",
         "homepage": "https://www.openproject.org",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://www.openproject.org",
       "criador": {
@@ -2984,8 +3023,8 @@
       "github": {
         "repo": "calcom/cal.diy",
         "url": "https://github.com/calcom/cal.diy",
-        "stars": 50506,
-        "forks": 15806,
+        "stars": 50654,
+        "forks": 15850,
         "license": "MIT",
         "updated": "2026-11-13",
         "created": "2021-03-22",
@@ -2993,7 +3032,8 @@
         "owner_url": "https://github.com/calcom",
         "owner_type": "Organization",
         "homepage": "https://cal.diy",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://cal.diy",
       "criador": {
@@ -3042,16 +3082,17 @@
       "github": {
         "repo": "chatwoot/chatwoot",
         "url": "https://github.com/chatwoot/chatwoot",
-        "stars": 40838,
-        "forks": 9951,
+        "stars": 41146,
+        "forks": 10042,
         "license": "MIT + enterprise",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2019-08-14",
         "owner": "chatwoot",
         "owner_url": "https://github.com/chatwoot",
         "owner_type": "Organization",
         "homepage": "https://www.chatwoot.com/help-center",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://www.chatwoot.com",
       "criador": {
@@ -3144,8 +3185,8 @@
       "github": {
         "repo": "LottieFiles/motion-design-skill",
         "url": "https://github.com/LottieFiles/motion-design-skill",
-        "stars": 3975,
-        "forks": 307,
+        "stars": 4262,
+        "forks": 343,
         "license": "MIT",
         "updated": "2026-11-23",
         "created": "2026-03-12",
@@ -3153,7 +3194,8 @@
         "owner_url": "https://github.com/LottieFiles",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://lottiefiles.com",
       "criador": {
@@ -3202,8 +3244,8 @@
       "github": {
         "repo": "cth9191/animate",
         "url": "https://github.com/cth9191/animate",
-        "stars": 2564,
-        "forks": 309,
+        "stars": 2848,
+        "forks": 342,
         "license": "MIT",
         "updated": "2026-10-05",
         "created": "2026-10-04",
@@ -3211,7 +3253,8 @@
         "owner_url": "https://github.com/cth9191",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -3264,16 +3307,17 @@
       "github": {
         "repo": "anthropics/claude-plugins-official",
         "url": "https://github.com/anthropics/claude-plugins-official",
-        "stars": 48786,
-        "forks": 5145,
+        "stars": 49374,
+        "forks": 5234,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2025-11-20",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": "https://code.claude.com/docs/en/plugins",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://claude.com/plugins/claude-code-setup",
       "criador": {
@@ -3322,8 +3366,8 @@
       "github": {
         "repo": "pixel-agents-hq/pixel-agents",
         "url": "https://github.com/pixel-agents-hq/pixel-agents",
-        "stars": 10474,
-        "forks": 1778,
+        "stars": 10604,
+        "forks": 1798,
         "license": "MIT",
         "updated": "2026-11-29",
         "created": "2026-02-08",
@@ -3331,7 +3375,8 @@
         "owner_url": "https://github.com/pixel-agents-hq",
         "owner_type": "Organization",
         "homepage": "https://pixel-agents.com/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://pixel-agents.com/",
       "criador": {
@@ -3387,16 +3432,17 @@
       "github": {
         "repo": "tashfeenahmed/freellmapi",
         "url": "https://github.com/tashfeenahmed/freellmapi",
-        "stars": 60693,
-        "forks": 8827,
+        "stars": 63289,
+        "forks": 9344,
         "license": "MIT",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-04-21",
         "owner": "tashfeenahmed",
         "owner_url": "https://github.com/tashfeenahmed",
         "owner_type": "User",
         "homepage": "https://freellmapi.co",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://freellmapi.co",
       "criador": {
@@ -3455,16 +3501,17 @@
       "github": {
         "repo": "Panniantong/Agent-Reach",
         "url": "https://github.com/Panniantong/Agent-Reach",
-        "stars": 116194,
-        "forks": 10469,
+        "stars": 118238,
+        "forks": 10693,
         "license": "MIT",
-        "updated": "2026-11-24",
+        "updated": "2026-12-04",
         "created": "2026-02-24",
         "owner": "Panniantong",
         "owner_url": "https://github.com/Panniantong",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -3530,16 +3577,17 @@
       "github": {
         "repo": "NVIDIA/SkillSpector",
         "url": "https://github.com/NVIDIA/SkillSpector",
-        "stars": 28323,
-        "forks": 2547,
+        "stars": 29119,
+        "forks": 2647,
         "license": "Apache-2.0",
-        "updated": "2026-11-29",
+        "updated": "2026-12-04",
         "created": "2026-03-21",
         "owner": "NVIDIA",
         "owner_url": "https://github.com/NVIDIA",
         "owner_type": "Organization",
         "homepage": "https://docs.nvidia.com/skills/scanning-agent-skills",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://docs.nvidia.com/skills/scanning-agent-skills",
       "criador": {
@@ -3593,8 +3641,8 @@
       "github": {
         "repo": "lemomo-ai/lemo-opuscar",
         "url": "https://github.com/lemomo-ai/lemo-opuscar",
-        "stars": 23226,
-        "forks": 3060,
+        "stars": 26733,
+        "forks": 3550,
         "license": "Licença própria",
         "updated": "2026-11-26",
         "created": "2026-09-26",
@@ -3602,7 +3650,8 @@
         "owner_url": "https://github.com/lemomo-ai",
         "owner_type": "User",
         "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://lemomo-ai.github.io/lemo-opuscar/",
       "criador": {
@@ -3656,8 +3705,8 @@
       "github": {
         "repo": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
-        "stars": 202231,
-        "forks": 11547,
+        "stars": 206600,
+        "forks": 11933,
         "license": "MIT",
         "updated": "2026-11-22",
         "created": "2026-06-12",
@@ -3665,7 +3714,8 @@
         "owner_url": "https://github.com/DietrichGebert",
         "owner_type": "User",
         "homepage": "https://ponytail.dev",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://ponytail.dev",
       "criador": {
@@ -4056,16 +4106,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4133,16 +4184,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4231,16 +4283,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4324,16 +4377,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4400,16 +4454,17 @@
       "github": {
         "repo": "anthropics/skills",
         "url": "https://github.com/anthropics/skills",
-        "stars": 202783,
-        "forks": 23736,
+        "stars": 205512,
+        "forks": 24083,
         "license": "Apache-2.0 (por skill)",
-        "updated": "2026-11-16",
+        "updated": "2026-12-04",
         "created": "2025-09-22",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4506,8 +4561,8 @@
       "github": {
         "repo": "charlie947/social-media-skills",
         "url": "https://github.com/charlie947/social-media-skills",
-        "stars": 4836,
-        "forks": 1037,
+        "stars": 4887,
+        "forks": 1049,
         "license": "MIT",
         "updated": "2026-10-18",
         "created": "2026-04-22",
@@ -4515,7 +4570,8 @@
         "owner_url": "https://github.com/charlie947",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4623,16 +4679,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4715,16 +4772,17 @@
       "github": {
         "repo": "educlopez/ui-craft",
         "url": "https://github.com/educlopez/ui-craft",
-        "stars": 496,
-        "forks": 27,
+        "stars": 506,
+        "forks": 30,
         "license": "MIT",
-        "updated": "2026-11-30",
+        "updated": "2026-12-05",
         "created": "2026-03-19",
         "owner": "educlopez",
         "owner_url": "https://github.com/educlopez",
         "owner_type": "User",
         "homepage": "https://ui-craft.smoothui.dev",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4818,16 +4876,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4894,16 +4953,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -4971,16 +5031,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -5049,16 +5110,17 @@
       "github": {
         "repo": "coreyhaines31/marketingskills",
         "url": "https://github.com/coreyhaines31/marketingskills",
-        "stars": 63603,
-        "forks": 9280,
+        "stars": 65004,
+        "forks": 9646,
         "license": "MIT",
-        "updated": "2026-11-26",
+        "updated": "2026-12-06",
         "created": "2026-01-15",
         "owner": "coreyhaines31",
         "owner_url": "https://github.com/coreyhaines31",
         "owner_type": "User",
         "homepage": "https://marketing-skills.com",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -5173,16 +5235,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -5264,16 +5327,17 @@
       "github": {
         "repo": "anthropics/knowledge-work-plugins",
         "url": "https://github.com/anthropics/knowledge-work-plugins",
-        "stars": 37417,
-        "forks": 4168,
+        "stars": 37709,
+        "forks": 4209,
         "license": "Apache-2.0",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-01-23",
         "owner": "anthropics",
         "owner_url": "https://github.com/anthropics",
         "owner_type": "Organization",
         "homepage": null,
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": null,
       "criador": {
@@ -5340,16 +5404,17 @@
       "github": {
         "repo": "hypit-ai/hypit",
         "url": "https://github.com/hypit-ai/hypit",
-        "stars": 31951,
-        "forks": 3784,
+        "stars": 32715,
+        "forks": 3875,
         "license": "Hypit Open Source (Apache 2.0 com condições)",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "created": "2026-07-29",
         "owner": "hypit-ai",
         "owner_url": "https://github.com/hypit-ai",
         "owner_type": "Organization",
         "homepage": "https://hypit.ai",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://hypit.ai",
       "criador": {
@@ -5422,7 +5487,7 @@
       "github": {
         "repo": "arcads-ai/skills",
         "url": "https://github.com/arcads-ai/skills",
-        "stars": 24,
+        "stars": 26,
         "forks": 10,
         "license": "MIT",
         "updated": "2026-11-17",
@@ -5431,7 +5496,8 @@
         "owner_url": "https://github.com/arcads-ai",
         "owner_type": "Organization",
         "homepage": "https://arcads.ai",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "site": "https://arcads.ai",
       "criador": {
@@ -5562,16 +5628,17 @@
       "github": {
         "repo": "AgriciDaniel/claude-youtube",
         "url": "https://github.com/AgriciDaniel/claude-youtube",
-        "stars": 11,
-        "forks": 0,
+        "stars": 956,
+        "forks": 189,
         "license": "MIT",
         "updated": "2026-04-10",
-        "created": null,
+        "created": "2026-03-05",
         "owner": "AgriciDaniel",
         "owner_url": "https://github.com/AgriciDaniel",
         "owner_type": "User",
-        "homepage": null,
-        "checked": "2026-11-29"
+        "homepage": "https://agricidaniel.com/blog/best-claude-code-skills-2026",
+        "checked": "2026-12-07",
+        "archived": false
       },
       "criador": {
         "nome": "Daniel Agrici",
@@ -5638,16 +5705,17 @@
       "github": {
         "repo": "bradautomates/head-of-content",
         "url": "https://github.com/bradautomates/head-of-content",
-        "stars": 185,
-        "forks": 30,
+        "stars": 346,
+        "forks": 55,
         "license": "MIT",
         "updated": "2026-01-23",
-        "created": null,
+        "created": "2026-01-14",
         "owner": "bradautomates",
         "owner_url": "https://github.com/bradautomates",
         "owner_type": "User",
         "homepage": null,
-        "checked": "2026-11-29"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "criador": {
         "nome": "bradautomates",
@@ -5704,16 +5772,17 @@
       "github": {
         "repo": "rany2/edge-tts",
         "url": "https://github.com/rany2/edge-tts",
-        "stars": 12300,
-        "forks": 904,
+        "stars": 12744,
+        "forks": 1230,
         "license": "LGPL-3.0",
-        "updated": "2026-11-29",
+        "updated": "2026-12-05",
         "created": "2021-05-10",
         "owner": "rany2",
         "owner_url": "https://github.com/rany2",
         "owner_type": "User",
         "homepage": "https://pypi.org/project/edge-tts/",
-        "checked": "2026-11-29"
+        "checked": "2026-12-07",
+        "archived": false
       },
       "criador": {
         "nome": "rany2",

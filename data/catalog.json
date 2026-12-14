@@ -220,7 +220,8 @@
         "R4",
         "R6",
         "R8",
-        "R13"
+        "R13",
+        "R25"
       ],
       "workflows": [
         "W2",
@@ -231,16 +232,16 @@
       "github": {
         "repo": "heygen-com/hyperframes",
         "url": "https://github.com/heygen-com/hyperframes",
-        "stars": 97081,
-        "forks": 9251,
+        "stars": 101924,
+        "forks": 9674,
         "license": "Apache-2.0",
-        "updated": "2026-12-07",
+        "updated": "2026-12-13",
         "created": "2026-03-10",
         "owner": "heygen-com",
         "owner_url": "https://github.com/heygen-com",
         "owner_type": "Organization",
         "homepage": "https://hyperframes.studio",
-        "checked": "2026-12-07",
+        "checked": "2026-12-13",
         "archived": false
       },
       "site": "https://hyperframes.studio",
@@ -266,13 +267,19 @@
         },
         "verificar": null,
         "scan": "https://github.com/heygen-com/hyperframes",
-        "nota": null
+        "nota": "Desligue a telemetria: npx hyperframes telemetry disable (ou HYPERFRAMES_NO_TELEMETRY=1)."
       },
       "skills_destaque": [],
       "empregos": [
         "studio",
         "criador"
-      ]
+      ],
+      "seguranca": {
+        "data": "2026-12-13",
+        "ferramenta": "SkillSpector 2.13.9 (--no-llm)",
+        "resultado": "Liberado com ajuste",
+        "resumo": "172 alertas altos, todos falsos positivos (menções a tokens na documentação, arquivos de teste, comentários HTML). Atenção: manda telemetria e relatórios de uso depois de cada render; desligue com HYPERFRAMES_NO_TELEMETRY=1."
+      }
     },
     {
       "id": "gsap",
@@ -2474,7 +2481,8 @@
       "confianca": "Verificado",
       "fontes": [
         "R6",
-        "R17"
+        "R17",
+        "R25"
       ],
       "workflows": [
         "W2",
@@ -2484,16 +2492,16 @@
       "github": {
         "repo": "Leonxlnx/taste-skill",
         "url": "https://github.com/Leonxlnx/taste-skill",
-        "stars": 126785,
-        "forks": 8610,
+        "stars": 128951,
+        "forks": 8748,
         "license": "MIT",
-        "updated": "2026-12-04",
+        "updated": "2026-12-13",
         "created": "2026-02-19",
         "owner": "Leonxlnx",
         "owner_url": "https://github.com/Leonxlnx",
         "owner_type": "User",
         "homepage": "https://tasteskill.dev",
-        "checked": "2026-12-07",
+        "checked": "2026-12-13",
         "archived": false
       },
       "site": "https://tasteskill.dev",
@@ -2535,7 +2543,13 @@
       ],
       "empregos": [
         "marca"
-      ]
+      ],
+      "seguranca": {
+        "data": "2026-12-13",
+        "ferramenta": "SkillSpector 2.13.9 (--no-llm)",
+        "resultado": "Liberado",
+        "resumo": "23 alertas altos, todos falsos positivos (comentários HTML, texto de ajuda do instalador). Os scripts só acessam CDNs de ícones e fontes, Wikimedia e localhost."
+      }
     },
     {
       "id": "frontend-design",
@@ -2657,7 +2671,8 @@
       "status": "Avaliar",
       "confianca": "Verificado",
       "fontes": [
-        "R9"
+        "R9",
+        "R25"
       ],
       "workflows": [
         "W6"
@@ -2665,16 +2680,16 @@
       "github": {
         "repo": "thedotmack/claude-mem",
         "url": "https://github.com/thedotmack/claude-mem",
-        "stars": 122143,
-        "forks": 10659,
+        "stars": 122804,
+        "forks": 10744,
         "license": "Apache-2.0",
-        "updated": "2026-12-07",
+        "updated": "2026-12-13",
         "created": "2025-08-31",
         "owner": "thedotmack",
         "owner_url": "https://github.com/thedotmack",
         "owner_type": "User",
         "homepage": "https://claude-mem.ai",
-        "checked": "2026-12-07",
+        "checked": "2026-12-13",
         "archived": false
       },
       "site": "https://claude-mem.ai",
@@ -2701,12 +2716,18 @@
         },
         "verificar": null,
         "scan": "https://github.com/thedotmack/claude-mem",
-        "nota": null
+        "nota": "Se instalar, desligue as estatísticas: npx claude-mem telemetry disable."
       },
       "skills_destaque": [],
       "empregos": [
         "programacao"
-      ]
+      ],
+      "seguranca": {
+        "data": "2026-12-13",
+        "ferramenta": "SkillSpector 2.13.9 (--no-llm)",
+        "resultado": "Segurar",
+        "resumo": "2 críticos e 12 altos. Os críticos são recursos opcionais ou locais (bot do Telegram que você configura, chamadas ao worker em 127.0.0.1). Mas: estatísticas de uso ligadas por padrão, worker rodando em segundo plano que registra tudo o que o agente faz, e 11 MB de código empacotado que o scanner não conseguiu ler. Fica em Avaliar."
+      }
     },
     {
       "id": "headroom",
@@ -5945,6 +5966,202 @@
       },
       "skills_destaque": [],
       "empregos": []
+    },
+    {
+      "id": "rtk",
+      "nome": "RTK (Rust Token Killer)",
+      "categoria": "motor",
+      "area": "J",
+      "descricao": "Fica entre o Claude Code e o terminal e enxuga a saída dos comandos (git, testes, builds, listagens) antes de ela chegar ao modelo: de 60% a 90% menos tokens nesses comandos. Um binário só, sem dependências.",
+      "custo": "Grátis local",
+      "custo_detalhe": "Apache-2.0; telemetria desligada por padrão",
+      "onde_roda": "Claude Code (Mac, Linux, Windows)",
+      "status": "Novo",
+      "confianca": "Verificado",
+      "fontes": [
+        "R25"
+      ],
+      "workflows": [
+        "W6"
+      ],
+      "github": {
+        "repo": "rtk-ai/rtk",
+        "url": "https://github.com/rtk-ai/rtk",
+        "stars": 89776,
+        "forks": 5814,
+        "license": "Apache-2.0",
+        "updated": "2026-12-13",
+        "created": "2026-01-22",
+        "owner": "rtk-ai",
+        "owner_url": "https://github.com/rtk-ai",
+        "owner_type": "Organization",
+        "homepage": "https://www.rtk-ai.app",
+        "checked": "2026-12-13",
+        "archived": false
+      },
+      "site": "https://www.rtk-ai.app",
+      "criador": {
+        "nome": "rtk-ai",
+        "url": "https://github.com/rtk-ai"
+      },
+      "instalar": "brew install rtk  &&  rtk init -g",
+      "imagens": [
+        "assets/img/rtk-1.jpg",
+        "assets/img/rtk-2.jpg"
+      ],
+      "tags": [
+        "tokens",
+        "hook"
+      ],
+      "instalacao": {
+        "modo": "terminal",
+        "requer": [
+          "brew",
+          "jq",
+          "claude"
+        ],
+        "cmd": {
+          "mac": [
+            "brew install rtk",
+            "rtk init -g"
+          ],
+          "all": [
+            "brew install rtk",
+            "rtk init -g"
+          ]
+        },
+        "verificar": "rtk --version",
+        "scan": "https://github.com/rtk-ai/rtk",
+        "nota": "Instale pelo Homebrew, não pelo curl | sh. O rtk init instala um hook PreToolUse que reescreve os comandos Bash; ele respeita as regras de permissão do Claude Code. Comece com ele OU com o Context Mode, não os dois juntos."
+      },
+      "seguranca": {
+        "data": "2026-12-13",
+        "ferramenta": "SkillSpector 2.13.9 (--no-llm)",
+        "resultado": "Liberado",
+        "resumo": "4 alertas altos, todos falsos positivos: um rm num script de teste e o instalador curl | sh (evitado instalando pelo Homebrew). Sem telemetria por padrão."
+      },
+      "skills_destaque": []
+    },
+    {
+      "id": "context-mode",
+      "nome": "Context Mode",
+      "categoria": "plugin",
+      "area": "J",
+      "descricao": "Plugin que processa arquivos e saídas pesadas numa área separada (sandbox com busca SQLite) e devolve à conversa só o trecho útil. Mantém o contexto limpo e ajuda a sessão a continuar depois da compactação.",
+      "custo": "Grátis local",
+      "custo_detalhe": "Elastic License 2.0: uso pessoal e interno liberado; não pode ser revendido como serviço gerenciado",
+      "onde_roda": "Claude Code / Codex / outros",
+      "status": "Novo",
+      "confianca": "Verificado",
+      "fontes": [
+        "R25"
+      ],
+      "workflows": [
+        "W6"
+      ],
+      "github": {
+        "repo": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "stars": 38944,
+        "forks": 2775,
+        "license": "Elastic-2.0",
+        "updated": "2026-12-13",
+        "created": "2026-02-23",
+        "owner": "mksglu",
+        "owner_url": "https://github.com/mksglu",
+        "owner_type": "User",
+        "homepage": "https://contextmode.ai",
+        "checked": "2026-12-13",
+        "archived": false
+      },
+      "site": "https://contextmode.ai",
+      "criador": {
+        "nome": "mksglu",
+        "url": "https://github.com/mksglu"
+      },
+      "instalar": "claude plugin marketplace add mksglu/context-mode  &&  claude plugin install context-mode@context-mode",
+      "imagens": [
+        "assets/img/context-mode-1.jpg",
+        "assets/img/context-mode-2.jpg"
+      ],
+      "tags": [
+        "tokens",
+        "contexto"
+      ],
+      "instalacao": {
+        "modo": "plugin",
+        "requer": [
+          "node",
+          "claude"
+        ],
+        "cmd": {
+          "all": [
+            "claude plugin marketplace add mksglu/context-mode",
+            "claude plugin install context-mode@context-mode"
+          ]
+        },
+        "verificar": "claude plugin list",
+        "scan": "https://github.com/mksglu/context-mode",
+        "nota": "Sem telemetria. Skills: /ctx-stats (economia), /ctx-doctor e /ctx-upgrade. Não ligue junto com o RTK no começo: os dois mexem nos comandos Bash."
+      },
+      "seguranca": {
+        "data": "2026-12-13",
+        "ferramenta": "SkillSpector 2.13.9 (--no-llm)",
+        "resultado": "Liberado",
+        "resumo": "Risco baixo (9/100): 1 alerta médio pelos hooks, que são a própria função do plugin."
+      },
+      "skills_destaque": []
+    },
+    {
+      "id": "claude-chrome",
+      "nome": "Claude no Chrome",
+      "categoria": "aplicativo",
+      "area": "N",
+      "descricao": "Extensão oficial da Anthropic que deixa o Claude usar o seu Chrome: abrir sites, preencher, clicar e ler páginas onde você já está logado. No post, o Claude abre o seu ChatGPT e gera as imagens com a sua conta, sem API.",
+      "custo": "Grátis",
+      "custo_detalhe": "Incluída nos planos pagos do Claude; usa as contas em que você já está logado",
+      "onde_roda": "Navegador (Chrome)",
+      "status": "Conectado",
+      "confianca": "Verificado",
+      "fontes": [
+        "R25"
+      ],
+      "workflows": [
+        "W7"
+      ],
+      "github": null,
+      "site": "https://claude.com/chrome",
+      "criador": {
+        "nome": "Anthropic",
+        "url": "https://www.anthropic.com"
+      },
+      "instalar": "Instale a extensão em claude.com/chrome e entre com a sua conta do Claude",
+      "imagens": [],
+      "tags": [
+        "navegador",
+        "imagem"
+      ],
+      "instalacao": {
+        "modo": "extensao",
+        "requer": [
+          "chrome"
+        ],
+        "cmd": {
+          "all": [
+            "Abrir claude.com/chrome e adicionar a extensão ao Chrome"
+          ]
+        },
+        "verificar": null,
+        "scan": null,
+        "nota": "Já está conectada na sua conta. Gerar imagem pelo ChatGPT usa os limites do seu plano do ChatGPT."
+      },
+      "seguranca": {
+        "data": "2026-12-13",
+        "ferramenta": "—",
+        "resultado": "Oficial",
+        "resumo": "Extensão oficial da Anthropic; não é código de terceiros."
+      },
+      "skills_destaque": []
     }
   ],
   "fontes": [
@@ -6227,6 +6444,18 @@
       "engajamento": "",
       "resumo": "Estudo dos modelos de IA do Google (Gemini 4, Nano Banana 2.1, Gemini Omni, Veo 3.1, Lyria, Genie, Gemma) e criação da skill fichas-flow-google: roteiro em fichas de cena para o Google Flow, em lotes, com quatro portões de validação (fotos, conjunto de referências, prompt e continuidade) antes de gastar créditos.",
       "imagem": null
+    },
+    {
+      "id": "R25",
+      "data": "2026-12-13",
+      "publicado": "2026-11-30",
+      "autor": "Guili Schmitt (designer gráfico)",
+      "perfil": "@spotdesignn",
+      "url": "https://www.instagram.com/p/DgYiQVJFBNC/",
+      "plataforma": "Instagram (carrossel, 8 lâminas)",
+      "engajamento": "3.258 curtidas, 54 comentários",
+      "resumo": "\"6 plugins que todo designer precisa instalar no Claude Code\": HyperFrames (vídeo em HTML), RTK (menos tokens nos comandos), Context Mode (arquivos pesados fora da conversa), Taste Skill (sites com cara de estúdio), Claude no Chrome (gerar imagens pelo seu ChatGPT, sem API) e Claude-Mem (memória entre sessões). A última lâmina traz o link de cada um. Todos passaram pelo SkillSpector em 13/12/2026.",
+      "imagem": "assets/refs/r25-plugins-designers.jpg"
     }
   ],
   "workflows": [
@@ -7109,9 +7338,10 @@
             "photoshooting",
             "character-sheet-studio",
             "personagens-com-cara-de-filme",
-            "trapper-aesthetic"
+            "trapper-aesthetic",
+            "claude-chrome"
           ],
-          "nota": "Skills do app Claude: geram prompts para um gerador de imagem externo."
+          "nota": "Skills do app Claude geram os prompts; o Claude no Chrome pode gerar a imagem no seu ChatGPT, sem API."
         },
         {
           "id": "produto",
@@ -7308,13 +7538,15 @@
         {
           "id": "tokens",
           "etapa": "Economia de tokens",
-          "principal": "ponytail",
+          "principal": "rtk",
           "alternativas": [
+            "context-mode",
+            "ponytail",
             "headroom",
             "claude-mem",
             "freellmapi"
           ],
-          "nota": ""
+          "nota": "RTK enxuga a saída dos comandos; Context Mode tira arquivos pesados da conversa (comece com um dos dois). Ponytail reduz o código que o agente escreve."
         },
         {
           "id": "servicos",
@@ -8484,6 +8716,10 @@
         {
           "id": "claude-youtube",
           "papel": "Auditoria e ideias para YouTube"
+        },
+        {
+          "id": "claude-chrome",
+          "papel": "Opera sites e gera imagens com as contas que você já usa"
         }
       ],
       "workflows": [
@@ -8558,6 +8794,14 @@
         {
           "id": "pixel-agents",
           "papel": "Vê os terminais trabalhando"
+        },
+        {
+          "id": "rtk",
+          "papel": "Menos tokens na saída dos comandos do terminal"
+        },
+        {
+          "id": "context-mode",
+          "papel": "Arquivos e saídas pesadas fora da conversa"
         }
       ],
       "workflows": [
@@ -8871,6 +9115,10 @@
         {
           "id": "google-flow",
           "papel": "Vídeo com IA sem pagar, no plano grátis"
+        },
+        {
+          "id": "claude-chrome",
+          "papel": "Gera imagens no seu ChatGPT pelo navegador, sem API"
         }
       ],
       "workflows": [

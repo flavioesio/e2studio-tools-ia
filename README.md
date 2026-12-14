@@ -1,6 +1,6 @@
 # E2Studio IA — Ferramentas & Workflows
 
-Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **94 ferramentas · 10 workflows · 23 URLs analisadas** · atualizado em 2026-12-07.
+Catálogo vivo de ferramentas, skills e modelos de IA para os projetos do estúdio. **97 ferramentas · 10 workflows · 24 URLs analisadas** · atualizado em 2026-12-07.
 
 **Navegar:** abra `docs/index.html` no navegador (funciona offline) ou publique `docs/` no GitHub Pages.
 
@@ -41,6 +41,7 @@ Marketing vive de mensagem, pesquisa e número. Aqui ficam as ferramentas que po
 | Para ir além | Hypit | Testar várias versões de um anúncio em vídeo |
 | Para ir além | Arcads (conector + skills) | Anúncios em vídeo e imagem com IA e espionagem de anúncios dos concorrentes (pago) |
 | Para ir além | Claude YouTube | Auditoria e ideias para YouTube |
+| Para ir além | Claude no Chrome | Opera sites e gera imagens com as contas que você já usa |
 
 ### Programação
 
@@ -66,6 +67,8 @@ Quem programa precisa de um agente que escreva menos código e erre menos, memó
 | Para ir além | Claude Code Setup (plugin oficial) | Recomenda automações para o projeto |
 | Para ir além | Task Observer | Transforma correções repetidas em skills |
 | Para ir além | Pixel Agents | Vê os terminais trabalhando |
+| Para ir além | RTK (Rust Token Killer) | Menos tokens na saída dos comandos do terminal |
+| Para ir além | Context Mode | Arquivos e saídas pesadas fora da conversa |
 
 ### Arquitetura
 
@@ -175,6 +178,7 @@ O criador publica com frequência e muitas vezes sozinho. Precisa de ideia, rote
 | Para ir além | YouTube Research (Head of Content) | Vídeos fora da curva do nicho |
 | Para ir além | edge-tts | Voz grátis para rascunhos |
 | Para ir além | Google Flow (Nano Banana, Gemini Omni, Veo 3.1) | Vídeo com IA sem pagar, no plano grátis |
+| Para ir além | Claude no Chrome | Gera imagens no seu ChatGPT pelo navegador, sem API |
 
 ### Marca
 
@@ -326,7 +330,7 @@ _Use para peças estáticas: carrossel, capa, thumbnail ou post único._
 | Briefing de capa (opcional) | opcional | Social Media Skills (Charlie Hills) |
 | Qualidade visual | Impeccable | Taste Skill |
 | Ilustração em código (opcional) | opcional | claude-drawing-skill, huashu-art-motion |
-| Fotos, personagens e produtos com IA (opcional) | opcional | Photoshooting, Character Sheet Studio, Personagens com cara de filme, Trapper Aesthetic (ideias visuais) |
+| Fotos, personagens e produtos com IA (opcional) | opcional | Photoshooting, Character Sheet Studio, Personagens com cara de filme, Trapper Aesthetic (ideias visuais), Claude no Chrome |
 | Conferir produto na arte (opcional) | opcional | Revisor de Produto (ficha de produto) |
 
 Começar: `python scripts/novo_projeto.py --workflow W7`
@@ -346,7 +350,7 @@ _Use quando o entregável é um site, uma landing page ou um app._
 | Tirar a cara de IA | Impeccable | UI Craft (Eduardo Calvo), Taste Skill, Design (Anthropic), frontend-design |
 | Testar antes de mostrar | Design (Anthropic) | Agent Skills (Anthropic), UI Craft (Eduardo Calvo) |
 | Consertar e documentar | Engineering (Anthropic) | — |
-| Economia de tokens | Ponytail | Headroom, Claude-Mem, FreeLLMAPI |
+| Economia de tokens | RTK (Rust Token Killer) | Context Mode, Ponytail, Headroom, Claude-Mem, FreeLLMAPI |
 | Serviços prontos (opcional) | opcional | Cal.diy, Chatwoot, OpenProject, AppFlowy |
 | Vídeo de lançamento (opcional) | opcional | Product Launch Motion |
 
@@ -412,7 +416,7 @@ Instruções e receitas (SKILL.md, às vezes com scripts) que ensinam o Claude a
 
 | Ferramenta | Área de uso | Custo | ★ | Atualizado | Status | Descrição |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Design e qualidade visual | Grátis | 126.8k | 2026-12-04 | Novo | Dá "bom gosto" ao agente: direção de arte, imagens de referência e conferência no navegador, em vez de páginas genéricas de IA. |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Design e qualidade visual | Grátis | 129k | 2026-12-13 | Novo | Dá "bom gosto" ao agente: direção de arte, imagens de referência e conferência no navegador, em vez de páginas genéricas de IA. |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Design e qualidade visual | Grátis | 123.5k | 2026-12-07 | Novo | Vocabulário de design para o agente: comandos para polir e ousar, revisão com critique e audit, e regras que barram visual genérico de IA antes de publicar. |
 | [Hypit](https://github.com/hypit-ai/hypit) | Produção completa | Grátis | 32.7k | 2026-12-07 | Novo | Clona a estrutura de um vídeo viral com o agente: assiste a referência, entende por que prende a atenção e remonta tudo (roteiro, legendas, B-roll, efeitos) para gerar variações. Também cria do zero a partir de modelos. |
 | [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Skills de motion e animação | Grátis | 26.7k | 2026-11-26 | Novo | Caixa de estilos de filme feitos em código para o Claude Code: 99 estilos prontos (aquarela, cinema, colagem…) e a opção de criar o seu. Cada estilo é um prompt de estilo + um filme demo feito só com código, sem modelo de vídeo. |
@@ -466,9 +470,10 @@ Pacote instalado no Claude Code que pode trazer várias skills, comandos, hooks 
 | --- | --- | --- | --- | --- | --- | --- |
 | [Ponytail](https://github.com/DietrichGebert/ponytail) | Produtividade do Claude Code | Grátis | 206.6k | 2026-11-22 | Avaliar | Faz o agente pensar como o "sênior mais preguiçoso da sala": escreve só o código necessário e evita complicar. No vídeo, o gasto de tokens caiu cerca de 52% numa sequência de tarefas. |
 | [Agent Skills (Anthropic)](https://github.com/anthropics/skills) | Apps e sites | Grátis | 205.5k | 2026-12-04 | Instalado (parcial) | Pacote oficial de skills de exemplo: skill-creator, frontend-design, web-artifacts-builder, theme-factory, webapp-testing, mcp-builder e outras. |
-| [Claude-Mem](https://github.com/thedotmack/claude-mem) | Produtividade do Claude Code | Grátis | 122.1k | 2026-12-07 | Avaliar | Memória entre sessões: registra o que o agente fez, comprime com IA e devolve o contexto certo na próxima sessão. |
+| [Claude-Mem](https://github.com/thedotmack/claude-mem) | Produtividade do Claude Code | Grátis | 122.8k | 2026-12-13 | Avaliar | Memória entre sessões: registra o que o agente fez, comprime com IA e devolve o contexto certo na próxima sessão. |
 | [Marketing Skills (Corey Haines)](https://github.com/coreyhaines31/marketingskills) | Marketing, vendas e atendimento | Grátis | 65k | 2026-12-06 | Novo | 49 skills de marketing: arquivo do seu negócio (product-marketing), pesquisa de cliente, oferta, preço, conversão de página, prospecção, e-mail frio e retenção. |
 | [Claude Code Setup (plugin oficial)](https://github.com/anthropics/claude-plugins-official) | Produtividade do Claude Code | Grátis | 49.4k | 2026-12-07 | Avaliar | Plugin oficial da Anthropic que analisa o projeto e recomenda as automações certas para o Claude Code: hooks, skills, servidores MCP, subagentes e comandos. Só recomenda; não altera arquivos. |
+| [Context Mode](https://github.com/mksglu/context-mode) | Produtividade do Claude Code | Grátis local | 38.9k | 2026-12-13 | Novo | Plugin que processa arquivos e saídas pesadas numa área separada (sandbox com busca SQLite) e devolve à conversa só o trecho útil. Mantém o contexto limpo e ajuda a sessão a continuar depois da compactação. |
 | [Productivity (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Automação e rotina | Grátis | 37.7k | 2026-12-07 | Novo | Memória do seu trabalho (pessoas, siglas, projetos), lista de tarefas e a varredura semanal do que ficou parado. |
 | [Operations (Anthropic)](https://github.com/anthropics/knowledge-work-plugins) | Automação e rotina | Grátis | 37.7k | 2026-12-07 | Novo | Tira o processo da sua cabeça: manual do processo, rotina executável, o que dá para automatizar, relatório de status e revisão de fornecedor. |
 | [Zapier (plugin)](https://github.com/anthropics/knowledge-work-plugins) | Automação e rotina | Freemium | 37.7k | 2026-12-07 | Novo | Liga o Claude ao Gmail, Agenda, Planilhas, WhatsApp e outros apps pela Zapier: onboarding, primeira ação, kit da sua função e auditoria do que está ligado. |
@@ -517,7 +522,8 @@ Código que desenha e renderiza o vídeo ou a animação. A skill diz como fazer
 
 | Ferramenta | Área de uso | Custo | ★ | Atualizado | Status | Descrição |
 | --- | --- | --- | --- | --- | --- | --- |
-| [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) | Motores de vídeo por código | Grátis | 97.1k | 2026-12-07 | Novo | Editor de vídeo open source feito para agentes: você (ou o Claude) escreve HTML e ele renderiza MP4. Animações GSAP, legendas, narração, visual que reage ao áudio e site que vira vídeo. Tem app Studio grátis. |
+| [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) | Motores de vídeo por código | Grátis | 101.9k | 2026-12-13 | Novo | Editor de vídeo open source feito para agentes: você (ou o Claude) escreve HTML e ele renderiza MP4. Animações GSAP, legendas, narração, visual que reage ao áudio e site que vira vídeo. Tem app Studio grátis. |
+| [RTK (Rust Token Killer)](https://github.com/rtk-ai/rtk) | Produtividade do Claude Code | Grátis local | 89.8k | 2026-12-13 | Novo | Fica entre o Claude Code e o terminal e enxuga a saída dos comandos (git, testes, builds, listagens) antes de ela chegar ao modelo: de 60% a 90% menos tokens nesses comandos. Um binário só, sem dependências. |
 | [Remotion](https://github.com/remotion-dev/remotion) | Motores de vídeo por código | Grátis | 78.2k | 2026-12-07 | Instalado | Cria vídeos em React: cenas, textos, gráficos e legendas viram código e são renderizados em MP4. Já instalado aqui como plugin com 13 skills. |
 | [Motion (motion.dev)](https://github.com/motiondivision/motion) | Motores de vídeo por código | Grátis | 36.2k | 2026-12-07 | Novo | Biblioteca moderna de animação para React e JavaScript: molas, rolagem e gestos. |
 | [Lottie Web](https://github.com/airbnb/lottie-web) | Motores de vídeo por código | Grátis | 32.8k | 2025-09-01 | Novo | Toca animações exportadas do After Effects (arquivos JSON) na web, Android, iOS e React Native. |
@@ -545,6 +551,7 @@ Programa que você instala e roda, com ou sem o Claude.
 | [Open-Higgsfield-AI](https://github.com/ClabstreamTeam/Open-Higgsfield-AI) | Vídeo e avatar com IA | Freemium | 519 | 2026-04-19 | Avaliar | Alternativa open source ao Higgsfield (US$ 19/mês): estúdio de imagem e cinema com mais de 20 modelos. O estúdio é grátis; a geração pela API é paga. |
 | [OpenSEO](https://openseo.so) | Alternativas open source a SaaS | Grátis | — | — | Avaliar | Alternativa open source a Semrush e Ahrefs (US$ 139/mês) para SEO. O vídeo mostra openseo.so; o repositório oficial ainda não foi confirmado. |
 | [Google Flow (Nano Banana, Gemini Omni, Veo 3.1)](https://labs.google/flow) | Vídeo e avatar com IA | Freemium | — | — | Avaliar | Estúdio de vídeo com IA do Google no navegador. Reúne o Gemini Omni (vídeo a partir de qualquer referência e edição conversando), os modelos Veo 3.1 (primeiro e último frame, extensão de cena) e o Nano Banana para imagem. É o destino das fichas da skill fichas-flow-google. |
+| [Claude no Chrome](https://claude.com/chrome) | Imagens e personagens com IA | Grátis | — | — | Conectado | Extensão oficial da Anthropic que deixa o Claude usar o seu Chrome: abrir sites, preencher, clicar e ler páginas onde você já está logado. No post, o Claude abre o seu ChatGPT e gera as imagens com a sua conta, sem API. |
 
 ## Infraestrutura
 
@@ -560,6 +567,7 @@ Fica entre o Claude e os modelos: economiza tokens ou troca de modelo automatica
 
 | ID | Data | Autor | Link | O que trouxe |
 | --- | --- | --- | --- | --- |
+| R25 | 2026-12-13 | Guili Schmitt (designer gráfico) | [Instagram (carrossel, 8 lâminas)](https://www.instagram.com/p/DgYiQVJFBNC/) | "6 plugins que todo designer precisa instalar no Claude Code": HyperFrames (vídeo em HTML), RTK (menos tokens nos comandos), Context Mode (arquivos pesados fora da conversa), Taste Skill (sites com cara de estúdio), Claude no Chrome (gerar imagens pelo seu ChatGPT, sem API) e Claude-Mem (memória entre sessões). A última lâmina traz o link de cada um. Todos passaram pelo SkillSpector em 13/12/2026. |
 | R24 | 2026-12-04 | Flavio (pedido direto) | [Pedido do usuário + site oficial do Google Flow](https://labs.google/flow) | Estudo dos modelos de IA do Google (Gemini 4, Nano Banana 2.1, Gemini Omni, Veo 3.1, Lyria, Genie, Gemma) e criação da skill fichas-flow-google: roteiro em fichas de cena para o Google Flow, em lotes, com quatro portões de validação (fotos, conjunto de referências, prompt e continuidade) antes de gastar créditos. |
 | R23 | 2026-12-01 | Flavio (pedido direto) | [Pedido do usuário + site oficial](https://www.byteplus.com/product/seedance) | Pedido do Flavio: workflow de produção de vídeo com IA de ponta a ponta (análise de concorrência, proposta, roteiro com storyboard, personagens, decupagem, falas com ElevenLabs, geração no Seedance ou similar mais barato, montagem e publicação) e cadastrar o Seedance (ByteDance) como modelo de geração de vídeo. |
 | R22 | 2026-11-29 | Flavio (pedido direto) | [GitHub (indicação do usuário)](https://github.com/AgriciDaniel/claude-youtube) | Pedido do Flavio: skill para extrair métricas do canal do YouTube, analisar o conteúdo dos vídeos e sugerir novos vídeos com base nos dados; e edge-tts para vozes grátis. Pesquisa feita pelo Claude: claude-youtube (AgriciDaniel), youtube-research (bradautomates/head-of-content) e edge-tts (rany2). |
